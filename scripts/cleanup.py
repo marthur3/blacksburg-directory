@@ -291,7 +291,7 @@ def apply_cleanup(records: dict[str, dict], cfg: dict | None = None) -> tuple[li
     cfg = cfg if cfg is not None else json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
     drop_excluded_records(records, cfg)
     live = [r for r in records.values() if not is_excluded(cfg, r)]
-    live_ids = {r.get("id") for r in records}
+    live_ids = set(records)
     newly, flagged = classify(live, cfg)
     historical = load_removed()
     removed = merge_historical(newly, historical, live_ids)
