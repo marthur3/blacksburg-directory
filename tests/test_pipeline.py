@@ -8,8 +8,8 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from cleanup import (  # noqa: E402
-    OUTSIDE_REASON, classify, fill_missing_towns, infer_town, reason_bucket,
-    service_towns, summary_counts, towns_phrase,
+    OUTSIDE_REASON, apply_cleanup, classify, fill_missing_towns, infer_town,
+    reason_bucket, service_towns, summary_counts, towns_phrase,
 )
 from groups import GROUPS, assign_group, is_excluded  # noqa: E402
 from refresh import apply_overrides, drop_excluded, latest_release, pull, to_record  # noqa: E402
@@ -258,6 +258,29 @@ def test_fill_town_from_address_or_zip():
     assert infer_town(empty, service_towns(cfg)) == ""
 
 
+def test_apply_cleanup_accepts_id_keyed_dict():
+    """records is id -> listing. Iterating the dict must not treat keys as rows."""
+    import tempfile
+    from pathlib import Path
+    import cleanup as cleanup_mod
+    orig_removed, orig_flagged = cleanup_mod.REMOVED_PATH, cleanup_mod.FLAGGED_PATH
+    with tempfile.TemporaryDirectory() as tmp:
+        cleanup_mod.REMOVED_PATH = Path(tmp) / "removed.json"
+        cleanup_mod.FLAGGED_PATH = Path(tmp) / "flagged.json"
+        try:
+            records = {
+                "keep": _rec(id="keep", name="Keep Me", town="Blacksburg"),
+                "out": _rec(id="out", name="Far Away", town="Newport"),
+            }
+            cfg = {"service_towns": ["Blacksburg", "Christiansburg", "Radford"]}
+            apply_cleanup(records, cfg)
+            assert "keep" in records
+            assert "out" not in records
+        finally:
+            cleanup_mod.REMOVED_PATH = orig_removed
+            cleanup_mod.FLAGGED_PATH = orig_flagged
+
+
 def test_exclude_joes_diner():
     rec = {"id": "503dc8cb-13f9-4b0a-a2ed-65e8d9e7aefe", "name": "Joe's Diner"}
     assert is_excluded(CONFIG, rec)
@@ -273,7 +296,8 @@ if __name__ == "__main__":
     tests = [test_groups, test_fixture_pull, test_overrides_add_and_hide, test_kind_rules_flags_and_history,
              test_existing_overrides_still_hide, test_drop_landmarks, test_latest_release_url,
              test_cleanup_junk_duplicates_and_flags, test_cleanup_keeps_service_towns,
-             test_fill_town_from_address_or_zip, test_exclude_joes_diner]
+             test_fill_town_from_address_or_zip, test_apply_cleanup_accepts_id_keyed_dict,
+             test_exclude_joes_diner]
     for fn in tests:
         fn()
         print("ok", fn.__name__)
