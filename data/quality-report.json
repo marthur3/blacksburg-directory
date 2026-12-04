@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-04T19:16:58+00:00",
+  "generated": "2026-12-04T19:29:53+00:00",
   "listed": 4634,
   "blocker_count": 0,
-  "warning_count": 317,
+  "warning_count": 328,
   "counts": {
     "block": {},
     "warn": {
@@ -14,7 +14,9 @@
       "unconfirmed-duplicate": 1,
       "malformed-phone": 1,
       "duplicate-phone-same-name": 73,
-      "near-duplicate": 18
+      "near-duplicate": 18,
+      "broken-website": 5,
+      "website-blocked": 6
     }
   },
   "blockers": [],
@@ -508,6 +510,116 @@
       "town": "Radford",
       "category": "food and beverage store",
       "address": "1200 Tyler Ave"
+    },
+    {
+      "check": "broken-website",
+      "severity": "warn",
+      "id": "6989b637-db29-4fd5-bda1-c09f4bec9875",
+      "name": "Submerged Scuba",
+      "detail": "https://www.techdivecenter.com → 0 <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
+      "town": "Christiansburg",
+      "category": "sport or fitness facility",
+      "address": "690 Radford St  # 3303"
+    },
+    {
+      "check": "website-blocked",
+      "severity": "warn",
+      "id": "847c9295-6153-4878-91ea-1f29f7bfe9ca",
+      "name": "Duncan Honda Motorsports",
+      "detail": "http://www.duncanmotorsports.net returned 403 (may still work in a browser)",
+      "town": "Christiansburg",
+      "category": "vehicle dealer",
+      "address": "2030 Roanoke St"
+    },
+    {
+      "check": "website-blocked",
+      "severity": "warn",
+      "id": "811fbf44-3470-40c2-8c3c-b20e14c0076a",
+      "name": "Mark Q. Anderson, Attorney At Law",
+      "detail": "http://markqandersonlaw.com returned 403 (may still work in a browser)",
+      "town": "Christiansburg",
+      "category": "attorney or law firm",
+      "address": "106 S Franklin St  Ste B2"
+    },
+    {
+      "check": "website-blocked",
+      "severity": "warn",
+      "id": "6b8d5253-a642-4151-bf59-8f4a48f87910",
+      "name": "Whitebarrel Winery-Blacksburg",
+      "detail": "http://whitebarrel.com returned 403 (may still work in a browser)",
+      "town": "Blacksburg",
+      "category": "winery",
+      "address": "103 S Main St"
+    },
+    {
+      "check": "website-blocked",
+      "severity": "warn",
+      "id": "25bca419-4605-42b8-ba3a-e0e54930d9d6",
+      "name": "The Beast of Blacksburg Pizzeria and Bar",
+      "detail": "http://www.thebeastofblacksburg.com/ returned 403 (may still work in a browser)",
+      "town": "Blacksburg",
+      "category": "restaurant",
+      "address": "860 University City Blvd"
+    },
+    {
+      "check": "broken-website",
+      "severity": "warn",
+      "id": "4909d62f-5320-4e3a-8d40-beadfceee625",
+      "name": "Cut Hair Salon Radford Va",
+      "detail": "http://thecutsalon.net → 0 <urlopen error [Errno -2] Name or service not known>",
+      "town": "Radford",
+      "category": "personal or beauty service",
+      "address": "6103 Fulk Dr Ste A"
+    },
+    {
+      "check": "website-blocked",
+      "severity": "warn",
+      "id": "3d2d3966-440f-482b-9e4f-2f100e608823",
+      "name": "Calvary United Methodist Church",
+      "detail": "http://www.umc.org returned 403 (may still work in a browser)",
+      "town": "Christiansburg",
+      "category": "christian place of worship",
+      "address": "1600 S Franklin St"
+    },
+    {
+      "check": "website-blocked",
+      "severity": "warn",
+      "id": "d44f8969-b8c5-42af-8c5b-73bac4782107",
+      "name": "Cambria Coin Laundry",
+      "detail": "http://www.cambriacornerstonelaundry.com/ returned 403 (may still work in a browser)",
+      "town": "Christiansburg",
+      "category": "laundry service",
+      "address": "1945 Cambria St NE Virginia 111"
+    },
+    {
+      "check": "broken-website",
+      "severity": "warn",
+      "id": "0f416071-0bc7-424c-9d25-96aeb97388ac",
+      "name": "Panera Bread",
+      "detail": "http://www.Paneabread.com/ → 0 <urlopen error [Errno -2] Name or service not known>",
+      "town": "Christiansburg",
+      "category": "casual eatery",
+      "address": "2610 N Franklin Street"
+    },
+    {
+      "check": "broken-website",
+      "severity": "warn",
+      "id": "fdd323c1-5ab3-4fc4-b222-fa4df3f3896d",
+      "name": "War Memorial Gymnasium",
+      "detail": "http://www.vt.edu/about/buildings/war-memorial-gymnasium.html → 404 Not Found",
+      "town": "Blacksburg",
+      "category": "gym",
+      "address": "370 Drillfield Dr"
+    },
+    {
+      "check": "broken-website",
+      "severity": "warn",
+      "id": "dd132ec7-6470-4581-8ad0-0c53727985e7",
+      "name": "Blacksburg Skatepark",
+      "detail": "https://blacksburg.gov → 404 Not Found",
+      "town": "Blacksburg",
+      "category": "skate park",
+      "address": "615 Patrick Henry Dr"
     }
   ],
   "release": "2026-11-18.0"
