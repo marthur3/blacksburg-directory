@@ -1,9 +1,96 @@
 # Changes in 2026-11-18.0 (2026-12-04)
 
-4722 listed, 0 new, 0 dropped.
+4634 listed, 0 new, 88 dropped.
 
 ## New
 - none
 
 ## Dropped
-- none
+- Alleghany Baptist Church (Professional Services) 416 Alleghany St
+- Amelia's Pizzeria & Restaurant (Food & Drink) 1130 Cambria St.
+- Au Bon Pain Kiosk (Food & Drink) 155 Otey St
+- Audiotronics (Shopping) 3615 S Main St
+- AVAIL Vapor - Blacksburg (Food & Drink) 204 S Main St
+- Big Lots (Shopping) 130 Conston Ave
+- Blacksburg KinderCare (Education) 844 University City Blvd
+- Blankenship Farm (Arts & Entertainment)
+- Brick House Pizza (Food & Drink) 311 W Main St
+- Christiansburg Livestock Market (Professional Services) 870 Park St
+- Community Housing Partners (Professional Services) 990 Cambria St NE
+- Cooks Clean Center Inc (Home & Trades) 426 W Main St
+- Don's Auto Clinic (Auto) 715 Montgomery St
+- Dudley's Landing (Fitness & Recreation) New River Dr
+- Dunkin' Donuts (Food & Drink) 2211 S Main St
+- Dunkin' Donuts (Food & Drink) 7455 Lee Highway Wilcohess
+- Dynamics Research Group (Other) 670 Sunshine Farm Ln
+- Evergreen: The Bell-Capozzi House (Lodging) 201 E Main St
+- Ferguson Bath, Kitchen & Lighting Gallery (Shopping) 325 Ferguson Dr
+- Ferguson Plumbing Supply (Shopping) 1717 W Main St
+- Fire Station Emporium (Shopping) 104 Arlington Ave
+- First Bank Of Virginia (Professional Services) 1400 Tyler Ave
+- Five Guys (Food & Drink) 400 Turner St
+- Flightgang Entertainment (Professional Services) 128 Ivywoods Ln
+- Greenbrook TMS NeuroHealth Centers - Christiansburg (Health & Medical) 2045 N Franklin St Ste D
+- H&R Block (Professional Services) 835 Radford St
+- Happy Wok (Food & Drink) 141 College Ave
+- Hello Gorgeous Boutique (Shopping) 208 S Main St
+- Hunt Brothers Pizza (Food & Drink) 1611 Wadsworth St
+- Ink Spot (Shopping) 801 University City Blvd
+- Jay's Autos Llc (Auto) 927 W Main St
+- Jh Garden Designs, Llc (Home & Trades) 675 Roanoke St
+- Joann Fabric And Crafts (Shopping) 145 Shoppers Way
+- Karen K. Terry (Health & Medical) 215 Gilbert St
+- Kmart (Shopping) 1000 Laurel St
+- Lil Bit Corny Llc (Food & Drink) 111 3rd Ave
+- Little Caesars Pizza (Food & Drink) 1200 S Main St
+- Log Cabin BBQ (Food & Drink) 781 University City Blvd
+- Lotus Garden Corporation (Food & Drink) 801 University City Blvd
+- Mail Pilot By Mindsense (Professional Services) 2020 Kraft Dr Sw  Ste 3015
+- Mamma Kitchen (Food & Drink) 1154 E Main St
+- Mattress Warehouse of Franklin (Shopping) 2435 N Franklin St
+- Mcalister's Deli (Food & Drink) 888 Prices Fork Rd
+- National Land Realty - Blacksburg (Professional Services) 3712 S Main St
+- Nbm Technologies, Inc. (Home & Trades) 2200 Kraft Dr  Ste 1350
+- O'charley's Restaurant & Bar (Food & Drink) 150 Laurel St
+- Party Central (Shopping) 1701 S Main St
+- Pathway Christian Academy (Education) 1550 Roanoke St
+- Peacocks and Hollyhocks (Shopping) 237 W Main St
+- Pil Seung Taekwondo (Fitness & Recreation) 915 Hethwood Blvd
+- Positive Alternative Radio Inc (Arts & Entertainment) 145 Jackson St NE
+- Pretzel Twister (Food & Drink) 782 New River Rd
+- Prime Photonics Lc (Professional Services) 1116 S Main St
+- Pulaski Community Youth Center (Community & Civic) 6671 Riverlawn Ct
+- QDOBA Mexican Eats (Food & Drink) 616 University City Blvd
+- Qualtrax (Professional Services) 105 Industrial Dr
+- RadioShack (Shopping) 118 Country Club Dr SW
+- Rbi Builders (Home & Trades) 6580 Valley Center Dr Ste 173
+- Redbox (Other) 2211 S Main St
+- Redbox (Other) 1220 Tyler Ave
+- Redbox (Shopping) 31 W Main St
+- Redpoint Marketing Consultants (Professional Services) 805 New Village Dr NW
+- Roberts Home Medical LLC (Shopping) 48 W Main St
+- Robinson Construction (Home & Trades) 601 Calhoun St
+- Rodeway Inn (Lodging) 100 Bristol Dr
+- Romp n' Roll Blacksburg (Arts & Entertainment) 1101 N Main St
+- Sandra K. Hayes, NP (Health & Medical) 901 Plantation Rd
+- Sati Body Arts Llc (Beauty & Personal Care) 400 N Main St
+- Sears (Shopping) 370 New River Valley Mall
+- Simon & Associates Inc (Home & Trades) 3200 Commerce St
+- Slice Queen (Food & Drink) 1202 S Main St
+- Southwest Outdoor Power Equipment (Shopping) 2114 W Main St
+- Speedway (Auto) 3980 S Main St
+- Staples (Shopping) 145 Shoppers Way
+- Stevenson Consulting, Inc. (Home & Trades) 1348 S Main St
+- Sunoco Gas Station (Auto) 3631 Radford Rd
+- The Black Hen & Bar Blue (Food & Drink) 126 Jackson St NW
+- The Blue Ridge Fudge Lady Cafe (Food & Drink) 4 W Main St  Ste 110
+- Tnt Flinchum Property Management (Professional Services) 1813 S Main St
+- U-Haul Neighborhood Dealer (Auto) 3397 Radford Rd
+- UPS Access Point location (Professional Services) 800 N Main St
+- UPS Access Point location (Professional Services) 7361 Peppers Ferry Blvd
+- VeTech Tobacco&Vape (Food & Drink) 880 university blvd suite C
+- Wade's Foods Inc (Food & Drink) 510 Roanoke St
+- Wall Bros Dairy (Professional Services) 2239 Merrimac Rd
+- Western Union (Professional Services) 1350 N Main St
+- Western Union (Professional Services) 3262 Peppers Ferry Rd
+- Xtreme Springz Trampoline Park (Fitness & Recreation) 200 Midway Plaza Dr NW
