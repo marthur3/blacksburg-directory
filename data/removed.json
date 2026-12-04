@@ -1,6 +1,24 @@
 {
   "removed": [
     {
+      "id": "3bf4b480-150b-44e2-afb4-ffe73ede3ada",
+      "name": "Aspen Motion Technologies",
+      "reason": "duplicate of Aspen Motion Technologies (f408ab4d-77c1-4a8a-bba0-4d51d5a932ee)",
+      "group": "Professional Services",
+      "category": "b2b service",
+      "town": "Radford",
+      "address": "1120 W Rock Rd"
+    },
+    {
+      "id": "aad6ff84-ddf7-425a-af06-65357ff6f573",
+      "name": "Atlantic Union Bank",
+      "reason": "duplicate of Atlantic Union Bank (da196d5b-f634-4663-bbbc-a6d95c623e0f)",
+      "group": "Professional Services",
+      "category": "bank or credit union",
+      "town": "Christiansburg",
+      "address": "105 Arbor Dr"
+    },
+    {
       "id": "99f692df-8b7b-43ab-8bbc-50edbfc046f1",
       "name": "Aztec Rental",
       "reason": "duplicate of Aztec Rental (6ba2eaca-eb35-48b3-8f18-9ab8dfd923fc)",
@@ -8,6 +26,15 @@
       "category": "event or party service",
       "town": "Christiansburg",
       "address": "412 ROANOKE St"
+    },
+    {
+      "id": "0bc54e70-94a9-44ac-94c8-1bcf27eeef92",
+      "name": "B&H Computers - Radford",
+      "reason": "duplicate of B&H Computers - Radford (b5d5e1ac-1cf0-4cee-abf7-c9e4bf270d6c)",
+      "group": "Shopping",
+      "category": "electronics store",
+      "town": "Radford",
+      "address": "7391 Peppers Ferry Blvd"
     },
     {
       "id": "67ecace5-2881-4363-8773-5eb5733b988b",
@@ -26,6 +53,15 @@
       "category": "sport or fitness facility",
       "town": "Blacksburg",
       "address": "Beamer Way"
+    },
+    {
+      "id": "bd691971-e044-417e-9a79-aaa082f2334e",
+      "name": "Bisset Park",
+      "reason": "duplicate of Bisset Park (42bd5275-426b-458e-ac3f-914b8db180e8)",
+      "group": "Fitness & Recreation",
+      "category": "park",
+      "town": "Radford",
+      "address": "49 Berkley Williams Dr"
     },
     {
       "id": "58b97d1c-15a3-4e56-802b-b7ff38f00d24",
@@ -109,6 +145,24 @@
       "address": "Buffalo Wild Wings, 460 Turner St NW"
     },
     {
+      "id": "02cd4e2f-c10f-4e55-a760-c37276b9a2b8",
+      "name": "Dalton Kitchen",
+      "reason": "duplicate of Dalton Kitchen (bb3a7835-f11d-4576-9d78-497697c8cd95)",
+      "group": "Other",
+      "category": "",
+      "town": "Radford",
+      "address": "798 Fairfax St"
+    },
+    {
+      "id": "df25f2ed-3bce-41c3-ad48-df7fd9ab90ca",
+      "name": "DUCK IN DELI #9",
+      "reason": "duplicate of DuckinDeli9 (591739ec-7086-437a-bc7a-b57cecf9f058)",
+      "group": "Auto",
+      "category": "gas station",
+      "town": "Radford",
+      "address": "2307 W MAIN ST"
+    },
+    {
       "id": "13a8299c-dfad-4d00-8ca8-615495b6fb3b",
       "name": "Edible Arrangements",
       "reason": "duplicate of Edible Arrangements (751e3120-c1b0-4bef-9d80-352696dd3069)",
@@ -116,6 +170,15 @@
       "category": "flowers and gifts store",
       "town": "Blacksburg",
       "address": "1360 S Main St"
+    },
+    {
+      "id": "0ceb2b74-85ca-4b1f-b14f-efc907868ce3",
+      "name": "Enterprise Rent-A-Car",
+      "reason": "duplicate of Enterprise Rent-a-car (c198e4c9-7d2d-45be-ba94-9f381ae298b6)",
+      "group": "Professional Services",
+      "category": "travel service",
+      "town": "Radford",
+      "address": "1500 Tyler Ave"
     },
     {
       "id": "4d6c415b-0360-480f-8cfe-57cababe5076",
@@ -208,6 +271,24 @@
       "address": "1999 S Main St"
     },
     {
+      "id": "26f0aad6-27aa-4255-8ad2-aa40fe34d70a",
+      "name": "Jeep",
+      "reason": "duplicate of Jeep (7d49a850-afff-433d-8115-483a928b1817)",
+      "group": "Auto",
+      "category": "auto dealer",
+      "town": "Christiansburg",
+      "address": "2395 Roanoke St"
+    },
+    {
+      "id": "0a7b57ba-7bf9-428e-bfdd-a0b5e99361b7",
+      "name": "John N Dalton Intermediate",
+      "reason": "duplicate of John N Dalton Intermediate (6d086214-8e64-42d1-99c0-defefe3c4dd6)",
+      "group": "Education",
+      "category": "place of learning",
+      "town": "Radford",
+      "address": "151 George St"
+    },
+    {
       "id": "e2bb8458-66e8-4e21-813b-0facd71516d8",
       "name": "John Patterson, MD",
       "reason": "duplicate of John Patterson, Md (9cf4d551-e7d9-4e6b-b675-c4be0c5c151a)",
@@ -224,6 +305,24 @@
       "category": "home service",
       "town": "Blacksburg",
       "address": "115 Kent St"
+    },
+    {
+      "id": "643e6075-4aa7-4fb0-84bf-de3846a278e6",
+      "name": "Lowe's Home Improvement",
+      "reason": "duplicate of Lowe's Home Improvement (88f23cd3-6398-43c5-92ff-3289fe326411)",
+      "group": "Shopping",
+      "category": "hardware home and garden store",
+      "town": "Radford",
+      "address": "6115 Lowes Dr"
+    },
+    {
+      "id": "05fadd39-34f5-40b9-975b-ccceb1759469",
+      "name": "Luttrell Staffing Group - Radford",
+      "reason": "duplicate of Luttrell Staffing Group - Radford (424c5bca-cefa-4836-bb42-ed0c00bbd9ff)",
+      "group": "Professional Services",
+      "category": "professional service",
+      "town": "Radford",
+      "address": "6121 Warren Newcomb Dr"
     },
     {
       "id": "6b8a7285-9fce-466a-b422-a5d0948aa85c",
@@ -251,6 +350,15 @@
       "category": "specialized health care",
       "town": "Blacksburg",
       "address": "825 Davis St Ste A"
+    },
+    {
+      "id": "d550700f-98fb-4614-a1ea-5712849deeb7",
+      "name": "McGlothlin Center for Global Education and Engagement",
+      "reason": "duplicate of McGlothlin Center for Global Education and Engagement (bd427049-d71f-41a7-b3c6-3f897d67267a)",
+      "group": "Education",
+      "category": "college university",
+      "town": "Radford",
+      "address": "801 E Main St"
     },
     {
       "id": "c6be9b06-e824-48b2-bd11-85db602ae20e",
@@ -316,6 +424,15 @@
       "address": "1655 NORTH FRANKLIN ST"
     },
     {
+      "id": "e5bd8889-b5ad-4413-a399-a9561ca04971",
+      "name": "NAPA Auto Parts",
+      "reason": "duplicate of NAPA Auto Parts (9f3fa8bf-6895-4fce-8e22-b647f35df2a9)",
+      "group": "Auto",
+      "category": "vehicle parts store",
+      "town": "Fairlawn",
+      "address": "7476 Lee Hwy"
+    },
+    {
       "id": "35626a26-a3f8-44d8-b60f-01a068a3b15f",
       "name": "National Bank - South Main",
       "reason": "duplicate of National Bank - South Main (e176d98e-e6f9-43b7-bba5-826215bf7821)",
@@ -323,6 +440,15 @@
       "category": "bank or credit union",
       "town": "Blacksburg",
       "address": "3600 S Main St"
+    },
+    {
+      "id": "5044c32a-1158-48c7-b1d0-d64226a4b57c",
+      "name": "New River Castings Co.",
+      "reason": "duplicate of New River Castings Co. (a0a58794-9f6b-41a7-b774-af8547166fd1)",
+      "group": "Professional Services",
+      "category": "professional service",
+      "town": "Radford",
+      "address": "1701 W Main St"
     },
     {
       "id": "e1118df2-ce62-408f-8f96-5de03ff3e68e",
@@ -352,6 +478,15 @@
       "address": "144 Oak Tree Blvd NW"
     },
     {
+      "id": "30b11b0f-7c68-4868-bc01-ef3d687324cd",
+      "name": "Pete Dye River Course of Virginia Tech",
+      "reason": "duplicate of Pete Dye River Course of Virginia Tech (b85b0a1c-d05c-435e-af5c-c3093793c5c9)",
+      "group": "Fitness & Recreation",
+      "category": "sport or recreation club",
+      "town": "Radford",
+      "address": "8400 River Course Dr"
+    },
+    {
       "id": "3806ed91-3598-49fb-beb7-6451d8e653a7",
       "name": "Premier Transfer And Storage, Inc.",
       "reason": "duplicate of Premier Transfer and Storage, Inc. (e1fd4584-d32d-4241-b9db-695d532d11f3)",
@@ -368,6 +503,33 @@
       "category": "religious organization",
       "town": "Blacksburg",
       "address": "4236 Prices Fork Rd"
+    },
+    {
+      "id": "0229ac0c-d6ae-4f3c-b6c7-42cfd3b0700c",
+      "name": "Radford Early Learning Center",
+      "reason": "duplicate of Radford Early Learning Center (416783e8-87de-4b4a-8092-8932596e0a79)",
+      "group": "Education",
+      "category": "preschool",
+      "town": "Radford",
+      "address": "1511 Tyler Ave"
+    },
+    {
+      "id": "3925f85c-2c68-4fa0-a00e-d4a79f177b92",
+      "name": "Radford Farmer's Market",
+      "reason": "duplicate of Radford Farmer's Market (ccb33731-bafb-44c4-9edc-7328024278dc)",
+      "group": "Shopping",
+      "category": "farmers market",
+      "town": "Radford",
+      "address": "600 Unruh Dr"
+    },
+    {
+      "id": "51dec5c5-cd17-42cf-ba79-5e49e950783a",
+      "name": "Ride A Rescue",
+      "reason": "duplicate of Ride A Rescue (ab3e6620-f919-4251-bf1b-4e20e8713bb3)",
+      "group": "Pets",
+      "category": "animal or pet service",
+      "town": "Radford",
+      "address": "100 High Meadows Pkwy"
     },
     {
       "id": "a5eaa63f-7960-4a96-98f6-b368f9ce5f7d",
@@ -422,6 +584,15 @@
       "category": "corporate or business office",
       "town": "Christiansburg",
       "address": "2400 N Franklin St"
+    },
+    {
+      "id": "d0d6f5aa-25b8-465f-851f-49435f702fe8",
+      "name": "The Center for Accessibility Services",
+      "reason": "duplicate of The Center for Accessibility Services (bb6c47ae-d40f-4201-9c8f-6095edc1bb7e)",
+      "group": "Education",
+      "category": "college university",
+      "town": "Radford",
+      "address": "801 E Main St"
     },
     {
       "id": "4dace5c8-8bd0-4aae-a9cd-115facef9c38",
@@ -532,6 +703,15 @@
       "address": "400 Cambria St NW"
     },
     {
+      "id": "ed0a0985-ac70-459a-9196-0e4dd4f62cee",
+      "name": "Wendy's",
+      "reason": "duplicate of Wendy's (ef459c90-1dac-4fa9-8a41-9016eff90e25)",
+      "group": "Food & Drink",
+      "category": "fast food restaurant",
+      "town": "Radford",
+      "address": "801 E Main St"
+    },
+    {
       "id": "507ecf3a-7c0d-4657-ac5f-e0114df5d53e",
       "name": "Aéroport du Virginia Tech",
       "reason": "not a business (airport)",
@@ -586,6 +766,24 @@
       "address": "2115 Roanoke St"
     },
     {
+      "id": "ab0d070d-85ac-4d4b-b23b-81690fb50a5b",
+      "name": "Byte Federal Bitcoin ATM (101 Corner)",
+      "reason": "not a business (atm or kiosk)",
+      "group": "Other",
+      "category": "",
+      "town": "Radford",
+      "address": "1123 Fairfax St Acc"
+    },
+    {
+      "id": "41f671ac-dfe9-4734-8785-88ce8c2ec64a",
+      "name": "Coinstar Kiosk",
+      "reason": "not a business (atm or kiosk)",
+      "group": "Professional Services",
+      "category": "financial service",
+      "town": "Radford",
+      "address": "7373 Peppers Ferry Boulevard"
+    },
+    {
       "id": "cc8c87c3-c8d3-46dd-9d4e-a558aafda403",
       "name": "Coinstar Kiosk",
       "reason": "not a business (atm or kiosk)",
@@ -611,6 +809,24 @@
       "category": "financial service",
       "town": "Blacksburg",
       "address": "903 University City Boulevard"
+    },
+    {
+      "id": "789b6915-dbb4-4af1-8474-e635c9e7c883",
+      "name": "Coinstar Kiosk - Bitcoin ATM",
+      "reason": "not a business (atm or kiosk)",
+      "group": "Professional Services",
+      "category": "financial service",
+      "town": "Radford",
+      "address": "1200 Tyler Avenue"
+    },
+    {
+      "id": "69999ae0-5a04-46ff-af39-dfdb33ccee45",
+      "name": "Coinstar Kiosk - Bitcoin ATM",
+      "reason": "not a business (atm or kiosk)",
+      "group": "Professional Services",
+      "category": "financial service",
+      "town": "Fairlawn",
+      "address": "7480 Lee Highway"
     },
     {
       "id": "ff09f954-94fb-4fae-96af-c2eb6d1b904d",
@@ -656,6 +872,24 @@
       "category": "financial service",
       "town": "Christiansburg",
       "address": "1530 Roanoke Street"
+    },
+    {
+      "id": "7fef25ea-ff78-4d96-b936-4d9243c2c1ad",
+      "name": "ecoATM",
+      "reason": "not a business (atm or kiosk)",
+      "group": "Other",
+      "category": "",
+      "town": "Fairlawn",
+      "address": "7373 Peppers Ferry Blvd"
+    },
+    {
+      "id": "7e5ee697-ec37-4232-8abf-2e232ab81307",
+      "name": "ecoATM",
+      "reason": "not a business (atm or kiosk)",
+      "group": "Other",
+      "category": "",
+      "town": "Fairlawn",
+      "address": "7480 Lee Hwy"
     },
     {
       "id": "0d342fb2-50a6-412c-a81f-481994fb7a31",
@@ -748,6 +982,24 @@
       "address": "1327 Perry St"
     },
     {
+      "id": "6fb4b038-806f-4290-85cc-a605dfd39fea",
+      "name": "Center for Diversity and Inclusion",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Radford",
+      "address": "2021 E Main St"
+    },
+    {
+      "id": "8fb7a9ab-364e-459f-bfe7-260217be6451",
+      "name": "Center for Diversity and Inclusion",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Radford",
+      "address": "2021 E Main St"
+    },
+    {
       "id": "ff16d49b-b120-46b9-80e0-55d82cb6dc63",
       "name": "Center For Unit Load Design",
       "reason": "not a business (campus building)",
@@ -782,6 +1034,15 @@
       "category": "campus building",
       "town": "Blacksburg",
       "address": "790 Washington St SE"
+    },
+    {
+      "id": "8968bf30-a518-438d-bfe0-4b3836c62ca3",
+      "name": "Covington Center",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Radford",
+      "address": "801 E Main St"
     },
     {
       "id": "222cbf5e-ed84-4661-bb32-d64b945cb77b",
@@ -847,6 +1108,15 @@
       "address": "1387 Virginia Tech"
     },
     {
+      "id": "af07cf25-9391-47f2-9782-0db58bbfd370",
+      "name": "Gilbert Real Estate",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Radford",
+      "address": "618 Calhoun St"
+    },
+    {
       "id": "3c7db5a3-b5db-4ada-9655-d8d2bd49b9ef",
       "name": "Goodwin Hall",
       "reason": "not a business (campus building)",
@@ -899,6 +1169,15 @@
       "category": "campus building",
       "town": "Blacksburg",
       "address": "210 Virginia St"
+    },
+    {
+      "id": "6c3643c9-3c64-46d9-a18b-7b9904315024",
+      "name": "Heth Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Radford",
+      "address": "801 E Main St"
     },
     {
       "id": "6a66d1c1-3d6b-4fec-840d-1f0bfc403bfc",
@@ -1108,6 +1387,24 @@
       "address": "610 Washington St SE"
     },
     {
+      "id": "206c48f6-1952-4242-81e3-74b0017eafdd",
+      "name": "Peters Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Radford",
+      "address": ""
+    },
+    {
+      "id": "94f31a86-ccde-4810-a294-330e4ec7d6d4",
+      "name": "Porterfield Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Radford",
+      "address": ""
+    },
+    {
       "id": "abca7e75-b5ec-4bc0-ac7b-9e6d8932fb65",
       "name": "Price Hall",
       "reason": "not a business (campus building)",
@@ -1115,6 +1412,15 @@
       "category": "campus building",
       "town": "Blacksburg",
       "address": "170 Virginia Tech"
+    },
+    {
+      "id": "2ab096ec-147b-45e9-85d8-4a1f7c05545a",
+      "name": "Radford ACM",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Radford",
+      "address": "801 E Main St"
     },
     {
       "id": "40cb6753-8da3-449c-998d-b07e58a6e46f",
@@ -1315,6 +1621,15 @@
       "address": "3500 Transportation Research Plz"
     },
     {
+      "id": "62fee996-0f45-4dcc-ab77-86d339ba6b8d",
+      "name": "Waldron Hall - Radford University",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Radford",
+      "address": "799 Davis St"
+    },
+    {
       "id": "64cf714a-3d85-4aae-8fc1-75edcbe6c290",
       "name": "Wallace Hall",
       "reason": "not a business (campus building)",
@@ -1340,6 +1655,447 @@
       "category": "campus building",
       "town": "Blacksburg",
       "address": "890 Drillfield Dr"
+    },
+    {
+      "id": "82531d0e-98b0-4c5c-82da-dacd7db6d9fe",
+      "name": "Young Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Radford",
+      "address": "Radford University, 801 E Main St"
+    },
+    {
+      "id": "fa3590d0-1723-432d-8f2e-f791c032445a",
+      "name": "Palmridge Properties Limited - Kabwe",
+      "reason": "not a business (foreign geocoding)",
+      "group": "Professional Services",
+      "category": "real estate service",
+      "town": "Christiansburg",
+      "address": "695 Independence Blvd"
+    },
+    {
+      "id": "6a07ca6e-8f7b-405b-82a0-bd038488f53b",
+      "name": "にっしんあさだ接骨院",
+      "reason": "not a business (foreign geocoding)",
+      "group": "Health & Medical",
+      "category": "health care",
+      "town": "Christiansburg",
+      "address": "浅田町東前田36-8-2"
+    },
+    {
+      "id": "85d8a1a7-55ca-4a82-bc76-e9dc7d2c59da",
+      "name": "1711 Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Blacksburg",
+      "address": "1711 Whipple Dr"
+    },
+    {
+      "id": "91e3c698-b0a4-47cf-8b37-ebea7692032d",
+      "name": "Arbors Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Blacksburg",
+      "address": "777 Triangle St Apt 301"
+    },
+    {
+      "id": "feb33c2b-13ec-4626-bd92-e86506856a2a",
+      "name": "Bolte Development Corporation",
+      "reason": "not a business (housing)",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Blacksburg",
+      "address": "1531 S Main St"
+    },
+    {
+      "id": "18ded847-917e-4881-89ee-99d2b5a79d06",
+      "name": "Cambridge Square Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Blacksburg",
+      "address": "1805 Whipple Dr"
+    },
+    {
+      "id": "ffc5e5b1-20fb-4934-aef1-4fbaf9915686",
+      "name": "Cedar Crest Townhomes",
+      "reason": "not a business (housing)",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Blacksburg",
+      "address": "1325 Brighton Ct"
+    },
+    {
+      "id": "69254eea-9625-4eb0-b77f-7a78832f63f7",
+      "name": "Cedar Pointe Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Blacksburg",
+      "address": "200 Cedar Pointe Dr"
+    },
+    {
+      "id": "d9b4de4b-1561-47cb-a5c8-771609995698",
+      "name": "Cedarfield Apartments and Townhomes",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Blacksburg",
+      "address": "200 Old Cedarfield Dr"
+    },
+    {
+      "id": "483744f7-ef5e-474e-9135-49c44df736b4",
+      "name": "Chasewood Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Blacksburg",
+      "address": "1304 University City Blvd"
+    },
+    {
+      "id": "e3643f88-b69c-4d0f-acd0-1b1dee305280",
+      "name": "Copper Beech Radford Apartments",
+      "reason": "not a business (housing)",
+      "group": "Other",
+      "category": "rental service",
+      "town": "Radford",
+      "address": "406 Sanford Street"
+    },
+    {
+      "id": "37e0559f-067b-4508-a221-a20109cd2936",
+      "name": "Copper Beech Townhomes",
+      "reason": "not a business (housing)",
+      "group": "Professional Services",
+      "category": "condominium",
+      "town": "Radford",
+      "address": "406 Sanford St"
+    },
+    {
+      "id": "66dae00f-a360-49aa-8812-278ace27d9f6",
+      "name": "Crestview Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Christiansburg",
+      "address": "309 Pepper St SE Unit C"
+    },
+    {
+      "id": "7349d52d-5efd-411a-b7ec-68ce44b93fbb",
+      "name": "Crossing At Knollwood Apartments",
+      "reason": "not a business (housing)",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Blacksburg",
+      "address": "303 N Knollwood Dr  Ste 6101"
+    },
+    {
+      "id": "5aa6ad13-5234-475c-bb60-0d65c06d72e2",
+      "name": "Fairfax Village Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Radford",
+      "address": "332 Fairfax St Acc"
+    },
+    {
+      "id": "99ac65f6-df20-4e98-a34d-fd2b22c3b7ff",
+      "name": "Fieldstone Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Blacksburg",
+      "address": "300 Fieldstone Ln"
+    },
+    {
+      "id": "f899fcbf-b1cd-4157-b113-0f80bc144b52",
+      "name": "Fourteen35",
+      "reason": "not a business (housing)",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Blacksburg",
+      "address": "1435 Toms Creek Rd"
+    },
+    {
+      "id": "7eb74509-fd47-469c-a2d9-502c25036843",
+      "name": "Foxridge Apartments",
+      "reason": "not a business (housing)",
+      "group": "Lodging",
+      "category": "lodging",
+      "town": "Blacksburg",
+      "address": "705 Stroubles Creek Rd"
+    },
+    {
+      "id": "b6c03049-48f5-4f53-a58b-0675d554a648",
+      "name": "Foxridge Collegiate Apartment Homes",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Blacksburg",
+      "address": "750 Hethwood Blvd #100G"
+    },
+    {
+      "id": "9b3f446e-6116-4772-a569-b66cc1737513",
+      "name": "Greenhill Apartments",
+      "reason": "not a business (housing)",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Radford",
+      "address": "1 New River Dr"
+    },
+    {
+      "id": "1ba94639-b3c5-474b-877d-c5071f8daeb8",
+      "name": "Harding Avenue Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Blacksburg",
+      "address": "Harding Ave"
+    },
+    {
+      "id": "b72cd3b9-34af-4aa1-9af3-176ff6e83e5e",
+      "name": "Hethwood Apartment Homes",
+      "reason": "not a business (housing)",
+      "group": "Other",
+      "category": "rental service",
+      "town": "Blacksburg",
+      "address": "750 Hethwood Blvd Ste 100G"
+    },
+    {
+      "id": "44ecaeca-4b0f-47c1-96d6-11c1aff56bf2",
+      "name": "Hub Blacksburg",
+      "reason": "not a business (housing)",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Blacksburg",
+      "address": "1201 Snyder Lane"
+    },
+    {
+      "id": "39ab055a-19e1-4e0c-bef1-9ef06301c201",
+      "name": "Jefferson Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Blacksburg",
+      "address": "614 Washington St SE # 8"
+    },
+    {
+      "id": "33f8e26e-a751-4962-bc1e-ed5a849abd3d",
+      "name": "Lantern Ridge Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Blacksburg",
+      "address": "401 Fairfax Rd"
+    },
+    {
+      "id": "b6d83bd5-072d-4bdd-8a6c-7b5c33efc828",
+      "name": "Linden Green Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Christiansburg",
+      "address": "1600 Simpson Rd NE"
+    },
+    {
+      "id": "25ed82c1-14a8-49f6-9af1-d7407c67fa7b",
+      "name": "Linden Grove Apartments",
+      "reason": "not a business (housing)",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Christiansburg",
+      "address": "240 Countrie Dr"
+    },
+    {
+      "id": "d44e3626-e89a-458a-8585-4aa6519e96f4",
+      "name": "Maple Ridge Townhomes",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Blacksburg",
+      "address": "344 Red Maple Dr"
+    },
+    {
+      "id": "0ae0d8d7-db3b-4b15-bd23-e5b3b40954c4",
+      "name": "New River Overlook Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Radford",
+      "address": "300 Jeffries Dr Unit G10"
+    },
+    {
+      "id": "4ccf9b15-8b30-4a1c-9227-51ed3c84ce04",
+      "name": "Norwood Station Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Radford",
+      "address": "123 E Main St"
+    },
+    {
+      "id": "f6c11f62-8823-489c-af0a-a24d6e50c86c",
+      "name": "Nugget Ridge Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Christiansburg",
+      "address": "100 Nugget Ridge Rd"
+    },
+    {
+      "id": "c2360719-17c9-4f5d-8a17-6504921455e5",
+      "name": "Park37",
+      "reason": "not a business (housing)",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Blacksburg",
+      "address": "1222 Patrick Henry Dr"
+    },
+    {
+      "id": "d1eeeed1-1bab-49c0-b9a3-1b3998c3312a",
+      "name": "Ridgeview Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Blacksburg",
+      "address": "776 Triangle St Apt 455"
+    },
+    {
+      "id": "947b4796-e46e-4611-886a-8f598567a889",
+      "name": "Ridgewood Place Senior Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Radford",
+      "address": "109 Ridgewood Ln"
+    },
+    {
+      "id": "af40d28e-3174-4a34-b468-137a562e1bb2",
+      "name": "Ridgewood Village Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Blacksburg",
+      "address": "400 Fairfax Rd"
+    },
+    {
+      "id": "c4f6ab10-44a0-4ad6-b7a5-0a5bfed6e119",
+      "name": "Riverbend Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Radford",
+      "address": "108 Midkiff Ln"
+    },
+    {
+      "id": "3fb3b488-b787-4301-bc08-1a550164155b",
+      "name": "Roanoke Street Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Blacksburg",
+      "address": "506 Jackson St NE Apt A"
+    },
+    {
+      "id": "86154549-2075-4eae-8d6a-6fadfdc67533",
+      "name": "Shawnee Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Blacksburg",
+      "address": "1222 University City Blvd"
+    },
+    {
+      "id": "a4557f35-ae71-48f6-8d63-af291384c4f0",
+      "name": "Shenandoah Townhomes",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Blacksburg",
+      "address": "Shenandoah Cir"
+    },
+    {
+      "id": "3a1243b4-0d02-480e-9f39-ff9f199a537f",
+      "name": "Smith's Landing Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Blacksburg",
+      "address": "870 Plantation Rd"
+    },
+    {
+      "id": "a11982a3-2615-475a-8bf2-1f3886d9205f",
+      "name": "Terrace View",
+      "reason": "not a business (housing)",
+      "group": "Professional Services",
+      "category": "condominium",
+      "town": "Blacksburg",
+      "address": "301 Hunt Club Rd"
+    },
+    {
+      "id": "936e3dd1-fc1b-4b70-92f3-931271756122",
+      "name": "Terrace View Apartments",
+      "reason": "not a business (housing)",
+      "group": "Lodging",
+      "category": "lodging",
+      "town": "Blacksburg",
+      "address": "413 Hunt Club Rd"
+    },
+    {
+      "id": "f9b43bf3-96fe-4590-a85d-4d5352e933cc",
+      "name": "The Edge Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Blacksburg",
+      "address": "321 Edge Way"
+    },
+    {
+      "id": "70ac7569-3404-47ed-a496-9d958d2753eb",
+      "name": "The Village at Blacksburg",
+      "reason": "not a business (housing)",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Blacksburg",
+      "address": "1600 Patrick Henry Dr"
+    },
+    {
+      "id": "7807a61c-c3ac-4dcf-a45f-b0fb5e82cb37",
+      "name": "Turner NW Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Blacksburg",
+      "address": "208 Turner St NW"
+    },
+    {
+      "id": "c1f79f17-01ff-4d59-b559-7da27aa08804",
+      "name": "Vue Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Blacksburg",
+      "address": "1906 Research Center Dr"
+    },
+    {
+      "id": "f64a10f7-da82-4f69-a74b-604a05b0056a",
+      "name": "Willow Woods Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Radford",
+      "address": "222 Allen Ave"
+    },
+    {
+      "id": "f424a63e-b6c4-4c1d-991e-e1652f6d4301",
+      "name": "Windsor Hills Apartments",
+      "reason": "not a business (housing)",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Blacksburg",
+      "address": "200 Hampton Ct"
     },
     {
       "id": "63a86da8-24fd-417c-84d4-b40dfea82982",
@@ -1414,6 +2170,24 @@
       "address": ""
     },
     {
+      "id": "478d75af-a013-42fb-9217-1aee11376a45",
+      "name": "'\"The Sandbar\" Campground@ New River Park",
+      "reason": "outside service area",
+      "group": "Arts & Entertainment",
+      "category": "historic site",
+      "town": "Newport",
+      "address": "155 New River Park Ln"
+    },
+    {
+      "id": "9aee7aa9-eab8-41d6-b78e-8b713a8f66db",
+      "name": "114 Motors",
+      "reason": "outside service area",
+      "group": "Auto",
+      "category": "auto dealer",
+      "town": "Fairlawn",
+      "address": "7421 Peppers Ferry Blvd"
+    },
+    {
       "id": "163c48a4-00cf-4867-8b39-7457b5303d03",
       "name": "A-1 Heating & Cooling",
       "reason": "outside service area",
@@ -1421,6 +2195,141 @@
       "category": "home service",
       "town": "Newport",
       "address": "108 Spruce Run Rd"
+    },
+    {
+      "id": "575268f5-b7af-4d6a-8633-980907644bcf",
+      "name": "Aaron's Rent To Own",
+      "reason": "outside service area",
+      "group": "Shopping",
+      "category": "hardware home and garden store",
+      "town": "Fairlawn",
+      "address": "7333 Peppers Ferry Blvd"
+    },
+    {
+      "id": "7cf097d0-79ee-401e-9ecf-45950cb2321a",
+      "name": "Ameriprise Financial",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "financial service",
+      "town": "Fairlawn",
+      "address": "7350 Peppers Ferry Blvd Ste C"
+    },
+    {
+      "id": "9b4ac99c-6743-4e5a-8ea7-69b33ff743fe",
+      "name": "Approved Cash",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "financial service",
+      "town": "Fairlawn",
+      "address": "7347 Peppers Ferry Blvd"
+    },
+    {
+      "id": "b6d72310-d76d-405d-b1f9-0ab4bf082fca",
+      "name": "AutoZone",
+      "reason": "outside service area",
+      "group": "Auto",
+      "category": "vehicle parts store",
+      "town": "Fairlawn",
+      "address": "7351 Lee Hwy"
+    },
+    {
+      "id": "4f9f387a-f31c-494f-95c5-d10c06d7a71a",
+      "name": "Badcock Home Furniture &more",
+      "reason": "outside service area",
+      "group": "Shopping",
+      "category": "hardware home and garden store",
+      "town": "Fairlawn",
+      "address": "7327 Peppers Ferry Blvd  Apt B"
+    },
+    {
+      "id": "ca285c7a-113d-4e2d-8177-3c519626ca06",
+      "name": "Bank Of Floyd",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "bank or credit union",
+      "town": "Fairlawn",
+      "address": "7349 Peppers Ferry Blvd"
+    },
+    {
+      "id": "8aa7e0a2-572c-4be6-a2c7-a2c5db3a360d",
+      "name": "Belspring Baptist Church",
+      "reason": "outside service area",
+      "group": "Community & Civic",
+      "category": "christian place of worship",
+      "town": "Belspring",
+      "address": "2r058, 6866 Depot Rd"
+    },
+    {
+      "id": "bbe2c8c1-d8cb-490b-8afe-9e5aab592587",
+      "name": "Ben Tuck - Financial Advisor, Ameriprise Financial Services, LLC",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "",
+      "town": "Fairlawn",
+      "address": "7350 Peppers Ferry Blvd Ste C"
+    },
+    {
+      "id": "d47bf0b3-39ae-4db0-a521-86a3cd339b8e",
+      "name": "Blue Rhino Propane Exchange",
+      "reason": "outside service area",
+      "group": "Shopping",
+      "category": "supplier or distributor",
+      "town": "Fairlawn",
+      "address": "7373 Peppers Ferry Blvd Ste W"
+    },
+    {
+      "id": "e285e33a-34b0-45b8-8b9a-da0a9288d4fe",
+      "name": "Blue Rhino Propane Exchange",
+      "reason": "outside service area",
+      "group": "Shopping",
+      "category": "supplier or distributor",
+      "town": "Fairlawn",
+      "address": "7480 Lee Hwy"
+    },
+    {
+      "id": "9b2df365-8782-4139-8d18-9c461aa1e07a",
+      "name": "Blue Ridge Christian Camp",
+      "reason": "outside service area",
+      "group": "Lodging",
+      "category": "campground",
+      "town": "Montgomery County",
+      "address": "1751 Sterling Dr"
+    },
+    {
+      "id": "8e99c4ef-02b1-44a1-b2ae-ac575dadd922",
+      "name": "Caribbean Tan",
+      "reason": "outside service area",
+      "group": "Beauty & Personal Care",
+      "category": "personal or beauty service",
+      "town": "Fairlawn",
+      "address": "6103 Fulk Dr Ste B"
+    },
+    {
+      "id": "f93a8d3c-332e-4cc3-8b61-ceafb98603fd",
+      "name": "Christian Life Counseling Of Swva: Lisa F. Pugh, Lpc,",
+      "reason": "outside service area",
+      "group": "Health & Medical",
+      "category": "behavioral or mental health clinic",
+      "town": "Fairlawn",
+      "address": "6580 Valley Center Dr  Ste 159"
+    },
+    {
+      "id": "eda582a9-15c6-455d-bf74-3b49ecd2f315",
+      "name": "Circle K",
+      "reason": "outside service area",
+      "group": "Shopping",
+      "category": "convenience store",
+      "town": "Fairlawn",
+      "address": "7391 Peppers Ferry Blvd"
+    },
+    {
+      "id": "f83955b7-95e0-4af6-8f02-0edc83e22f1e",
+      "name": "Cook Out",
+      "reason": "outside service area",
+      "group": "Food & Drink",
+      "category": "restaurant",
+      "town": "Fairlawn",
+      "address": "7400 Lee Hwy"
     },
     {
       "id": "c86b4046-94ac-458f-9adc-a7699e2a6b85",
@@ -1432,6 +2341,141 @@
       "address": "600 N Main St Ste B"
     },
     {
+      "id": "ee5dc0ae-3b65-47ca-9c81-03d4b5018fa2",
+      "name": "Cultivate Financial Planning",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "financial service",
+      "town": "Fairlawn",
+      "address": "7211 Lee Hwy  Ste 600"
+    },
+    {
+      "id": "dca72c51-b82d-4134-ba6a-d1a462ede4f1",
+      "name": "Cumulus Broadcasting Inc",
+      "reason": "outside service area",
+      "group": "Arts & Entertainment",
+      "category": "radio station",
+      "town": "Fairlawn",
+      "address": "7080 Lee Hwy"
+    },
+    {
+      "id": "cb1181b2-f5a1-436a-8c40-4da5694ed470",
+      "name": "Delaney's Kitchen",
+      "reason": "outside service area",
+      "group": "Food & Drink",
+      "category": "restaurant",
+      "town": "Fairlawn",
+      "address": "7554 Peppers Ferry Blvd"
+    },
+    {
+      "id": "b81baa45-e4a7-4452-9425-5eb68126bbb7",
+      "name": "Dh Building & Investments, Inc",
+      "reason": "outside service area",
+      "group": "Home & Trades",
+      "category": "home service",
+      "town": "Fairlawn",
+      "address": "6580 Valley Center Dr  Ste 173"
+    },
+    {
+      "id": "7f23bc09-4747-440b-be60-9741ebc5ec3c",
+      "name": "Dogwood Lodge",
+      "reason": "outside service area",
+      "group": "Lodging",
+      "category": "hotel",
+      "town": "Fairlawn",
+      "address": "7073 Lee Hwy"
+    },
+    {
+      "id": "db5c16ba-2d01-4b5e-9946-d3a197db7b45",
+      "name": "Drewco Enterprises",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "corporate or business office",
+      "town": "Fairlawn",
+      "address": "7168 Harry L Brown Rd"
+    },
+    {
+      "id": "65f8e64b-a687-4673-a851-138fbeb2be04",
+      "name": "Dunkin Donuts",
+      "reason": "outside service area",
+      "group": "Food & Drink",
+      "category": "fast food restaurant",
+      "town": "Fairlawn",
+      "address": "7357 Round House St"
+    },
+    {
+      "id": "701528d9-4af5-45b2-99fd-0d545b93926d",
+      "name": "Eleven West",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "b2b office and professional service",
+      "town": "Fairlawn",
+      "address": "6598 New River Rd"
+    },
+    {
+      "id": "91b7fd09-66a0-4722-b54a-da7b4b018c16",
+      "name": "Executive Motel",
+      "reason": "outside service area",
+      "group": "Lodging",
+      "category": "hotel",
+      "town": "Fairlawn",
+      "address": "7498 Lee Hwy"
+    },
+    {
+      "id": "57c33c91-3efc-48d9-b996-545714d96ed1",
+      "name": "Express",
+      "reason": "outside service area",
+      "group": "Shopping",
+      "category": "fashion and apparel store",
+      "town": "Fairlawn",
+      "address": "7395 Peppers Ferry Blvd"
+    },
+    {
+      "id": "9311fa4c-7552-4694-bb0c-7fb636d94beb",
+      "name": "Fairlawn Family Dental",
+      "reason": "outside service area",
+      "group": "Health & Medical",
+      "category": "dental clinic",
+      "town": "Fairlawn",
+      "address": "6051 Belspring Rd"
+    },
+    {
+      "id": "b3034ec6-7651-4d89-b50f-55ccce5e6be2",
+      "name": "Fairlawn Grace Brethren",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "real estate service",
+      "town": "Fairlawn",
+      "address": "6893 Mills Ave"
+    },
+    {
+      "id": "b9685dcb-635a-4d22-bd14-06d73c979a3c",
+      "name": "Fairlawn Tax & Bookkeeping Inc",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "financial service",
+      "town": "Fairlawn",
+      "address": "7351 Peppers Ferry Blvd"
+    },
+    {
+      "id": "2f54cb0b-e040-47bc-8fe9-0b23c0059f42",
+      "name": "Fairlawn Tobacco And Vape",
+      "reason": "outside service area",
+      "group": "Food & Drink",
+      "category": "food and beverage store",
+      "town": "Fairlawn",
+      "address": "7460 Lee Hwy"
+    },
+    {
+      "id": "f56216a7-3b8c-4448-8227-41d4894be0e3",
+      "name": "Flying Doves Memories",
+      "reason": "outside service area",
+      "group": "Arts & Entertainment",
+      "category": "event or party service",
+      "town": "Parrott",
+      "address": "7958 Parrott River Rd"
+    },
+    {
       "id": "18d8ed87-5e5e-4c80-94b6-4fd7fe34f7a3",
       "name": "Flying Fur",
       "reason": "outside service area",
@@ -1439,6 +2483,15 @@
       "category": "animal or pet service",
       "town": "Newport",
       "address": "8889 Virginia Ave"
+    },
+    {
+      "id": "3cd18a5a-3b94-479a-b4e9-d89f754944f7",
+      "name": "Food Lion",
+      "reason": "outside service area",
+      "group": "Food & Drink",
+      "category": "food and beverage store",
+      "town": "Fairlawn",
+      "address": "7327 Peppers Ferry Blvd"
     },
     {
       "id": "11a87e60-c1fc-4bb9-ba0b-c92f205cf038",
@@ -1450,6 +2503,141 @@
       "address": "901 Jefferson St Ste S1"
     },
     {
+      "id": "fb53310e-3cc4-404c-befd-46389f5d9d57",
+      "name": "Goodwill",
+      "reason": "outside service area",
+      "group": "Shopping",
+      "category": "second hand store",
+      "town": "Fairlawn",
+      "address": "7489 Lee Highway"
+    },
+    {
+      "id": "0be7ba81-652b-4baa-abec-e4336015303a",
+      "name": "H T Bowling Inc",
+      "reason": "outside service area",
+      "group": "Home & Trades",
+      "category": "home service",
+      "town": "Fairlawn",
+      "address": "6629 Hickman Cemetery Rd"
+    },
+    {
+      "id": "06a8a5b1-8cc8-443e-a9e2-8e8c52671261",
+      "name": "H&R Block",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "financial service",
+      "town": "Fairlawn",
+      "address": "7373 Peppers Ferry Blvd"
+    },
+    {
+      "id": "87bbb540-abc1-45f5-a269-73bde3c3f9d1",
+      "name": "Happy Nails",
+      "reason": "outside service area",
+      "group": "Beauty & Personal Care",
+      "category": "personal or beauty service",
+      "town": "Fairlawn",
+      "address": "7391 Peppers Ferry Blvd"
+    },
+    {
+      "id": "3f470fb6-608f-44de-bdf2-a50a05fb8143",
+      "name": "J & J Sales and Salvage",
+      "reason": "outside service area",
+      "group": "Auto",
+      "category": "automotive service",
+      "town": "Fairlawn",
+      "address": "7054 Falling Branch Rd"
+    },
+    {
+      "id": "339a27d8-d3a0-4615-8972-8cd82a95b1ce",
+      "name": "Jaclyn's Hallmark Shop",
+      "reason": "outside service area",
+      "group": "Shopping",
+      "category": "flowers and gifts store",
+      "town": "Fairlawn",
+      "address": "7393 Peppers Ferry Blvd"
+    },
+    {
+      "id": "e1c66b6b-6583-4c27-ac18-d49369e7f5d3",
+      "name": "James Mumaw - Private Wealth Advisor, Ameriprise Financial Services, Llc",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "financial service",
+      "town": "Fairlawn",
+      "address": "7350 Peppers Ferry Blvd  Ste C"
+    },
+    {
+      "id": "2de2e583-51c6-4d55-9fbe-7e3a587c2c9c",
+      "name": "KeyMe Locksmiths",
+      "reason": "outside service area",
+      "group": "Home & Trades",
+      "category": "home service",
+      "town": "Fairlawn",
+      "address": "7480 Lee Highway"
+    },
+    {
+      "id": "deaa72e3-6003-4069-b0ed-8e193fc2797c",
+      "name": "Luttrell Staffing Group - Radford",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "",
+      "town": "Fairlawn",
+      "address": "7393 Peppers Ferry Blvd Ste 9"
+    },
+    {
+      "id": "70dd0faa-5b5b-40a8-940c-201ad412d49b",
+      "name": "Matt Hagan Outdoors",
+      "reason": "outside service area",
+      "group": "Shopping",
+      "category": "sporting goods store",
+      "town": "Fairlawn",
+      "address": "7327 Peppers Ferry Blvd"
+    },
+    {
+      "id": "48110168-d313-4f10-ac53-33fc74325d7a",
+      "name": "Metal Processing Inc",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "technical service",
+      "town": "Fairlawn",
+      "address": "6693 Viscoe Rd"
+    },
+    {
+      "id": "2ed0f770-6092-4285-90ac-4309471e18f3",
+      "name": "Minute Key",
+      "reason": "outside service area",
+      "group": "Home & Trades",
+      "category": "home service",
+      "town": "Fairlawn",
+      "address": "6115 Fulk Dr"
+    },
+    {
+      "id": "ee16b572-323f-4131-b554-f13d91f7655f",
+      "name": "minuteKEY",
+      "reason": "outside service area",
+      "group": "Home & Trades",
+      "category": "home service",
+      "town": "Fairlawn",
+      "address": "7373 Peppers Ferry Blvd"
+    },
+    {
+      "id": "c815bf83-050f-48f2-a220-e8cece28b525",
+      "name": "MoneyGram",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "financial service",
+      "town": "Fairlawn",
+      "address": "7373 Peppers Ferry Boulevard"
+    },
+    {
+      "id": "9dc28bdd-102f-4fdb-b529-5dd206005e3d",
+      "name": "Monticello Media, Llc. Dba New River Radio Group",
+      "reason": "outside service area",
+      "group": "Arts & Entertainment",
+      "category": "radio station",
+      "town": "Fairlawn",
+      "address": "7080 Lee Hwy"
+    },
+    {
       "id": "40e251ba-6c3b-4e36-a1be-af51693f85a3",
       "name": "MW ProBuild, LTD.",
       "reason": "outside service area",
@@ -1457,6 +2645,60 @@
       "category": "building or construction service",
       "town": "Roanoke",
       "address": ""
+    },
+    {
+      "id": "9f3fa8bf-6895-4fce-8e22-b647f35df2a9",
+      "name": "NAPA Auto Parts",
+      "reason": "outside service area",
+      "group": "Auto",
+      "category": "vehicle parts store",
+      "town": "Fairlawn",
+      "address": "7476 Lee Hwy"
+    },
+    {
+      "id": "3fc385f7-4e6e-4aeb-afa6-cc36b9effbd9",
+      "name": "New River Park Campground - Newport Virginia",
+      "reason": "outside service area",
+      "group": "Lodging",
+      "category": "rv park",
+      "town": "Newport",
+      "address": "115 New River Park Ln"
+    },
+    {
+      "id": "70fd11b6-80f4-4cc0-ab2e-2c0e85a47275",
+      "name": "New River Valley Business Center",
+      "reason": "outside service area",
+      "group": "Community & Civic",
+      "category": "civic organization",
+      "town": "Fairlawn",
+      "address": "6580 Valley Center Dr Ste 302"
+    },
+    {
+      "id": "ce87051e-8bc6-445f-aef6-c63cf74e27aa",
+      "name": "New River Valley Regional Commission",
+      "reason": "outside service area",
+      "group": "Community & Civic",
+      "category": "government office",
+      "town": "Fairlawn",
+      "address": "6580 Valley Center Dr  Ste 124"
+    },
+    {
+      "id": "8aba7348-d8f0-4ff1-8e11-a9b4434b85d9",
+      "name": "Nobby's Kitchen",
+      "reason": "outside service area",
+      "group": "Food & Drink",
+      "category": "restaurant",
+      "town": "Fairlawn",
+      "address": "1700 1st St"
+    },
+    {
+      "id": "da368ba9-b08e-4ca9-8de0-ac940acab626",
+      "name": "Northside Service Station",
+      "reason": "outside service area",
+      "group": "Auto",
+      "category": "gas station",
+      "town": "Fairlawn",
+      "address": "7447 Lee Hwy"
     },
     {
       "id": "7c8288f6-e5ef-4bec-a003-e38439a90e17",
@@ -1468,6 +2710,141 @@
       "address": "4419 Crockett Ave"
     },
     {
+      "id": "f16feda4-2088-4954-909f-6db28383a254",
+      "name": "NRV Volvo Fitness Center",
+      "reason": "outside service area",
+      "group": "Fitness & Recreation",
+      "category": "sports and recreation",
+      "town": "Dublin",
+      "address": "New River Valley Truck Plant FCU, 4881 Cougar Trail Rd"
+    },
+    {
+      "id": "b6513492-c4cc-4daa-8971-5946be162e0f",
+      "name": "Ntelos",
+      "reason": "outside service area",
+      "group": "Shopping",
+      "category": "electronics store",
+      "town": "Fairlawn",
+      "address": "7312 Peppers Ferry Blvd"
+    },
+    {
+      "id": "f4dd64e3-bf85-4f4c-a913-f3c354f92a60",
+      "name": "Onemain Financial",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "financial service",
+      "town": "Fairlawn",
+      "address": "7345 Lee Hwy"
+    },
+    {
+      "id": "1bb157fd-551f-41db-a5bc-638b6687ee82",
+      "name": "Panda",
+      "reason": "outside service area",
+      "group": "Food & Drink",
+      "category": "restaurant",
+      "town": "Fairlawn",
+      "address": "7440 Lee Hwy"
+    },
+    {
+      "id": "07d3caaa-ac26-4665-a8e9-2de6219adacb",
+      "name": "Pulaski County Chamber Of Commerce",
+      "reason": "outside service area",
+      "group": "Community & Civic",
+      "category": "government office",
+      "town": "Fairlawn",
+      "address": "6580 Valley Center Dr  Ste 302"
+    },
+    {
+      "id": "17e534e6-799e-4bad-b2b2-e0e766c82a5c",
+      "name": "Pycone Creamery",
+      "reason": "outside service area",
+      "group": "Food & Drink",
+      "category": "casual eatery",
+      "town": "Fairlawn",
+      "address": "7195 Lee Hwy"
+    },
+    {
+      "id": "b5cc7db7-a8e2-4ac2-996b-6d16e001a396",
+      "name": "Redbox",
+      "reason": "outside service area",
+      "group": "Shopping",
+      "category": "books music and video store",
+      "town": "Fairlawn",
+      "address": "7373 Peppers Ferry Blvd"
+    },
+    {
+      "id": "cb43c473-0d37-4fbd-a82b-824cf98e57d7",
+      "name": "Redbox",
+      "reason": "outside service area",
+      "group": "Shopping",
+      "category": "books music and video store",
+      "town": "Fairlawn",
+      "address": "7480 Lee Hwy"
+    },
+    {
+      "id": "63a2a9c6-8460-4206-a7d7-e37368810000",
+      "name": "Silver Scissors",
+      "reason": "outside service area",
+      "group": "Beauty & Personal Care",
+      "category": "personal or beauty service",
+      "town": "Fairlawn",
+      "address": "7568 Old Peppers Ferry Loop"
+    },
+    {
+      "id": "dacb16f7-12ec-4ad8-bad7-82016f4d52d8",
+      "name": "SmartStyle",
+      "reason": "outside service area",
+      "group": "Beauty & Personal Care",
+      "category": "personal or beauty service",
+      "town": "Fairlawn",
+      "address": "7373 Peppers Ferry Blvd # 2762"
+    },
+    {
+      "id": "dcb0878c-9f0d-4c8c-84c8-d0f2f6fb88ff",
+      "name": "Speedway",
+      "reason": "outside service area",
+      "group": "Auto",
+      "category": "gas station",
+      "town": "Fairlawn",
+      "address": "7455 Lee Highway"
+    },
+    {
+      "id": "e54aeda8-d566-48d3-b7f8-817efd39e693",
+      "name": "Sprint Store",
+      "reason": "outside service area",
+      "group": "Shopping",
+      "category": "electronics store",
+      "town": "Fairlawn",
+      "address": "7312 Peppers Ferry Blvd"
+    },
+    {
+      "id": "a37c5fdc-a883-4b66-8ca6-87c4f3ef0ff1",
+      "name": "Spruce Hill",
+      "reason": "outside service area",
+      "group": "Pets",
+      "category": "animal or pet service",
+      "town": "Newport",
+      "address": "771 Spruce Run Rd"
+    },
+    {
+      "id": "005b78a7-7ad7-401f-a79a-6f1acc09e72d",
+      "name": "Spruce Ridge Tree Farm",
+      "reason": "outside service area",
+      "group": "Other",
+      "category": "farm",
+      "town": "Newport",
+      "address": "682 Spruce Run Rd"
+    },
+    {
+      "id": "991156c9-7124-462a-85a8-f0498518753f",
+      "name": "St Jude Roman Catholic Church",
+      "reason": "outside service area",
+      "group": "Community & Civic",
+      "category": "christian place of worship",
+      "town": "Montgomery County",
+      "address": "1740 Tyler Rd"
+    },
+    {
       "id": "3d041952-4b5a-405f-877f-b1121c854958",
       "name": "Stafford Art Glass",
       "reason": "outside service area",
@@ -1477,6 +2854,105 @@
       "address": "8685 Virginia Ave"
     },
     {
+      "id": "61291d86-14b2-44d1-aa92-11d1961b633a",
+      "name": "Stonecrop Farm",
+      "reason": "outside service area",
+      "group": "Other",
+      "category": "farm",
+      "town": "Newport",
+      "address": "267 Sassafras Ln"
+    },
+    {
+      "id": "1ca295e5-2cf6-4dad-a3da-e7c48941e81e",
+      "name": "Sunrise Burial Park",
+      "reason": "outside service area",
+      "group": "Community & Civic",
+      "category": "community and government",
+      "town": "Fairlawn",
+      "address": "7228 Round House St"
+    },
+    {
+      "id": "586b02aa-3511-4a8b-93d0-f03086bb21a1",
+      "name": "The Cut",
+      "reason": "outside service area",
+      "group": "Beauty & Personal Care",
+      "category": "personal or beauty service",
+      "town": "Fairlawn",
+      "address": "6103 Fulk Dr"
+    },
+    {
+      "id": "029b8546-b309-449d-b53d-32529a415e9d",
+      "name": "The Flower Girl Boutique",
+      "reason": "outside service area",
+      "group": "Shopping",
+      "category": "fashion and apparel store",
+      "town": "Fairlawn",
+      "address": "6103 Fulk Dr"
+    },
+    {
+      "id": "c663aab8-1b74-4f8d-b321-19f153d6a7ba",
+      "name": "The Friends Of Claytor Lake",
+      "reason": "outside service area",
+      "group": "Community & Civic",
+      "category": "civic organization",
+      "town": "Fairlawn",
+      "address": "6580 Valley Center Dr"
+    },
+    {
+      "id": "74fdb818-f3ad-4ef8-bc4d-05967fd62968",
+      "name": "The Woodstock Shop",
+      "reason": "outside service area",
+      "group": "Shopping",
+      "category": "musical instrument and pro audio store",
+      "town": "Fairlawn",
+      "address": "7466 Lee Hwy"
+    },
+    {
+      "id": "dbeed2f3-e961-4d8b-8d55-75483f16a0de",
+      "name": "Thompson And Litton",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "real estate service",
+      "town": "Fairlawn",
+      "address": "7084 Lee Hwy"
+    },
+    {
+      "id": "d7c27a87-cb91-41a2-b426-3a3e8107a408",
+      "name": "TitleMax Title Loans",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "financial service",
+      "town": "Fairlawn",
+      "address": "7429 Lee Hwy"
+    },
+    {
+      "id": "68e34808-84f0-4b3c-8870-2505be4a3c9d",
+      "name": "Trova Commercial Vehicles",
+      "reason": "outside service area",
+      "group": "Home & Trades",
+      "category": "manufacturer",
+      "town": "Fairlawn",
+      "address": "6580 Valley Center Dr"
+    },
+    {
+      "id": "77b8f9de-cbee-4147-a360-8b84596728ab",
+      "name": "Troy's Steak Subs & Pizza",
+      "reason": "outside service area",
+      "group": "Food & Drink",
+      "category": "restaurant",
+      "town": "Fairlawn",
+      "address": "7339 Peppers Ferry Blvd"
+    },
+    {
+      "id": "dca7d0c0-88f5-41e5-ab5a-ef8171e790d5",
+      "name": "U-Haul Neighborhood Dealer",
+      "reason": "outside service area",
+      "group": "Auto",
+      "category": "rental service",
+      "town": "Fairlawn",
+      "address": "7542 Peppers Ferry Blvd"
+    },
+    {
       "id": "27974c9b-fc0f-4269-94fb-671091f5b04d",
       "name": "U.S. Crane & Rigging, Inc",
       "reason": "outside service area",
@@ -1484,6 +2960,150 @@
       "category": "manufacturer",
       "town": "Roanoke",
       "address": "1515 11th St NE"
+    },
+    {
+      "id": "757c862a-3bc5-454b-a808-a7688cf9ae49",
+      "name": "United Country Southern",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "professional service",
+      "town": "Fairlawn",
+      "address": "7378 Peppers Ferry Blvd"
+    },
+    {
+      "id": "aed4379d-e6e5-4bc5-b836-05028e29b936",
+      "name": "United States Postal Service",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "shipping or delivery service",
+      "town": "Fairlawn",
+      "address": "7436 Peppers Ferry Blvd Frnt"
+    },
+    {
+      "id": "79f394df-9cf2-474a-93bc-555f48e1ad1f",
+      "name": "United States Postal Service",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "shipping or delivery service",
+      "town": "Mc Coy",
+      "address": "6100 Centennial Rd"
+    },
+    {
+      "id": "6e261079-1c92-414d-96b5-be17791b161e",
+      "name": "United States Postal Service",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "shipping or delivery service",
+      "town": "Belspring",
+      "address": "7893 Neck Creek Rd"
+    },
+    {
+      "id": "931fd1fd-a2dc-4db1-a73c-e7dcb8d1d0a6",
+      "name": "Vaibhav Inc",
+      "reason": "outside service area",
+      "group": "Lodging",
+      "category": "lodging",
+      "town": "Fairlawn",
+      "address": "7073 Lee Hwy"
+    },
+    {
+      "id": "e37662fe-4d04-4ce6-bbce-c2e108893e88",
+      "name": "Village Oaks Shopping Center Llc",
+      "reason": "outside service area",
+      "group": "Shopping",
+      "category": "shopping mall",
+      "town": "Fairlawn",
+      "address": "7327 Peppers Ferry Blvd"
+    },
+    {
+      "id": "63d58c4c-6418-4137-9a52-033f91c3cf9c",
+      "name": "Walmart Bakery",
+      "reason": "outside service area",
+      "group": "Food & Drink",
+      "category": "casual eatery",
+      "town": "Fairlawn",
+      "address": "7373 Peppers Ferry Blvd"
+    },
+    {
+      "id": "749f4cc8-8bbc-4b40-9f84-09ad00b46581",
+      "name": "Walmart Fuel Station",
+      "reason": "outside service area",
+      "group": "Auto",
+      "category": "fueling station",
+      "town": "Fairlawn",
+      "address": "7373 Peppers Ferry Blvd"
+    },
+    {
+      "id": "eb4445e4-b563-4895-8516-00cd56dffbf0",
+      "name": "Walmart Vision & Glasses",
+      "reason": "outside service area",
+      "group": "Shopping",
+      "category": "shopping",
+      "town": "Fairlawn",
+      "address": "7373 Peppers Ferry Blvd"
+    },
+    {
+      "id": "aa2dc3d9-f06a-44b3-b144-fec412a28eb9",
+      "name": "Waz Tree Service",
+      "reason": "outside service area",
+      "group": "Home & Trades",
+      "category": "home service",
+      "town": "Fairlawn",
+      "address": "6598 New River Rd"
+    },
+    {
+      "id": "e10021a2-5709-4e66-b037-d16233d45d73",
+      "name": "Wendy's",
+      "reason": "outside service area",
+      "group": "Food & Drink",
+      "category": "restaurant",
+      "town": "Fairlawn",
+      "address": "7406 Lee Hwy"
+    },
+    {
+      "id": "a4bb2d5c-cedc-497c-881a-f506d167947f",
+      "name": "Western Union",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "financial service",
+      "town": "Fairlawn",
+      "address": "7480 Lee Hwy"
+    },
+    {
+      "id": "853ccf19-5860-48a9-a39d-ee331d6c0d69",
+      "name": "Whistle Express Car Wash",
+      "reason": "outside service area",
+      "group": "Auto",
+      "category": "automotive service",
+      "town": "Fairlawn",
+      "address": "7426 Lee Hwy"
+    },
+    {
+      "id": "5b02b2ec-196a-499e-9814-6534502cce45",
+      "name": "Windrush Berry Farm",
+      "reason": "outside service area",
+      "group": "Other",
+      "category": "farm",
+      "town": "Newport",
+      "address": "165 Windrush Ln"
+    },
+    {
+      "id": "15a4dde7-e39f-43ac-bbc5-6e6f37c08d6b",
+      "name": "Workforce Unlimited, Llc",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "professional service",
+      "town": "Fairlawn",
+      "address": "6580 Valley Center Dr  Ste 327"
+    },
+    {
+      "id": "d0feebd2-a27f-407e-a9f7-84a68e489f6b",
+      "name": "YMCA Thrift Shop",
+      "reason": "outside service area",
+      "group": "Shopping",
+      "category": "second hand store",
+      "town": "Fairlawn",
+      "address": "1000 N. Main Street"
     }
   ]
 }

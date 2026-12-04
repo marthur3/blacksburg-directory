@@ -13,13 +13,16 @@ Map and filterable list of businesses in Blacksburg, Christiansburg, and Radford
 | `data/flagged.json` | Empty-town rows we could not place, plus unconfirmed Closed?/Duplicate? flags. Not dropped |
 | `data/featured.json` | Paid featured spots (max two per category). Empty until a client is in |
 | `data/changes.md` | Generated. New and dropped businesses since the last refresh |
+| `data/quality-report.json` | Latest quality scan. Blockers fail CI; warnings are for review |
 | `overrides.csv` | Your edits. Always wins over the feed |
 | `scripts/refresh.py` | Pulls Overture Places for the bbox in `config.json`, applies overrides |
-| `scripts/cleanup.py` | Flags junk and duplicates; drops towns outside `service_towns`; writes `data/removed.json` |
+| `scripts/cleanup.py` | Drops junk, housing, foreign geocoding, duplicates, and towns outside `service_towns`; writes `data/removed.json` |
+| `scripts/quality.py` | Data-quality audit. Blockers fail the refresh job |
 | `scripts/pages.py` | Writes `/events`, `/best`, town pages, add/get-featured pages, `sitemap.xml`, `robots.txt` |
 | `scripts/groups.py` | Keyword rules that sort categories into groups |
+| `docs/DATA.md` | How the feed, overrides, exclusions, and quality tests fit together |
 | `.github/workflows/refresh.yml` | Runs the refresh monthly, on demand, and when `overrides.csv` changes |
-| `.github/workflows/test.yml` | Offline fixture + grouping + page checks on every push |
+| `.github/workflows/test.yml` | Offline fixture + grouping + page + quality checks on every push |
 
 ## Run locally
 
@@ -29,8 +32,10 @@ The page loads `data/businesses.json` with `fetch()`, so it has to be served ove
 python3 -m pip install -r requirements.txt
 python3 tests/test_pipeline.py          # optional, no S3
 python3 tests/test_pages.py             # events + guide pages
+python3 tests/test_quality.py           # blockers on the committed listings
 python3 scripts/refresh.py              # pulls Overture Places, writes data/
 python3 scripts/pages.py                # events, guides, sitemap
+python3 scripts/quality.py --write      # fail if a blocker leaked into data/
 python3 -m http.server 8000
 ```
 
@@ -71,6 +76,8 @@ Add rows to `overrides.csv`. Editing the file on github.com (on `main`) triggers
 | `hide` | id | Removes a listing |
 
 Ids come from `data/businesses.json`. Valid groups are listed in `scripts/groups.py`.
+
+How the feed is pulled, what overrides win, how Joe's Diner stays excluded, and how to keep the file current: [docs/DATA.md](docs/DATA.md).
 
 ## Data and terms
 
