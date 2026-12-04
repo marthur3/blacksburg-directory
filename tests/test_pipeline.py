@@ -197,6 +197,11 @@ def test_cleanup_junk_duplicates_and_flags():
         _rec(id="closed", name="Maybe Closed Cafe", flag="Closed?"),
         _rec(id="bb", name="Gillie's", town="Blacksburg"),
         _rec(id="apt", name="Hub Blacksburg", category="apartment"),
+        _rec(id="hist-apt", name="Vue Apartments", category="historic site"),
+        _rec(id="cjk", name="にっしんあさだ接骨院", address="浅田町東前田36-8-2", category="health care"),
+        _rec(id="zambia", name="Palmridge Properties Limited - Kabwe", phone="+260773002988"),
+        _rec(id="pin-a", name="Atlantic Union Bank", address="105 Arbor Dr", lat=37.13, lng=-80.41, conf=0.9, website="https://x.example"),
+        _rec(id="pin-b", name="Atlantic Union Bank", address="105 Arbor Dr NE", lat=37.13, lng=-80.41, conf=0.4),
         _rec(id="lion", name="Food Lion", town="", address="1413 N. Main Street"),
         _rec(id="blink", name="Blink", town="", address=""),
     ]
@@ -210,18 +215,22 @@ def test_cleanup_junk_duplicates_and_flags():
     assert "radford" not in ids
     assert "closed" not in ids, "Closed? is not confirmed permanently_closed"
     assert "bb" not in ids
-    assert "apt" not in ids, "housing is flagged for review, not dropped"
+    assert "apt" in ids, "housing is dropped, not flagged"
+    assert "hist-apt" in ids
+    assert "cjk" in ids
+    assert "zambia" in ids
+    assert "pin-b" in ids and "pin-a" not in ids
     assert "lion" not in ids
     assert next(r for r in rows if r["id"] == "lion")["town"] == "Blacksburg"
     assert "blink" not in ids
     flag_ids = {f["id"] for f in flagged}
     assert "newport" not in flag_ids
     assert "closed" in flag_ids
-    assert "apt" in flag_ids
+    assert "apt" not in flag_ids
     assert "blink" in flag_ids
     assert "lion" not in flag_ids
     counts = dict(summary_counts(removed))
-    assert counts["duplicate"] == 1
+    assert counts["duplicate"] == 2
     assert counts["not a business (campus building)"] == 1
     assert counts[OUTSIDE_REASON] == 1
     assert reason_bucket("duplicate of Same Shop (keep-a)") == "duplicate"

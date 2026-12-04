@@ -48,6 +48,15 @@ JUNK_CATS = {
 }
 HOUSING_CATS = {"apartment", "condominium"}
 ATM_NAME = re.compile(r"\b(?:bitcoin\s+)?(?:eco)?atm\b|\becoatm\b|\bcoinstar\b", re.I)
+CJK = re.compile(r"[\u3040-\u30ff\u4e00-\u9fff]")
+RESIDENTIAL_NAME = re.compile(
+    r"\b(apartments?|apartment homes|townhomes?|town homes?|condominiums?|condos?)\b",
+    re.I,
+)
+PLACEHOLDER_NAME = re.compile(r"^(n/?a|null|none|undefined|unknown|\?+|-+|\.|test)$", re.I)
+PLACEHOLDER_ADDR = re.compile(r"^(address|n/?a|none|null|unknown|-|\.)+$", re.I)
+# ~11 m at this latitude. Same name at the same pin is a duplicate, not a second shop.
+COORD_DUP_DECIMALS = 4
 
 
 def service_town_list(cfg: dict | None = None) -> list[str]:
@@ -107,6 +116,8 @@ def fill_missing_towns(records: list[dict], cfg: dict | None = None) -> list[dic
     """Set town on listings whose address or zip places them in the service area."""
     towns = service_towns(cfg)
     for rec in records:
+        if is_placeholder_address(rec.get("address") or ""):
+            rec["address"] = ""
         if (rec.get("town") or "").strip():
             continue
         guessed = infer_town(rec, towns)
@@ -123,9 +134,58 @@ def addr_key(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "", (s or "").lower())
 
 
+def nanp_digits(phone: str) -> str:
+    """10-digit US/Canada number, or empty if the value is missing or not NANP."""
+    raw = (phone or "").strip()
+    if raw.startswith("+") and not raw.startswith("+1"):
+        return ""
+    digits = re.sub(r"\D", "", raw)
+    digits = re.sub(r"^1(?=\d{10}$)", "", digits)
+    return digits if len(digits) == 10 else ""
+
+
+def foreign_phone(phone: str) -> bool:
+    """True for an international number that is not +1 NANP."""
+    raw = (phone or "").strip()
+    return raw.startswith("+") and not raw.startswith("+1")
+
+
+def mostly_cjk(s: str) -> bool:
+    text = (s or "").strip()
+    if not text:
+        return False
+    marks = CJK.findall(text)
+    if len(marks) < 4:
+        return False
+    visible = len(re.findall(r"\S", text))
+    return visible > 0 and len(marks) >= 0.5 * visible
+
+
+def is_placeholder_name(name: str) -> bool:
+    return not (name or "").strip() or bool(PLACEHOLDER_NAME.match((name or "").strip()))
+
+
+def is_placeholder_address(address: str) -> bool:
+    return bool(PLACEHOLDER_ADDR.match((address or "").strip()))
+
+
+def coord_dup_key(rec: dict) -> tuple | None:
+    name = name_key(rec.get("name") or "")
+    try:
+        lat, lng = float(rec["lat"]), float(rec["lng"])
+    except (KeyError, TypeError, ValueError):
+        return None
+    if not name:
+        return None
+    return (name, round(lat, COORD_DUP_DECIMALS), round(lng, COORD_DUP_DECIMALS))
+
+
 def junk_reason(rec: dict) -> str | None:
     cat = (rec.get("category") or "").strip().lower()
     name = rec.get("name") or ""
+    address = rec.get("address") or ""
+    if is_placeholder_name(name):
+        return "not a business (empty or placeholder name)"
     if cat in JUNK_CATS:
         return JUNK_CATS[cat]
     if cat == "atm":
@@ -134,6 +194,15 @@ def junk_reason(rec: dict) -> str | None:
         return "not a business (atm or kiosk)"
     if "railroad crossing" in name.lower():
         return "not a business (railroad crossing)"
+    if cat in HOUSING_CATS:
+        return "not a business (housing)"
+    if RESIDENTIAL_NAME.search(name) and cat in {"historic site", "lodging", "rental service"}:
+        if "extended stay" not in name.lower():
+            return "not a business (housing)"
+    if mostly_cjk(name) or mostly_cjk(address) or CJK.search(address):
+        return "not a business (foreign geocoding)"
+    if foreign_phone(rec.get("phone") or ""):
+        return "not a business (foreign geocoding)"
     return None
 
 
@@ -179,6 +248,26 @@ def classify(records: list[dict], cfg: dict | None = None) -> tuple[list[dict], 
             removed.append(_entry(rec, f"duplicate of {keep.get('name')} ({keep.get('id')})"))
 
     removed_ids = {r["id"] for r in removed}
+    removed_so_far = {r["id"] for r in removed}
+    by_coord: dict[tuple, list[dict]] = defaultdict(list)
+    for rec in remain:
+        if rec.get("id") in removed_so_far:
+            continue
+        key = coord_dup_key(rec)
+        if key:
+            by_coord[key].append(rec)
+    for _key, rows in by_coord.items():
+        if len(rows) < 2:
+            continue
+        ranked = sorted(rows, key=keep_score, reverse=True)
+        keep = ranked[0]
+        already = {r["id"] for r in removed}
+        for rec in ranked[1:]:
+            if rec.get("id") in already:
+                continue
+            removed.append(_entry(rec, f"duplicate of {keep.get('name')} ({keep.get('id')})"))
+
+    removed_ids = {r["id"] for r in removed}
     for rec in records:
         if rec.get("id") in removed_ids:
             continue
@@ -192,9 +281,8 @@ def classify(records: list[dict], cfg: dict | None = None) -> tuple[list[dict], 
                 rec,
                 "no town; address and zip did not place it in the service area",
             ))
-        cat = (rec.get("category") or "").strip().lower()
-        if cat in HOUSING_CATS:
-            flagged.append(_entry(rec, f"housing ({cat}); review whether it belongs"))
+        if is_placeholder_address(rec.get("address") or ""):
+            flagged.append(_entry(rec, "placeholder address; treat as missing"))
         flags = (rec.get("flag") or "").lower()
         if "closed" in flags:
             flagged.append(_entry(

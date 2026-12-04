@@ -1,9 +1,980 @@
 # Changes in 2026-11-18.0 (2026-12-04)
 
-3837 listed, 0 new, 0 dropped.
+4728 listed, 932 new, 41 dropped.
 
 ## New
-- none
+- 105.3 The Bear (Arts & Entertainment) 7080 Lee Hwy
+- 1st Pawn (Shopping) 7381 Lee Hwy
+- 401 Peer Center (Health & Medical) 401 W Main St
+- 7-Eleven (Shopping) 302 Tyler Ave
+- 7-ELEVEN/SPEEDWAY #45975 (Professional Services) 7455 Lee Highway
+- A Link 2 Us (Home & Trades) 4594 Riverside Dr
+- ABC Tire and Auto (Auto) 308 E Main St
+- Ability2Access (Professional Services) 106 Wadsworth St
+- ACG Hospice (Pets) 101 W Main St Ste A
+- Acme Panel Company (Home & Trades) 1905 W Main St
+- Advance Auto Parts (Auto) 7361 Peppers Ferry Blvd Unit 6
+- Affordable Automotive (Auto) 3653 Peppers Ferry Rd
+- Agape Healing Massage (Beauty & Personal Care) 107 3rd Ave C
+- Agrismarts (Other) 1000 Stockton St
+- Alamo (Auto) 1500 Tyler Ave
+- Alexander Arms (Shopping) Route 114, US Army Radford Arsenal
+- Alleguard - Radford (Home & Trades) 604 17th St
+- Alpha Chi Rho - Radford University (Community & Civic) 1123 Grove Ave
+- Altizer Hodges & Varney Inc (Home & Trades) 6580 Valley Center Dr  Ste 181
+- Am Financial Group (Professional Services) 6580 Valley Center Dr Ste 315
+- Amanda E. Preedom, M.D. (Health & Medical) 202 8th St
+- American Red Cross (Community & Civic) 616 W Main St Ste A
+- Ameriprise Financial (Professional Services) 202 Third Ave
+- Amigo's Mexican grill (Food & Drink) 3631 Radford Rd
+- Amoco (Auto) 1800 East Main Street
+- Angel’s A Cut Above (Beauty & Personal Care) 1025 E Main St
+- Anytime Fitness (Fitness & Recreation) 7339 Lee Hwy
+- Applied University Research, Inc. (Home & Trades) 6580 Valley Center Dr Ste 317
+- April L. Wilson, Fnp (Health & Medical) 701 Randolph St  Ste 120
+- Arabica Cafe & Bakery (Food & Drink) 1158 E Main St
+- Arnheim Plantation House (Arts & Entertainment)
+- Artis Center (Education) Artis Center, E Main St
+- Aspen Motion Technologies (Professional Services) 1120 W Rock Rd
+- Atlantic Bay Mortgage Group (Professional Services) 616 W Main St A
+- Atlantic Bay Mortgage Group (Professional Services) 1001 W Main St
+- Atlantic Union Bank (Professional Services) 50 W Main St
+- Atmos Energy Corporation (Professional Services) 1013 W Main St
+- Atwork Personnel Services (Professional Services) 6121 Warren Newcomb Dr
+- August Jewelers & Boutique Inc. (Shopping) 1087 E Main St
+- Authorized Shipping Outlet (Professional Services) 1804 E MAIN ST
+- Auto Link (credit Union Services) (Professional Services) 616 W Main St Ste K
+- Autos Unlimited (Auto) 2032 W Main St
+- Average Joes Barbershop (Beauty & Personal Care) 1400 W Main St
+- Azure Pine Design (Shopping) 7480 Brandon Rd
+- B & B Auto Repair (Auto) 1201 W Main St
+- B&H Computers - Radford (Shopping) 7391 Peppers Ferry Blvd
+- Ballet with Miss Rachel, LLC (Fitness & Recreation) 7460 Lee Hwy
+- Ballpark Signs (Professional Services) 105 Harrison St
+- Bart Castleberry (Professional Services) 1300 E Main St
+- BCM at Radford (Community & Civic) 418 Tyler Ave
+- Beans And Rice - Food Distribution Center (Community & Civic) 140 E Main St
+- Beans and Rice Inc Radford (Shopping) 1608 W Main St
+- Beans and Rice Radford (Home & Trades) 319 W Main St # 325
+- Bear Creek Archery (Fitness & Recreation) 621 Coal Hollow Rd
+- Beauty House "Eyebrow Threading and more" (Beauty & Personal Care) 1051 E Main St
+- Bedlam Manor Farm (Pets) 6363 Belspring Rd
+- Bee & Butter (Food & Drink) 604 Tyler Ave
+- Belinda Blodgett Farmers Insurance Agent (Professional Services) 1055 E Main St
+- Bell Medical Services, Inc (Professional Services) 117-199 3rd Ave
+- Belle Heth Elementary School (Education) 151 George St
+- Belspring United Methodist Church (Community & Civic) 7639 Stillwater Dr
+- Belview Elementary School (Education) 3187 Peppers Ferry Rd
+- Belview Methodist Church (Community & Civic) 3619 Onyx Dr
+- Belview's Helping Hands Pantry (Community & Civic) 3619 Onyx Dr
+- Benny Nicola's (Food & Drink) 1018 Clement St
+- Best Western Radford Inn (Lodging) 1501 Tyler Ave
+- Bethel Community Church (Community & Civic) 1060 Lovely Mount Dr
+- Big Spring Estate Services (Professional Services) 1224 E Main St
+- Bishop Auto Upholstery (Auto) 1301 W Main St Ste A
+- Bishop Marine Upholstery (Home & Trades) 66 Staples St
+- Bishop Ronald A. Watson Sr. (Community & Civic) 206 Russell Ave
+- Bisset Park (Fitness & Recreation) 49 Berkley Williams Dr
+- Black & Gold Fitness LLC (Fitness & Recreation) 7353 Peppers Ferry Blvd
+- Black Diamond Tattoo Studios (Beauty & Personal Care) 1069 E Main St
+- Blackberry Pallet LLC (Shopping) 2546 Fire Tower Rd
+- Blacksburg Christiansburg Vpi (Community & Civic) 3515 Peppers Ferry Rd
+- Blacksburg Physical Therapy (Health & Medical) 206 6th St
+- Blissfully Balanced (Beauty & Personal Care) 1216 3rd St
+- Blue Gorilla Brazilian Jiu-Jitsu (Fitness & Recreation) 1097 E Main St
+- Blue Rhino Propane Exchange (Shopping) 1200 Tyler Ave
+- Blue Rhino Propane Exchange (Shopping) 1102 W Main St
+- Blue Rhino Propane Exchange (Shopping) 3631 Radford Rd
+- Blue Ridge Mountain Realty (Professional Services) 331 West Main Street
+- Blue Ridge Mountain Realty (Professional Services) 331 W Main St
+- Blue Ridge Roofing & Home Improvement (Home & Trades) 1105 West St
+- Bodyworks Massage Therapy (Beauty & Personal Care) 206 W Main St
+- BODYWORKS Massage Therapy (Beauty & Personal Care) 519 2nd St
+- Bojangles' (Food & Drink) 7455 Lee Highway
+- Bolling Hall (Lodging) Fairfax St Acc
+- Bondurant Auditorium (Arts & Entertainment) East Main St
+- Bondurant Realty Corporation Sales (Professional Services) 1300 E Main St
+- Boundless Brazilian Jiu-Jitsu (Fitness & Recreation) 7353 Peppers Ferry Blvd
+- Boyle Richard P DDS (Health & Medical) 6061 Belspring Rd
+- bp (Auto) 1800 East Main Street
+- BP (Auto) 1080 E Main St
+- BP (Auto) 7554 Peppers Ferry Blvd
+- Brad's Barber Shop (Beauty & Personal Care) 115 3rd Ave
+- Braden's market (Auto) 1800 E Main St
+- Braley & Thompson, Inc. (Community & Civic) 409 E Main St
+- Braxton Gilmer - Associate Financial Advisor, Ameriprise Financial Services, LLC (Professional Services) 7350 Peppers Ferry Blvd Ste C
+- Brick House Pizza (Food & Drink) 311 W Main St
+- Brightside Press (Professional Services) 6580 Valley Center Dr
+- Brumberg Mackey & Wall (Professional Services) 220 W Main St
+- Bryant Altizer Photography (Professional Services) 8281 Sawgrass Way
+- BT's Restaurant (Food & Drink) 218 Tyler Ave
+- Bucko's Pantry (Shopping) 1700 W Main St
+- C&k Auto Center (Auto) 4974 Prices Fork Rd
+- Calvary Baptist Church (Community & Civic) 624 6th St
+- Camrett Logistics (Home & Trades) 6540 Viscoe Rd
+- Canton Chinese Restaurant (Food & Drink) 702 E Main St
+- Carilion Clinic Home Care (Health & Medical) 701 Randolph St
+- Carilion Clinic Hospice - New River Valley (Health & Medical) 701 Randolph St
+- Carilion Clinic Patient Transport (Health & Medical) 805 Randolph St
+- Carilion New River Valley Medical Center (Health & Medical) 707 Randolph St
+- Carilion Patient Transportation (Health & Medical) 206 6th St
+- Carter Bank (Professional Services) 1900 East Main St
+- Carter Street United Methodist (Community & Civic)
+- Castleberry & Associates (Professional Services) 1028 Grove Ave Ste C
+- Cato Fashions (Shopping) 7385 Peppers Ferry Blvd
+- Cedar Valley Exxon (Auto) 1401 Tyler Ave
+- Cellular Sales (Shopping) 7347 Peppers Ferry Blvd
+- Centennial Christian Church (Community & Civic) 6266 Centennial Rd
+- Center for the Sciences (Education)
+- Central Church Radford (Community & Civic) 803 Wadsworth St
+- Central Fine Arts Academy (Education) 803 Wadsworth St
+- Central Investigations (Professional Services) 611 9th St
+- Central Market and Deli (Food & Drink) 1123 Fairfax St Acc
+- Central Preschool (Education) 803 Wadsworth St
+- Central Square Shopping Center (Shopping) 717 W Main St
+- Central Styling Shop (Beauty & Personal Care) 233 W Main St
+- Chancey's (Food & Drink) 118 Tyler Ave
+- Chick-fil-A (Food & Drink)
+- Chipotle Mexican Grill (Food & Drink) 7406 Lee Hwy
+- Christ Lutheran Church (Community & Civic) 205 Harvey St
+- Christian Travel (Lodging) 1129 E Main St  Ste B
+- Christiansburg VA Florist (Shopping) 1120 E Main St
+- Christys Corner Market (Shopping) 3410 Peppers Ferry Rd
+- Circle K (Shopping) 2500 Tyler Rd
+- CITGO (Auto) 2307 W Main St
+- City of Radford court (Community & Civic) 619 2nd St
+- CLife en Español (Community & Civic) 1014 Tyler Ave
+- CMG Radford (Professional Services) 600 A Downey St
+- Coco-Nuts (Food & Drink) 1027 E Main St
+- Cody Journell, Broker - Investor - Asset Manager (Professional Services) 3011 Shire Cir
+- Coinme (Professional Services) 7480 Lee Hwy
+- College of Business and Economics (Education) 800-818 Howe St
+- College of Humanities and Behavioral Sciences at Radford University (Education) 965 W Main St
+- Collier Services (Home & Trades) 2000 2nd St
+- Collier Services (Home & Trades) 6226 University Park Dr Ste 2612
+- Comfort Inn (Lodging) 2331 Tyler Rd
+- Commonwealth Senior Living at Radford (Health & Medical) 7486 Lee Hwy
+- Community Christian Church (Community & Civic) 6030 Centennial Rd
+- Community Life Church (Community & Civic) 1014 Tyler Ave
+- Community Life Kids (Community & Civic) 1014 Tyler Ave.
+- Compass (Health & Medical) 6245 University Park Dr
+- Compassion Church (Community & Civic) 1820 2nd St
+- Contract Flooring Services Inc (Shopping) 6910 Doral Dr  Ste B
+- Cooks Clean Center Inc (Home & Trades) 426 W Main St
+- CORA Physical Therapy (Health & Medical) 206 6th St
+- Cozy Home Haven (Health & Medical) 7437 Peppers Ferry Blvd
+- Crossfit (Fitness & Recreation) 114 E Main St
+- Cunningham Real Estate (Professional Services) 7464 Lee Hwy
+- Cupp Memorial Stadium (Fitness & Recreation) 400 University Dr
+- Customized Clean (Professional Services) 1989 Big Vein Rd
+- Cut Hair Salon Radford Va (Beauty & Personal Care) 6103 Fulk Dr Ste A
+- Cut Nice Barbershop (Beauty & Personal Care) 1137 E Main St
+- Cut Nice Inc (Home & Trades) 1029 E Main St
+- CVS Beauty (Shopping) 31 W Main St
+- CVS Pharmacy (Health & Medical) 31 W Main St
+- D & E Garage (Auto)
+- D & S Tool Inc (Professional Services) 1303 W Main St
+- Dalton Dining Hall (Food & Drink) Fairfax St.
+- Dalton Kitchen (Food & Drink) 798 Fairfax St
+- Damon's (Food & Drink) 1501 Tyler Ave
+- Daniel R Kelly, Md (Health & Medical) 701 Randolph St
+- Danny's Electrical Service Inc (Home & Trades) 1001 Doubletree Lane
+- David Smith Trucking (Home & Trades) 1604 W Main St
+- Davis, Davis & Davis Attorneys (Professional Services) 519 2nd St
+- Davita Radford Dialysis (Health & Medical) 600 E Main St  Ste F
+- DCT Towing & Recovery (Auto) 752 Auburn Ave
+- Dean's Seamless Gutters (Other) 1569 Gantt Dr
+- Deans Body Shop (Auto) 1620 E Main St
+- Dedmon Center (Fitness & Recreation) 101 University Dr
+- Department of Interior Design & Fashion (Home & Trades)
+- Department of Occupational Therapy at Radford (Education) 801 E Main St
+- Derm One (Health & Medical) 1804 E Main St B
+- DeVilbiss Funeral Home (Community & Civic) 1200 Grove Ave
+- Diamante Grill & Bar Mexican Restaurant (Food & Drink) 1121 E Main St
+- District 28 (Professional Services) 1216 E Main St
+- Divers Corner (Shopping) 1530 W Main St
+- Djr Enterprises (Professional Services) 1012 W Main St
+- DJR Print-It Stitch-It (Professional Services) 1012 W Main St
+- Dollar General (Shopping) 1220 Tyler Ave
+- Dollar General (Shopping) 3262 Peppers Ferry Rd
+- Dollar General (Shopping) 2001 W Main St
+- Dollar Tree (Shopping) 7520 Lee Hwy
+- Dollhouse Salon (Beauty & Personal Care) 1012 Downey St
+- Domino's (Food & Drink) 1700 E Main St
+- Donnie's Garage (Auto) 1600 W Main St
+- Downey Dog Yoga (Fitness & Recreation) 1301 Downey St
+- Downey Dog Yoga (Fitness & Recreation) 1057 E Main St
+- Dr. Dennis L. Vaughan (Health & Medical) 600 2nd St
+- Dr. John F. Ogburn Iii, Md (Health & Medical) 200 8th St
+- Dr. Kayla Mullins (Health & Medical) 6051 Belspring Rd
+- Dr. Sudhendu Choubey (Health & Medical) 401 E Main St
+- Draper Hall (Lodging) 601 Tyler Ave
+- Drs. Young, Burningham, And Mower Dentists Inc. (Health & Medical) 1151 E Main St Ste A
+- DuckinDeli9 (Shopping) 2307 W Main St
+- Dudley's Landing (Fitness & Recreation) New River Dr
+- Dunkin' Donuts (Food & Drink) 1102 W Main St Wilcohess
+- Dunkin' Donuts (Food & Drink) 7455 Lee Highway Wilcohess
+- E.S. Ramey Firearms (Shopping) 7312 Peppers Ferry Blvd
+- East Main St Auto Repair (Auto) 308 E Main St
+- East Radford Church of God (Community & Civic) 1351 Rock Rd
+- Econo Lodge Inn & Suites Radford-Blacksburg Area (Lodging) 1501 Tyler Ave
+- Economy Auto Sales Of Va (Auto) 1606 W Main St
+- Eddie's Mind, Inc. (Arts & Entertainment) 1000 Stockton St
+- Eden Lawns & Landscaping Inc. (Home & Trades) 3205 Business Center Rd
+- Edward Jones - Financial Advisor: Caroline Gaskins, CEPA® (Professional Services) 1059 E Main St, Suite A
+- Edward Jones - Financial Advisor: Onassis D Burress (Professional Services) 1059 E Main St Ste A
+- El Charro Mexican Grill (Food & Drink) 713 W Main St
+- Enigma Photography (Professional Services) 107 3rd Ave
+- Enterprise Rent-a-car (Auto) 1500 Tyler Ave
+- Entrusted Auctions (Shopping) 6671 Riverlawn Ct
+- Erie Insurance (Professional Services) 701a W Main Street
+- Erie Insurance (Professional Services) 206 W Main Street
+- Express Check Advance (Professional Services) 7395 Peppers Ferry Blvd
+- Extreme Tree Company (Home & Trades) 5186 Long Shop Rd
+- Exxon (Auto) 2307 W Main St
+- Fairlawn Baptist Church (Community & Civic) 6758 Oxford Ave
+- Fairlawn Church of God (Community & Civic) 7858 Peppers Ferry Blvd
+- Fairlawn Presbyterian Church (Community & Civic) 6900 Pulaski Ave
+- Fairlawn Riverfront - Events & Camping (Arts & Entertainment) 5980B Dudley Ferry Rd
+- Fairlawn Storage (Home & Trades) 7211 Lee Hwy
+- Fairlawn United Methodist Church (Community & Civic) 7584 Brandon Rd
+- Fairlawn Volunteer Fire Department (Community & Civic) 7358 Peppers Ferry Blvd
+- Family Health Clinic (Health & Medical) 600 Randolph St
+- Farmland Equipment Corporation (Professional Services) 3612 Radford Rd
+- Ferguson Plumbing Supply (Shopping) 1717 W Main St
+- Ferguson Waterworks (Shopping) 1717 W Main St
+- Finest Hour Massage (Beauty & Personal Care) 1059 E Main St
+- Fire and Sky Pottery Studio and Art Center (Arts & Entertainment) 1301 Downey St
+- Fire Station Emporium (Shopping) 104 Arlington Ave
+- First Apostolic Church of Radford (Community & Civic) 301 Bolling St
+- First Bank and Trust Company (Professional Services) 7305 Peppers Ferry Blvd
+- First Bank Of Virginia (Professional Services) 1400 Tyler Ave
+- First Baptist Church (Community & Civic) 555 Rock Rd W
+- First Baptist Church (Community & Civic) 215 3rd Ave
+- First Community Bank (Professional Services) 1400 Tyler Ave
+- First Missionary Baptist Church (Community & Civic) 7318 Manns Dr
+- First NRV Credit Union (Professional Services) 900 W Main St
+- First NRV Federal Credit Union (Professional Services) 900 W Main St
+- Florence H. Mogen, M.D. (Health & Medical) 202 8th St
+- Flowers Baking Co (Food & Drink) 7310 Peppers Ferry Blvd
+- Floyd Hall (Lodging) 801 E Main St
+- Food City (Food & Drink) 1701 Tyler Ave
+- Food Lion (Food & Drink) 1200 Tyler Ave
+- FOOD LION #399 (Professional Services) 1200 Tyler Ave
+- Forest Hills at Bellview (Professional Services) 180 Belview Dr
+- Forever, on the New River (Arts & Entertainment) 1506 Roundhouse Rd
+- Fraternal Order of Police Lodge (Community & Civic) 100 Pulaski St
+- Freedom Fellowship Church (Community & Civic) 1730 West St
+- Fresenius Kidney Care New River Valley (Health & Medical) 1200 Tyler Ave Ste A
+- Fu Lin Restaurant (Food & Drink) 7440 Lee Hwy
+- Fujiya Ramen VA (Food & Drink) 103 3rd Ave
+- Gail Cook Devilbiss Pc (Professional Services) 1128 E Main St
+- Game Quest (Shopping) 1085 E Main St
+- Gammaxact Llc (Professional Services) 6580 Valley Center Dr  Ste 312
+- GarageExperts of Southwest Virginia (Home & Trades) 1717 3rd St Ste 300
+- GarageExperts of Southwest Virginia (Home & Trades) 3261 Radford Rd
+- Garrett's Inc (Shopping) 1136 E Main St
+- Garry's (Auto) 3631 Radford Rd
+- Gary Collier & Associates Llc (Professional Services) 206 W Main St
+- Gaspard INC (Shopping) 1205 Wadsworth St
+- Gethsemane Baptist Church (Community & Civic) 2008 Preston St
+- Giesen-Caldwell Agency (Professional Services) 700 W Main St
+- Gilbert Real Estate (Professional Services) 613 2nd St
+- Glencoe Mansion (Arts & Entertainment) 600 Unruh Dr
+- Global Welding and Fabrication (Home & Trades) 5179 Long Shop Rd
+- Globe Life Family Heritage Division: Zaccheo Agencies (Professional Services) NRVDC Bldg., 6580 Valley Ctr. Dr
+- Gobble Stop 13 (Auto) 1401 Tyler Avenue
+- Golden Bowl (Food & Drink) 1802 E Main St
+- Good Looks Inc (Beauty & Personal Care) 1079 E Main St
+- Good Stuff Taxidermy (Professional Services) 6518 Annie Akers Rd
+- Goodwill (Shopping) 4680 Prices Fork Rd
+- Goodwill of Fairlawn (Shopping) 7335 Lee Hwy
+- Goodwill Radford Production Center (Community & Civic) 103 Duncan Ln
+- Goodwill Store and Donation Center (Shopping) 7489 Lee Hwy
+- Gourmet Pantry (Food & Drink) 401 E Main St
+- Grace Episcopal Church (Community & Civic) 210 4th St
+- Green Forest Surveys (Professional Services) 6290 Centennial Rd
+- Grime Fighters Car Wash (Auto) 7427 Peppers Ferry Blvd
+- Grove United Methodist Church (Community & Civic) 1020 Tyler Ave
+- Guardian Health & Performance (Fitness & Recreation) 114 E Main St
+- H&R Block (Professional Services) 610A W MAIN ST
+- Hanger Clinic (Health & Medical) 210 W Main St
+- Hank's Drive In (Food & Drink) 7431 Lee Hwy
+- Happy Cinco De Mayo Mexican Grill (Food & Drink) 1121 E Main St
+- Happy Stop Grocery (Food & Drink) 125 E Main St
+- Hardee's (Food & Drink) 7353 Lee Highway
+- Harris Commercial Realty (Professional Services) 1225 W Main St  # 300
+- Harris Self Storage (Home & Trades) 1225 W Main St
+- Harrison Towing & Recovery Inc. (Auto) 4002 Mud Pike
+- Harry The Jeweler (Shopping) 1087 E Main St
+- Harvey's Chevrolet Buick (Auto) 1500 Tyler Ave
+- Hayne's Portable Toilet Service H (Community & Civic) 1530 W Main St
+- HCHQ (Shopping) 1160 E Main St
+- Head Start Program (Education) 306 W Main St
+- Head Start Program - East Radford (Professional Services) 306 W Main St
+- Head Start, NRCA (Education) 1093 E Main St
+- Heartcry Missionary Society (Community & Civic) 6226 University Park Dr  Ste 2300
+- Heather D. Linkous (Health & Medical) 701 Randolph St
+- Heather Glenn (Health & Medical) 526 E Main St
+- Henritze Dental Group - Stephen D. McCuin DDS - Radford (Health & Medical) 116 3rd Ave
+- Herb Oasis LLC (Food & Drink) 1073 E Main St
+- Herban Legend Smoke Shop (Food & Drink) 1039 E Main St
+- Heron's Landing (Professional Services)
+- Heth Lawn (Community & Civic)
+- Highland Village (Arts & Entertainment) 400 Robey St
+- Highlander Lutherans (Community & Civic) 201 Harvey St
+- Highlander Motors (Auto) 7397 Lee Hwy
+- Highlander Pizza (Food & Drink) 700 E Main St
+- Hill Insurance Agency (Professional Services) 206 W Main St
+- Hodge Podge Cookies (Food & Drink) 111 3rd Ave
+- Hokie Mountain Farms (Food & Drink) Rutherford Drive
+- Home to Home Consignment (Lodging) 7460 Lee Hwy
+- Homefield Farm at Virginia Tech (Other) 5250 Whitethorne Rd
+- Homesa Restaurant (Food & Drink) 7337 Peppers Ferry Blvd
+- Hometown Auto (Auto) 3229 Radford Rd
+- Hund's Recycle Factory (Shopping) 1220 E Main St
+- Hunt Brothers Pizza (Food & Drink) 2395 Tyler Ave
+- Hunt Brothers Pizza (Food & Drink) 1611 Wadsworth St
+- Hunt Brothers Pizza (Food & Drink) 3410 Peppers Ferry Rd
+- Indigo Studio (Arts & Entertainment) E Main St
+- Infinity Eye Care (Health & Medical) 7350 Peppers Ferry Blvd
+- Ingles Castle (Arts & Entertainment) 13 Ingles St
+- Ingles Hall (Lodging) 501 Tyler Ave
+- Ink Works Studio Llc (Professional Services) 6226 University Park Dr Ste 3210
+- Inland Motor Division (Professional Services) 501 W Main St
+- Inner Awareness Yoga Therapy (Fitness & Recreation) 657 Coal Hollow Rd
+- Inspector Mike (Home & Trades) 1126 W Main St #D
+- Intrepid Usa Healthcare Services (Health & Medical) 101 W Main St
+- Iron for Zion (Fitness & Recreation) 7318 Peppers Ferry Blvd
+- Irongate Mortgage (Professional Services) 707 5th St
+- ISNRV Musala-Radford (Community & Civic) 1129 E Main St
+- Italiano's Pizza (Food & Drink) 3631 Radford Rd
+- Its All About Jesus Child Care and Learning Center (Community & Civic) 1301 W Main St
+- J & K Property Management, Llc (Professional Services) 96 Harvey St
+- J & K Realty (Professional Services) 96 Harvey St
+- J and J Sales and Salvage (Shopping) 7054 Falling Branch Rd
+- Jay's Autos Llc (Auto) 927 W Main St
+- Jessthetica Beauty (Beauty & Personal Care) 6580 Valley Center Dr
+- Jimmy John's (Food & Drink) 1020 A Clement St Ste. A
+- Joanne Faye Dillon (Health & Medical) 616 W Main St
+- Joe Hodge Field (Fitness & Recreation) Pendelton Street
+- John Dalton Intermediate School (Education) 60 Dalton Dr
+- John N Dalton Intermediate (Education) 151 George St
+- John N. Dalton, Jr., P.c. (Professional Services) 724 W Main St
+- Josh Smith - Financial Advisor, Ameriprise Financial Services, LLC (Professional Services) 202 3rd Ave
+- Jubilee Christian Center (Community & Civic) 7331 Lee Hwy
+- Katie Monroe Realtor (Professional Services) 6651 Sagefield Ave
+- Keith Weltens - Financial Advisor, Ameriprise Financial Services (Professional Services) 202 3rd Ave
+- Kentland Farm (Professional Services) 5250 Whitethorne Rd
+- Kentland Farm Historic and Archeological District (Arts & Entertainment)
+- Kentland Farms (Other) 5250 Whitethorne Rd
+- Kerry N. McGrath, N.P. (Health & Medical) 701 Randolph St
+- KeyBuzz Digital (Professional Services) 6580 Valley Center Dr
+- Kibbles on Main (Pets) 337 W Main St
+- King Buffet (Food & Drink) 7387 Peppers Ferry Blvd
+- King Buffet (Food & Drink)
+- Kingdom Hall of Jehovah's Witnesses (Community & Civic) 1110 Tyler Ave
+- Knox Taxes And Notary Inc (Professional Services) 6226 University Park Dr  Ste 3406
+- kollmorgen (Shopping) 203A W Rock Rd
+- Kollmorgen Corporation (Other) 501 W Main St
+- Kollmorgen Corporation (Professional Services) 201 Rock Rd W
+- Kroger (Food & Drink) 7480 Lee Hwy
+- Kuhn Barnett Elementary School (Education)
+- La Cabana, Inc (Food & Drink) 310 E Main St
+- La Cabaña Mex Grill (Food & Drink) 310 E Main St
+- La Quinta Inn (Lodging) 1450 Tyler Ave
+- La Rosita Tienda Latina (Food & Drink)
+- Lamour's (Shopping) 1023 E Main St
+- Lamp Post Mercantile & Pottery (Shopping) 1105 West St
+- Latino's Taste (Food & Drink) 1126 W Main St
+- LeilaniBarnes.Realty (Professional Services) 723 W Main St
+- Let Them Tattoo (Beauty & Personal Care) 92 Harvey St
+- Lewisgale Physicians (Health & Medical) 106 Wadsworth St
+- LewisGale Physicians Primary Care - Radford (Health & Medical) 614 E Main St
+- LewisGale Physicians Women's Health Specialists - Radford (Health & Medical) 614 E Main St
+- Liberty Full Gospel Church (Community & Civic) 83 Lee St
+- Light Side Radford (Fitness & Recreation) 1029 Clement St
+- Lil Bit Corny Llc (Food & Drink) 111 3rd Ave
+- Lin House (Food & Drink) 1200 Tyler Ave E
+- LINCARE INC. (Shopping) 6910 DORAL Dr Ste A
+- Linkous Mobile Home Park (Professional Services) 101-139 Garland Dr
+- Little Caesars Pizza (Food & Drink) 7414 Lee Hwy
+- Little Caesars Pizza (Food & Drink) 1804 E Main St
+- Little Lamb Day School (Professional Services) 6598 Annie Akers Rd
+- Loch Lowman Golf Course (Fitness & Recreation) 6349 Belspring Rd
+- Loehrer Rebecca K Ph.D. (Health & Medical) 22 Montgomery St
+- Lombard Securities (Professional Services) 206 W Main St
+- Long John Silver's (Food & Drink) 7420 Lee Hwy
+- Long Shop Service Center (Auto) 5163 Whitethorne Rd
+- Long Shop Service Center (Auto) 5215 Long Shop Rd
+- Long Way Brewing (Food & Drink) 501 2nd St
+- Long's Trailer Court (Fitness & Recreation) 1224 Rock Rd
+- Longshop McCoy Fire & Rescue (Community & Civic) 5770 McCoy Rd
+- Looking Good Family Salon (Beauty & Personal Care) 7076 Lee Hwy
+- Lotus Massage Therapy & Wellness, Llc (Beauty & Personal Care) 117 3rd Ave  Ste A
+- Lotus Soapworks (Beauty & Personal Care) 208 River Pointe
+- Lowe's Home Improvement (Shopping) 6115 Lowes Dr
+- Luttrell Staffing Group - Radford (Professional Services) 6121 Warren Newcomb Dr
+- Lynchburg Foundry (Professional Services) 1605 1st St
+- Lyon Metal Roofing (Home & Trades) 7822 Peppers Ferry Blvd
+- M Kent Kiser Dds Ltd (Health & Medical) 1151 E Main St Ste C
+- Macado's (Food & Drink) 510 E Main St
+- Mamma Kitchen (Food & Drink) 1154 E Main St
+- Marathon (Auto) 3410 Peppers Ferry Rd
+- Marathon (Auto) 2500 Tyler Rd
+- Marathon Gas (Auto) 1700 W Main St
+- Marathon Gas (Auto) 6811 Belspring Rd
+- Martin & Co. Architects (Professional Services) 104 Arlington Ave
+- Martin Motor Co. (Auto) 3982 Mud Pike
+- Mary Draper Ingles Statue (Arts & Entertainment) 601 Unruh Dr
+- Mazen I. Madhoun, MD (Health & Medical) 701 Randolph St
+- McConnell Library (Education) 945 E Main St
+- McCoy Park (Fitness & Recreation) 5780 McCoy Rd
+- McCoy's Auto Repair (Auto) 7542 Peppers Ferry Blvd
+- Mccraw Real Estate (Shopping) 616 W Main St
+- McDonald's (Food & Drink) 7484 Lee Hwy
+- McGlothlin Center for Global Education and Engagement (Education) 801 E Main St
+- McGrath Stump Removal (Home & Trades) 7527 Ridge Rd
+- McHarg Elementary School (Education) 700 12th St
+- Meg's (Shopping) 1132 E Main St
+- Member One Federal Credit Union (Professional Services) 6103 Fulk Dr Ste C
+- Meredith E. Peters, PA (Health & Medical) 518 Jefferson St.
+- Meredith E. Peters, Pa (Health & Medical) 801 E Main St
+- MFA Design Thinking Radford University (Education) 801 E Main St
+- Michael Keyes Photography (Other) 22 Montgomery St
+- Microxact Inc (Professional Services) 6580 Valley Center Dr Ste 312
+- Midway Grocery and Services (Shopping) 6811 Belspring Rd
+- Mike's Famous Pizza (Food & Drink) 1023 Grove Ave
+- Military Resource Center - Radford University (Education)
+- Minute Clinic (Health & Medical) 31 W Main St
+- Moe's Pizza (Food & Drink) 501 E Main St
+- Moe's Southwest Grill (Food & Drink) 314 Tyler Ave
+- Moffett Hall (Lodging) Tyler Ave
+- MomaRees Doula Services (Education) 564 W Rock Rd
+- Moneygram (Professional Services) 31 W Main St
+- Montgomery County Waste Site (Community & Civic) 1515 Hornsby Rd
+- Montgomery County Waste Site (Professional Services) 5455 Mccoy Rd
+- Morgans Chapel United Methodist Church (Community & Civic) 6540 New River Rd
+- MOTOR MILE CHEVROLET BUICK (Auto) 1500 Tyler Ave
+- Motor Mile Park (Fitness & Recreation) 2306 Tyler Rd
+- Motor Mile Speedway (Fitness & Recreation) 6832 Lee Hwy
+- Mountain View Village (Professional Services) 3836 Truman Ave
+- Ms Contracting, Inc (Home & Trades) 6580 Valley Center Dr  Ste 156
+- Ms. Wheelchair Virginia (Community & Civic) 7083 Hickman Cemetery Rd
+- Mullins Funeral Home (Community & Civic) 120 W Main St
+- Muse Hall (Lodging) 985 E Main St
+- Muzz's Garage (Auto) 796 Auburn Ave
+- MW Car Cleaning (Auto) 1411 Rock Rd E
+- Nagoya Sushi (Food & Drink) 1144 E Main St
+- Nail Bar 1 (Beauty & Personal Care) 1137 E Main St
+- Nail Trix (Beauty & Personal Care) 700 New River Rd
+- National Bank (Professional Services) 2001 E Main St #1768
+- Native Evergreen Inc (Shopping) 2525 Wintergreen Dr
+- Natural Awareness Tracking School (Education) 657 Coal Hollow Rd
+- Nesselrod At The New River (Lodging)
+- Nesselrod on the New (Lodging) 7535 Lee Hwy
+- Neurasoul Llc (Shopping) 1085 E Main St
+- Nevaeh Salon (Beauty & Personal Care) 7341 Lee Hwy
+- New Horizons (Health & Medical) 401 W Main St
+- New Image Roofing & Remodeling (Home & Trades) 401 E Main St
+- New Life Harvest (Community & Civic) 908 Noblin St
+- New Mount Olive United Methodist (Community & Civic) 309 Russell Ave
+- New Pentecostal United Holy (Community & Civic) 2200 Wake Forest Rd
+- New River Adventure (Fitness & Recreation) 375 Berkley Williams Dr
+- New River Baptist Church (Community & Civic) 7043 Warden Ct
+- New River Cakes (Food & Drink) 1027 E Main St
+- New River Carpet Cleaning (Home & Trades) 2900 Big Falls Rd
+- New River Castings Co. (Professional Services) 1701 W Main St
+- New River Community Action (Community & Civic) 206 3rd Ave
+- New River Dermatology (Health & Medical) 306 W Main St
+- New River Dog Excursions (Pets) 210 Arnold Ave
+- New River Economy Drug (Health & Medical) 7331 Peppers Ferry Blvd Ste A & B
+- New River Fitness (Fitness & Recreation) 51 W Main St
+- New River Heating & Air (Home & Trades) 91 Ingles St
+- New River Holiness Church (Community & Civic) 3635 Peppers Ferry Rd
+- New River Junction (Lodging) 1115 Arrington Rd
+- New River Junction (Lodging) 2591 Big Falls Rd
+- New River Mt Rogers Workforce (Professional Services) 6580 Valley Center Dr  Ste 119
+- New River Pharmaceuticals Inc (Professional Services) 1881 Grove Ave
+- New River Recycling (Home & Trades) 840 Auburn Ave
+- New River Recycling (Home & Trades) 3431 Radford Rd
+- New River Sports Complex (Fitness & Recreation) New River Dr
+- New River Stage (Professional Services) 6671 Riverlawn Ct
+- New River Uniserv Unit (Community & Civic) 107 3rd Ave
+- New River Uniserv Unit Ofc (Community & Civic) 307 W Main St
+- New River Valley Comm (Community & Civic) 1201 W Main St
+- New River Valley Community Services (Health & Medical) 401 W Main St
+- New River Valley Disability Resource Center (Community & Civic) 53 W Main St
+- New River Valley Furniture Sofa (Shopping) 125 W Main St
+- New River Valley Hearing (Education) 616 W Main St
+- New River Valley Heart Clinic (Health & Medical) 401 E Main St
+- New River Valley Mall (Shopping) 100 New River Dr
+- New River Valley Metaphysical Church (Community & Civic) 1410 W Main St
+- New River Valley Pediatrics (Health & Medical) 202 8th St
+- New River Valley Rent-All (Shopping) 1530 W Main St
+- New River Valley Roofing (Home & Trades) 1503 Staples St
+- New River Veterinary Emergency Services (Pets) 306 E Main St
+- Nineveh (Community & Civic) 201 Harvey St
+- Nolan Stewart, PT, DPT, OCS (Health & Medical) 1200 Tyler Ave
+- Norfolk Southern Radford Yard Office (Home & Trades) 1010 E Main St
+- Norman G. Lineburg Field (Fitness & Recreation) 50 Dalton Dr
+- Normans Cabinetry Inc (Home & Trades) 1116 W Main St
+- Northside Flower Shop, Inc (Shopping) 5964 Belspring Rd
+- Norwood Hall (Lodging) 315 Tyler Ave
+- Norwood Room (Arts & Entertainment) 1115 E Main St
+- Nourish Wellness Path (Beauty & Personal Care) Downtown Park, 55 College St NW
+- Now, Then & Forever Collectibles and Gift Shop (Shopping) 237 W Main St
+- NRV Fence & Handrail (Home & Trades) 366 Walton Rd
+- NRV Meat Processing, LLC (Food & Drink) 2963 Peppers Ferry Rd NW
+- Nrv Mechanical Llc (Home & Trades) 96 Harvey St
+- NRV Oral & Maxillofacial Surgery Ltd. (Health & Medical) 6061 Belspring Rd
+- NRV Precision Athletics (Fitness & Recreation) 3207 Business Center Rd
+- NRV Property Management (Professional Services) 331 W Main St A
+- Nrv Regional Water Authority (Community & Civic) 3515 Peppers Ferry Rd
+- NRVB3 (Shopping) 1019 E Main St
+- Nuvotronics (Professional Services) 7586 State Rd 695
+- Nv Salon (Beauty & Personal Care) 1051 E Main St
+- O'Reilly Auto Parts (Auto) 7365 Peppers Ferry Blvd
+- Oasis Church of the New River Valley (Community & Civic) 1014 Tyler Ave
+- Off The Handle Axe Throwing (Fitness & Recreation) 5215 Long Shop Rd
+- OKCorral3.0 (Health & Medical)
+- Old Brick Church USA (Community & Civic) 406 E Rock Rd
+- Old Brick Presbyterian Church (Community & Civic)
+- Old Riverlawn Park (Fitness & Recreation) 6671 Riverlawn Ct
+- Old Town Printing (Professional Services) 6598 New River Rd
+- Oliver's (Food & Drink) 3631 Radford Rd Ste B
+- Omni Place Event Center (Arts & Entertainment) 7331-B Lee Hwy
+- Omni Place Llc (Professional Services) 7339 Lee Hwy
+- P.R. Sturgill Fine Jewelry (Shopping) 1037 E Main St
+- Pack It In (Home & Trades) 502 E Main St
+- Painting Consultants (Home & Trades) 1002 W Main St
+- Papa Johns Pizza (Food & Drink) 1200 Tyler Ave
+- Parent Educator Resource Center (Education) 700 12th St
+- Patrick K. Moore (Professional Services) 520 W Main St
+- Patrick Morris, Cpa (Professional Services) 1225 W Main St  # 200
+- Paul G. Vaccaro, Jr., M.D. (Health & Medical) 202 8th St
+- Pazar (Food & Drink) 703 W Main St
+- Peacocks and Hollyhocks (Shopping) 237 W Main St
+- Peak Lodging Llc (Lodging) 1450 Tyler Ave
+- Pepper's Ferry Bridge (Fitness & Recreation)
+- Pepper's Ferry Wastewater Auth (Community & Civic) 7797 Mason St
+- Peppers Ferry Tobacco and Vape (Food & Drink) 7383 Peppers Ferry Blvd
+- Pete Dye River Course Maintenance (Fitness & Recreation) 6340 Herons Landing Dr
+- Pete Dye River Course of Virginia Tech (Fitness & Recreation) 8400 River Course Dr
+- Philip E. Cooley, Dc (Health & Medical) 601 3rd St
+- Phoenix Rising Dough (Food & Drink) 1019 E Main St
+- Photographic Dreams (Other) 22 Montgomery St
+- Pine Valley Recreation Center (Fitness & Recreation) 106 Sheppard Ave
+- Pine Valley Recreation Club (Fitness & Recreation) 104 Sheppard Ave
+- Pinkberry (Food & Drink) 801 E Main St
+- Pizza Hut (Food & Drink) 6103 Fulk Dr Apt D Unit D
+- Plott and French Financial Advisors (Professional Services) 104 Wadsworth St
+- Plum Creek Park (Fitness & Recreation) 1515 Hornsby Dr
+- Pollo Loco (Food & Drink) 310 E Main St
+- Power Elite Athletics (Fitness & Recreation) 7351 Lee Hwy
+- Precision AG (Other) 5805 Centennial Rd
+- Pregency Resource Center Of New River Valley (Health & Medical) 1016 Fairfax St
+- Presbyterian Church of Radford (Community & Civic) 201 4th St
+- Prestigious Travel & Consulting - VA (Lodging) 1025 E Main St
+- Preston Hall (Community & Civic) Radford University, 801 E Main St
+- Price-Williams Realty (Professional Services) 306 Tyler Ave
+- Price-williams Realty, Inc (Professional Services) 600 E Main St
+- Prices Fork Self Storage (Home & Trades) 920 Magnolia Ln
+- Pridemore Playhouse (Arts & Entertainment) 801 E Main St
+- Printing Services (Professional Services) 1101 Grove Ave
+- Pro Sport Polaris (Auto) 7202 Lee Hwy
+- Probation and Parole District 28 (Community & Civic) 2003 W Main St Ste 2
+- Professional Property Inspections, LLC (Home & Trades) 913 2nd St
+- Professional Rehab Associates (Health & Medical) 1200 Tyler Ave
+- Pulaski Community Youth Center (Community & Civic) 6671 Riverlawn Ct
+- Pure (Auto) 7447 Lee Hwy
+- Pure - 1080 Auto (Auto) 1080 E Main St
+- Pyramid Healthcare New River Valley Detox & Residential Treatment Center (Health & Medical) 6226 University Park Dr
+- Quality Inn Radford West Blacksburg I-81 (Lodging) 1501 Tyler Ave Bldg B
+- Quality Lube (Auto) 330 W Main St
+- Quick-Tag (Pets) 7373 Peppers Ferry Blvd
+- Quickway (Shopping) 1123 Fairfax St
+- R & R Market (Shopping) 1611 Wadsworth St
+- R.o.c.k. Club (Education) 1820 2nd St
+- Radford - Roanoke Foot & Ankle - Dr. P F Kelly (Health & Medical) 116 3rd Ave
+- Radford and Pulaski County Young Life (Community & Civic) 117 3rd Ave
+- Radford Animal Hospital (Pets) 7367 Lee Hwy
+- Radford Animal Shelter (Pets) 110 Pulaski St
+- Radford Army Ammunition Plant (Community & Civic) Gate ten Rd
+- Radford Auto Auction Inc (Shopping) 4002 Mud Pike
+- Radford Baseball Stadium (Fitness & Recreation) University Dr
+- Radford Billing & Services (Community & Civic) 619 2nd St  Ste 158
+- Radford Bisset Park (Fitness & Recreation)
+- Radford Building Official (Community & Civic) 10 Robertson St
+- Radford Chamber of Commerce (Community & Civic) 200 3rd Ave
+- Radford Chiropractic Clinic, Llc (Health & Medical) 601 3rd St
+- Radford Church of Christ (Community & Civic) 700 8th St
+- Radford Church of God in Christ (Community & Civic) 206 Russell Ave
+- Radford City Florist Inc (Shopping) 1120 E Main St
+- Radford City Police Department (Community & Civic) 20 Robertson St
+- Radford City Registrar Office (Community & Civic) 619 2nd St #143
+- Radford City Schools (Education) 1612 Wadsworth St
+- Radford Clothing Bank (Community & Civic) 2000 West St
+- Radford Coffee Company (Food & Drink) 333 W Main St
+- Radford Community Garden (Arts & Entertainment) Pulaski Street, Next to the Animal Control Building Near the Dedmon Center
+- Radford Counseling Group (Health & Medical) 519 2nd St
+- Radford Dance Center (Fitness & Recreation) 1129 E Main St
+- Radford Department of Social Services (Community & Civic) 928 W Main St
+- Radford DMV (Community & Civic) 619 2nd St
+- Radford Drug (Health & Medical) 243 W Main St
+- Radford Early Learning Center (Home & Trades) 1511 Tyler Ave
+- Radford Electric Department (Community & Civic) 701 17th St
+- Radford Fairlawn Daily Bread (Professional Services) 501 E Main St
+- Radford Family Dental (Health & Medical) 1151 E Main St
+- Radford Farmer's Market (Shopping) 600 Unruh Dr
+- Radford Fire and Rescue Department (Community & Civic) 1500 Wadsworth St
+- Radford Furniture Company Inc (Professional Services) 1202 E Main St
+- Radford General District Court (Community & Civic) 619 2nd St #103A
+- Radford GIS Department (Community & Civic) 10 Robertson St
+- Radford Health & Rehab Center (Health & Medical) 700 Randolph St
+- Radford Heritage Foundation (Arts & Entertainment) 600 Unruh Dr
+- Radford High School (Education) 50 Dalton Dr
+- Radford HS Visual & Performing Arts (Arts & Entertainment) 50 Dalton Dr
+- Radford Mba (Professional Services) 801 E Main St
+- Radford Municipal Baseball Field (Fitness & Recreation) 100 George St
+- Radford On The River (Fitness & Recreation) 375 Berkley Williams Dr
+- Radford Orthopedic Center PC (Health & Medical) 601 Harvey St
+- Radford Public Library (Education) 30 W Main St
+- Radford Public Works Department (Community & Civic) 699 17th St
+- Radford Recreation Center (Fitness & Recreation) 200 George St
+- Radford Softball Stadium (Fitness & Recreation) 625 Univ Dr Acc
+- Radford Storage (Home & Trades) 112 Duncan Ln
+- Radford Strength & Fitness (Fitness & Recreation) 114 E Main St
+- Radford Theatre (Arts & Entertainment) 1065 E Main St
+- Radford Transit (Community & Civic) 1422 W Main St
+- Radford Universal Car Care (Auto) 505 E Main St
+- Radford University (Education)
+- Radford University (Education) 801 W Main St
+- Radford University (Education) Tyler Ave
+- Radford University (Education) 307 Adams St
+- Radford University (Education) 801 E Main St
+- Radford University - Academic Technologies (Education) 198 Walker St
+- Radford University Admissions Office (Education) Russell Hall, 902 Fairfax St Acc
+- Radford University Army ROTC (Education) Hemphill Hall room 3301
+- Radford University Art Museum on Tyler (Arts & Entertainment) 214 Tyler Ave
+- Radford University Bookstore (Shopping) Dalton Dining Hall, 798 Fairfax St
+- Radford University College of Graduate Studies and Research (Education) Box 6903, Russell Hall, Fairfax St Acc
+- Radford University Corporation Park (Education) 6226 University Park Dr
+- Radford University Cupp Stadium (Health & Medical)
+- Radford University Department of Criminal Justice (Education) College of Humanities and Behavioral Sciences Building, Suite 5402, Radford University
+- Radford University Department of Economics (Education) College of Business and Economics
+- Radford University EMS (Education) 800 E Main St
+- Radford University Honors College (Education) 160 University Dr
+- Radford University Library (Education) McConnell Library, 801 E. Main PO Box 6881
+- Radford University MBA Program (Education) Box 6956 Kyle Hall
+- Radford University MBA Student Association MBASA (Education) 801 E Main St
+- Radford University MFA Studio Art (Education) 801 E Main St
+- Radford University Planetarium (Arts & Entertainment) 925 East Main Street
+- Radford University Police Station (Community & Civic) Adams St
+- Radford University Printing Services (Professional Services) 219 E Main St
+- Radford University Recreation and Wellness Center (Fitness & Recreation) 200 Jefferson St
+- Radford University School of Nursing (Education) 513 Jefferson St
+- Radford University Student Health Center (Health & Medical) 518 Jefferson St.
+- Radford University Student Outdoor Recreation Complex (Arts & Entertainment) 309 E Main St
+- Radford University Waldron College of Health and Human Services (Education) Jefferson Street
+- Radford University Women's Basketball (Fitness & Recreation) University Dr
+- Radford University-Tyler Hall (Lodging)
+- Radford University: School of Teacher Education and Leadership (Education) 801 Fairfax St
+- Radford Vapor and More (Food & Drink) 212 Tyler Ave
+- Radford Water Department (Community & Civic) 20 Forest Ave
+- Radford Welding & Fabrication (Home & Trades) 500 Unruh Dr
+- Radford Wesleyan Church (Community & Civic) 1300 2nd St
+- Radford, VA (Community & Civic)
+- Radford-Fairlawn Daily Bread (Community & Civic) 501 2nd St
+- RadioShack (Shopping) 7383 Peppers Ferry Blv #3, Washington Square Sc
+- Radva Corp. (Professional Services) 604 17th St
+- Rania Rosborough, Md (Health & Medical) 721 W Main St
+- Rania Rosborough, MD (Health & Medical) 614 E Main St
+- Rbi Builders (Home & Trades) 6580 Valley Center Dr Ste 173
+- RE/MAX Cavaliers (Professional Services) 723 W Main St
+- Red Barn Farm (Other) 5819 Centennial Rd
+- Red Provisions (Food & Drink) 600 Tyler Ave
+- Redbox (Shopping) 31 W Main St
+- Redbox (Other) 1220 Tyler Ave
+- Reed hall (Education) 925 E Main St
+- Reed R. Lambert, MD (Other) 701 Randolph St Ste 120
+- Reed Storage (Home & Trades) 3397 Radford Rd
+- Regal Nails, Salon & Spa (Beauty & Personal Care) 7373 PEPPERS FERRY BLVD
+- Reliable Sales (Auto) 2520 Tyler Ave
+- Retro Rover Grooming Salon (Pets) 7458 Lee Hwy
+- Rick's Garage (Auto) 3397 Radford Rd
+- Ride A Rescue (Pets) 100 High Meadows Pkwy
+- Ridgeway Plumbing and Gas (Home & Trades) 203 Berkley St
+- Ridpath Insurance Agency (Professional Services) 6107 Fulk Dr
+- Riley's Main Street Lounge (Food & Drink) 1043 E Main St
+- Riley's Uniques (Shopping) 1224 E Main St
+- River City Christian Church (Community & Civic) 301 Bolling St
+- River City Distillery (Food & Drink) 305 W Main St
+- River City Grill (Food & Drink) 103 3rd Ave
+- Riverbluff Retrievers (Pets) 210 E Main St
+- Riverlawn Elementary School (Education) 8100 Beth Nelson Dr
+- Riverlawn Elementary School (Education) 6671 Riverlawn Ct
+- Rivers Edge Radford (Arts & Entertainment) 1 New River Dr
+- Riverside Veterinary Clinic (Pets) 210 E Main St
+- Riverview Park (Fitness & Recreation)
+- RKC Investment Company (Food & Drink) 1401 Tyler Ave
+- Robert Graham Hoskins (Health & Medical) 6051 Belspring Rd
+- Robinson Construction (Home & Trades) 601 Calhoun St
+- Rocas (Food & Drink) 7523 Lee Hwy
+- Rockford Church (Community & Civic)
+- Roger Allen - State Farm Insurance Agent (Professional Services) 600 E Main St Ste b
+- Roma Pizza (Food & Drink) 501 E Main St
+- Ru Able (Education) 6226 University Park Dr
+- RU CCM (Community & Civic) 1024 Clement St
+- RU Game Room (Fitness & Recreation) 2020 E Main St
+- RU Outdoors (Arts & Entertainment) 801 E Main St
+- RU School of Communication (Education) 965 E Main St
+- RU School of Writing, Language & Literature (Education) 801 E Main St
+- RU West (Arts & Entertainment) 7500 Lee Hwy
+- Rug Doctor (Shopping) 7373 Peppers Ferry Blvd
+- Rural King (Shopping) 7456 Lee Hwy
+- Rustic Village Mobile Home Park (Professional Services) 1500 Staples St Unit 27
+- Ryan L Pry, P.C. (Other) 701 W Main St Ste B
+- Sairam Hospitality Llc (Lodging) 2331 Tyler Rd
+- Sal's Jr. Italian Restaurant & Pizza (Food & Drink) 7401 Peppers Ferry Blvd
+- Sal's Radford (Food & Drink) 709 W Main St
+- Sally Beauty (Beauty & Personal Care) 7381 Peppers Ferry Blvd#2
+- Salon 1124 (Beauty & Personal Care) 1124 E Main St
+- Sarah Tilson-Miano - State Farm (Professional Services) 7378 Peppers Ferry Blvd
+- Scarrette's Plaza Cinema (Arts & Entertainment) 7472 Lee Hwy
+- Schooler Station (Arts & Entertainment) 6212 Schooler Hill Dr
+- Schuler Kevin - Goodwill Jobs Center (Professional Services) 103 Duncan Ln
+- Screamer's Sports Grill (Food & Drink) 1017 E Main St
+- ServiceMaster (Professional Services) 6580 Valley Center Dr, New River Valley Business Center
+- Servicemaster Clean (Professional Services) 6580 Valley Center Dr
+- Sew Biz (Shopping) 94 Harvey St
+- Sew Biz (Shopping) 7327 Peppers Ferry Blvd
+- Sharkey's Wing & Rib Joint (Food & Drink) 1202 E Main St
+- Sharon Robertson Realtor, Robertson and CO Realty (Professional Services) 1129 E Main St
+- Shear Mellegance Salon (Beauty & Personal Care) 1147 E Main St
+- Shear Mellegance Salon (Beauty & Personal Care) 538 Rock Rd W
+- SheetTight (Home & Trades) 700 Tyler Ave
+- Sheetz (Shopping) 7335 Lee Hwy
+- Shelton Accounting Service (Professional Services) 7379 Lee Hwy
+- Sherman Carter Memorial Stadium (Fitness & Recreation) 306 E Main St
+- Sherwin-Williams (Shopping) 717 W Main St
+- Shiloh Lutheran Church (Community & Civic) 5218 Long Shop Rd
+- Shoe Show (Shopping) 7391 Peppers Ferry Blvd
+- Sign Systems (Professional Services) 7084 Lee Hwy
+- Skia Design (Professional Services) 6230 Lilly Rd
+- Skin Envy (Beauty & Personal Care) 107 3rd Ave C
+- Skyline Stables (Fitness & Recreation) 100 High Meadows Pkwy
+- SmartLock Self-Storage (Home & Trades) 3274 Peppers Ferry Rd
+- Smithfield Manor (Lodging) 1013 Grove Ave
+- Smokers Friend Too (Food & Drink) 7355 Peppers Ferry Blvd
+- Sonic Drive-In (Food & Drink) 113 West Main Street
+- Soulsign Gallery Tattoo (Beauty & Personal Care) 1104 Grove Ave
+- Southern Furniture (Shopping) 2110 W Main St
+- Southwest Outdoor Power Equipment (Shopping) 2114 W Main St
+- Southwest Woodworks (Home & Trades) 6725 Washington Ave
+- Southwestern Virginia Gas Service Corporation Bottled Gas (Shopping) 111 Harrison St
+- Sparky's Run Dog Park (Pets) 102 Pulaski St
+- Speedway (Auto) 1102 West Main Street
+- Speedway (Shopping) 7455 Lee Hwy
+- St Albans Haunted House Mayhem Manor (Fitness & Recreation) 6248 University Park Dr
+- St Albans Sanatorium (Arts & Entertainment) 6248 University Park Drive
+- Stage Coach Antiques Mall (Shopping) 3980 Mud Pike
+- Starbucks (Food & Drink) 1701 Tyler Ave
+- Starbucks (Food & Drink) 801 E Main St
+- Starbucks (Food & Drink) 7438 Lee Hwy
+- Starbucks Coffee Company (Food & Drink) 801 East Main Street
+- State Farm (Professional Services) 600 E Main Street Suite B
+- State Farm Insurance (Professional Services) 612 W Main St
+- Stifel (Professional Services) 222 W Main St
+- Studio A Hair Salon (Beauty & Personal Care) 616 W Main St
+- Studio C (Beauty & Personal Care) 1124 E Main St
+- Subway (Food & Drink) 310 Tyler Avenue
+- Subway (Food & Drink) 7397 Peppers Ferry Blvd
+- Sugar Shack of Radford (Food & Drink) 1025 E Main St
+- Sunnyside Church (Community & Civic)
+- Sunoco Gas Station (Auto) 3631 Radford Rd
+- Sunset Park (Fitness & Recreation)
+- SunTrust Mortgage (Professional Services) 1000 E Main St
+- Suntrust Mortgage (Professional Services) 220 W Main St
+- Super 8 (Lodging) 1600 Tyler Ave
+- Super Clean Laundromat (Home & Trades) 7570 Peppers Ferry Blvd
+- Super Game Station (Shopping) 1109 E Main St
+- Support Systems, Inc (Professional Services) 107 3rd Ave  Ste C
+- Sweet & Savory Donuts And Bagels, Inc (Food & Drink) 1026 Clement St  Ste A
+- Swva Gas Service (Shopping) 111 Harrison St
+- T-Mobile (Shopping) 7391 Peppers Ferry Blvd Spc 7
+- Taco Bell (Food & Drink) 7369 Peppers Ferry Road
+- Tapestry Massage & Yoga and Wildwood Apothecary (Food & Drink) 307 W Main St
+- Taproot Counseling Services (Health & Medical) 1028 Grove Ave  Apt B
+- Taylor Hollow Construction (Home & Trades) 1905 W Main St
+- Taylor Hollow Management (Professional Services) 1905 W Main St
+- Taylor Office Supply (Shopping) 118 3rd Ave
+- Tents R US (Other) 4810 Hibiscus Ln
+- Tha Dawg House (Food & Drink) 600 W Main St
+- Thai This Express (Food & Drink) 1401 Tyler Ave
+- The Breathing Space (Health & Medical) 4941 Long Shop Rd
+- The Car Doctors (Auto) 927 W Main St
+- The Carpet Shops (Shopping) 7367 Lee Hwy
+- The Center for Accessibility Services (Education) 801 E Main St
+- The Church of Jesus Christ of Latter-day Saints (Community & Civic) 900 Pendleton St
+- The Flower Pot (Shopping) 125 W Main St
+- The Governor's School at Radford University (Education) 801 E Main St
+- The Grand at the Riverway (Arts & Entertainment) 406 Sanford St
+- The Hair Loft (Beauty & Personal Care) 702 W Main St
+- The Highlander at Radford, Tapestry Collection by Hilton (Lodging) 604 Tyler Avenue
+- The Imaginarium at Virginia Tech (Education) 111 Payne
+- The Inn at Peppers Ferry (Lodging) 3030 Peppers Ferry Rd NW
+- The Jungle Room Studio (Professional Services) 1706 4th St
+- The Law Greg Kallen (Professional Services) 325 W Main St
+- The New River Vineyard & Winery (Food & Drink) 6750 Falling Branch Rd
+- The Oasis Ministry Radford Cogic (Community & Civic) 206 Russell Ave
+- The River Company Restaurant and Brewery (Food & Drink) 6633 Viscoe Rd
+- The Side Door (Arts & Entertainment) 202 3rd Ave
+- The Tartan (Professional Services) 229 Bonnie Hurlburt Center
+- The Vault by Cook's (Shopping) 400 W Main St
+- The Whole You - Massage, Yoga & Wellness (Fitness & Recreation) 644 W Main St
+- Thermasteel (Professional Services) 609 W Rock Rd
+- Thermasteel Inc (Shopping) 609 W Rock Rd
+- Third Security (Professional Services) 1881 Grove Ave
+- Thomas F. Knisely, DO (Health & Medical) 801 E Main St
+- Thompson Chrysler Dodge (Auto) 3431 Radford Rd
+- Thompson Tire (Auto) 102 W Main St
+- Thomson Industries (Home & Trades) 203 Rock Rd W
+- Tienda Latina Genesis (Food & Drink) 7345-A Peppers Ferry Blvd
+- Timothy S. Walker, M.D. (Health & Medical) 202 8th St
+- To Our House, a program of New River Community Action (Community & Civic) 1093 W Main St
+- Tobacco Hut (Food & Drink) 7320 Peppers Ferry Rd NW
+- Total Motion Physical Therapy (Health & Medical) 1014 Clement St
+- Total Tree Health Care Inc (Home & Trades) 486 Lovely Mount Dr
+- ToteBoys Bin Store (Shopping) 7391 Peppers Ferry Blvd Ste 08A1
+- Townside Inc Realtors (Professional Services) 206 W Main St
+- Transformed Youth Rally (Community & Civic) 2008 Preston St
+- Trenia B & Company (Professional Services) 1420 W Main St
+- Triangle Market (Shopping) 3631 Radford Rd
+- Trinkle Hall (Lodging) Trinkle Hall
+- Triple S Auction Company (Shopping) 2500 Tyler Rd
+- Tru by Hilton Radford (Lodging) 2300 Tyler Rd
+- Truliant Federal Credit Union Radford (Professional Services) 7321 Peppers Ferry Blvd
+- Tuck Chiropractic Clinic (Health & Medical) 7350 Peppers Ferry Blvd Ste b
+- Tulip Nails (Beauty & Personal Care) 1200 Tyler Ave
+- Turk & Turk, P.c. (Professional Services) 1007 E Main St
+- Turnt Threads (Shopping) 212 Tyler Ave
+- Twincreek Mobile Home Estates (Professional Services) 1339 Rock Rd
+- U-haul Neighborhood Dealer (Auto) 1225 W Main St
+- U-Haul Neighborhood Dealer (Auto) 2307 W Main St
+- U-Haul Neighborhood Dealer (Auto) 907 Magnolia Lane
+- U-Haul Neighborhood Dealer (Auto) 3397 Radford Rd
+- U-Haul Neighborhood Dealer (Auto) 1501 Tyler Ave
+- U-Haul Neighborhood Dealer (Auto) 2500 Tyler Rd
+- Unique Full Service Salon (Beauty & Personal Care) 6125 Warren Newcomb Dr
+- United States Postal Service (Professional Services) 901 W Main St
+- Unity Christian Church (Community & Civic) 400 Tyler Ave
+- University Physical Therapy (Health & Medical) 600 E Main St
+- University PT (Health & Medical) 600-A E Main St
+- University Tanning (Beauty & Personal Care) 1200 Tyler Ave
+- Unlimited Construction Inc (Professional Services) 140 E Main St
+- UPS Access Point location (Professional Services) 31 W Main St
+- UPS Access Point location (Professional Services) 7361 Peppers Ferry Blvd
+- Uptown Nails (Beauty & Personal Care) 1117 E Main St
+- Valley Bible Church (Community & Civic) 1300 2nd St
+- Valley Elite All Star Gym (Fitness & Recreation) 71 Staples St
+- Valley Escape Adventures (Arts & Entertainment) 6226 University Park Dr Ste 3300
+- Valley Landscaping (Home & Trades) 3000 Peppers Ferry Rd
+- Vanaprastha Ashram (Community & Civic) 4947 Long Shop Rd
+- Vance & Rorrer Pc (Professional Services) 1212 Grove Ave
+- Vape & Play (Shopping) 7341 Lee Hwy
+- Verizon Communications (Shopping) 2370 Tyler Rd
+- Veterans Field (Fitness & Recreation) 1500 New River Dr
+- VFW Post 776 (Community & Civic) 102 Watts St
+- Vinod Chachra Impact Lab Radford University (Education) 6226 University Park Dr
+- Virginia Abc (Food & Drink) 97 Walker St
+- Virginia Blue Star Printing (Professional Services) 6003 Belspring Rd
+- Virginia Boys State (Community & Civic) 801 E Main St
+- Virginia Christmas Tree (Community & Civic) 383 Coal Hollow Rd
+- Virginia Employment Commission (Professional Services) 6226 University Park Dr  # 1300
+- Virginia Retirement Specialists, Inc. (Professional Services) 6580 Valley Center Dr  Ste 315
+- Virginia Tech Dairy Complex (Other) 5250 Whitethorne Rd
+- Virginia Vintage (Shopping) 3980 Mud Pike
+- Visit Radford (Professional Services) 10 Robertson Street
+- Vital Touch Massage (Beauty & Personal Care) 200 3rd Ave  Ste A
+- Vivid Vapes (Shopping) 1160 E Main St
+- Volvo Logistics North America (Home & Trades) 6540 Viscoe Rd
+- Wall's Jewelers (Shopping) 1077 E Main St
+- Walmart (Shopping) 7373 Peppers Ferry Blvd
+- WALMART #002762 (Professional Services) 7373 Peppers Ferry Blvd
+- Walmart Grocery Pickup & Delivery (Food & Drink) 7373 Peppers Ferry Blvd
+- Walton Pentecostal Holiness Church (Community & Civic) 4003 Morning Glory Dr
+- Washington Hall (Lodging) Fairfax St Acc
+- Waterstone Mortgage - Daniel Caton (Professional Services) 331 Main St
+- We Fix Stuff (Shopping) 1025 E Main St
+- WELLS FARGO BANK (Professional Services) 1040 E Main St
+- Wendy's (Food & Drink) 801 E Main St
+- Wendy's (Food & Drink) 7370 Peppers Ferry Road
+- Wesley Foundation (Community & Civic) 1022 Downey St
+- West End Animal Clinic (Pets) 829 2nd St
+- West End-Radford VA (Professional Services)
+- West Main Lube & Service (Auto) 1602 W Main St
+- West Radford Church of God (Community & Civic) 1824 W Main St
+- West View Cemetery (Community & Civic) 4 8th St
+- Western Union (Professional Services) 1701 Tyler Ave
+- Western Union (Professional Services) 302 Tyler Ave
+- Western Union (Professional Services) 1200 Tyler Ave
+- Western Union (Professional Services) 1102 W Main St
+- Western Union (Professional Services) 3262 Peppers Ferry Rd
+- Western Union (Professional Services) 7373 Peppers Ferry Blvd
+- Wildwood Park (Fitness & Recreation) 1902 Downey St
+- Willow Creek Radford (Arts & Entertainment) 526 E Main St
+- Windy Hills Farm (Other) 238 Walton Rd
+- Winterfrost Farm (Other) 100 High Meadows Pkwy
+- Women's Resource Center of the New River Valley (Health & Medical) 1217 Grove Ave
+- Woodworks Restoration & Remodeling (Home & Trades) 111 3rd Ave # 179
+- Workout Anytime Radford Fairlawn (Fitness & Recreation) 7478 Lee Hwy
+- WRAD (Arts & Entertainment) 7080 Lee Hwy
+- Young Life College at Radford University (Education) 117 3rd Ave
+- Your Flow (Health & Medical) 307 W Main St
+- Zachary Manuel, PA-C (Other) 614 E Main St Ste B
+- Zairha G. Snider, M.D. (Health & Medical) 202 8th St
+- Zion Lill Baptist Church (Community & Civic) 796 Rock Rd W
 
 ## Dropped
-- none
+- 1711 Apartments (Arts & Entertainment) 1711 Whipple Dr
+- Arbors Apartments (Arts & Entertainment) 777 Triangle St Apt 301
+- Atlantic Union Bank (Professional Services) 105 Arbor Dr
+- Bolte Development Corporation (Professional Services) 1531 S Main St
+- Cambridge Square Apartments (Arts & Entertainment) 1805 Whipple Dr
+- Cedar Crest Townhomes (Professional Services) 1325 Brighton Ct
+- Cedar Pointe Apartments (Arts & Entertainment) 200 Cedar Pointe Dr
+- Cedarfield Apartments and Townhomes (Arts & Entertainment) 200 Old Cedarfield Dr
+- Chasewood Apartments (Arts & Entertainment) 1304 University City Blvd
+- Crestview Apartments (Arts & Entertainment) 309 Pepper St SE Unit C
+- Crossing At Knollwood Apartments (Professional Services) 303 N Knollwood Dr  Ste 6101
+- Fieldstone Apartments (Arts & Entertainment) 300 Fieldstone Ln
+- Fourteen35 (Professional Services) 1435 Toms Creek Rd
+- Foxridge Apartments (Lodging) 705 Stroubles Creek Rd
+- Foxridge Collegiate Apartment Homes (Arts & Entertainment) 750 Hethwood Blvd #100G
+- Harding Avenue Apartments (Arts & Entertainment) Harding Ave
+- Hethwood Apartment Homes (Other) 750 Hethwood Blvd Ste 100G
+- Hub Blacksburg (Professional Services) 1201 Snyder Lane
+- Jeep (Auto) 2395 Roanoke St
+- Jefferson Apartments (Arts & Entertainment) 614 Washington St SE # 8
+- Lantern Ridge Apartments (Arts & Entertainment) 401 Fairfax Rd
+- Linden Green Apartments (Arts & Entertainment) 1600 Simpson Rd NE
+- Linden Grove Apartments (Professional Services) 240 Countrie Dr
+- Maple Ridge Townhomes (Arts & Entertainment) 344 Red Maple Dr
+- Nugget Ridge Apartments (Arts & Entertainment) 100 Nugget Ridge Rd
+- Palmridge Properties Limited - Kabwe (Professional Services) 695 Independence Blvd
+- Park37 (Professional Services) 1222 Patrick Henry Dr
+- Ridgeview Apartments (Arts & Entertainment) 776 Triangle St Apt 455
+- Ridgewood Village Apartments (Arts & Entertainment) 400 Fairfax Rd
+- Roanoke Street Apartments (Arts & Entertainment) 506 Jackson St NE Apt A
+- Shawnee Apartments (Arts & Entertainment) 1222 University City Blvd
+- Shenandoah Townhomes (Arts & Entertainment) Shenandoah Cir
+- Smith's Landing Apartments (Arts & Entertainment) 870 Plantation Rd
+- Terrace View (Professional Services) 301 Hunt Club Rd
+- Terrace View Apartments (Lodging) 413 Hunt Club Rd
+- The Edge Apartments (Arts & Entertainment) 321 Edge Way
+- The Village at Blacksburg (Professional Services) 1600 Patrick Henry Dr
+- Turner NW Apartments (Arts & Entertainment) 208 Turner St NW
+- Vue Apartments (Arts & Entertainment) 1906 Research Center Dr
+- Windsor Hills Apartments (Arts & Entertainment) 200 Hampton Ct
+- にっしんあさだ接骨院 (Health & Medical) 浅田町東前田36-8-2

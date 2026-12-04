@@ -119,6 +119,25 @@ def pull(source: str) -> list[dict]:
     return [dict(zip(names, row)) for row in cur.fetchall()]
 
 
+def normalize_website(url: str) -> str:
+    """Keep the source hostname; add https:// when the scheme is missing."""
+    url = (url or "").strip()
+    if not url or url in {".", "-", "n/a", "none", "null"}:
+        return ""
+    if re.match(r"https?://", url, re.I):
+        return url
+    if re.match(r"^(www\.)?[a-z0-9][a-z0-9.-]*\.[a-z]{2,}(/.*)?$", url, re.I):
+        return "https://" + url
+    return url
+
+
+def normalize_address(street: str) -> str:
+    street = (street or "").strip()
+    if re.match(r"^(address|n/?a|none|null|unknown|-|\.)+$", street, re.I):
+        return ""
+    return street
+
+
 def to_record(row: dict) -> dict | None:
     name = (row.get("names") or {}).get("primary")
     if not name:
@@ -137,7 +156,7 @@ def to_record(row: dict) -> dict | None:
     tax_text = " ".join([flatten(row.get("taxonomy")), flatten(row.get("categories"))])
     category = basic or tax_primary or (row.get("categories") or {}).get("primary") or ""
     addr = first(row.get("addresses")) or {}
-    street = addr.get("freeform") or ""
+    street = normalize_address(addr.get("freeform") or "")
     town = normalize_town(addr.get("locality") or "")
     return {
         "id": row["id"],
@@ -148,7 +167,7 @@ def to_record(row: dict) -> dict | None:
         "town": town,
         "lat": round(row["bbox"]["ymin"], 6),
         "lng": round(row["bbox"]["xmin"], 6),
-        "website": first(row.get("websites")) or "",
+        "website": normalize_website(first(row.get("websites")) or ""),
         "phone": first(row.get("phones")) or "",
         "social": first(row.get("socials")) or "",
         "google_place_id": "",
@@ -223,6 +242,8 @@ def apply_overrides(records: dict[str, dict]) -> tuple[list[dict], list[dict]]:
                 records[rid] = rec
             if rid in records:
                 records[rid].update(fields)
+                if records[rid].get("website"):
+                    records[rid]["website"] = normalize_website(str(records[rid]["website"]))
                 if records[rid]["source"] == "overture":
                     records[rid]["source"] = "overture+edit"
             else:
@@ -237,6 +258,8 @@ def apply_overrides(records: dict[str, dict]) -> tuple[list[dict], list[dict]]:
                     "website": "", "phone": "", "social": "", "google_place_id": "",
                     "notes": "", "flag": "", "source": "manual"}
             base.update(fields)
+            if base.get("website"):
+                base["website"] = normalize_website(str(base["website"]))
             if base["group"] not in GROUPS:
                 print(f"overrides.csv line {i}: unknown group {base['group']!r}", file=sys.stderr)
             records[rid] = base
