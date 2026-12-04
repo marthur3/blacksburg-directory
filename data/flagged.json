@@ -1,0 +1,148 @@
+{
+  "flagged": [
+    {
+      "id": "609fe9df-6bb0-4b2d-af97-942faacfd691",
+      "name": "Bits and Pieces Music Barn",
+      "reason": "flagged Closed? in overrides; not confirmed permanently_closed, not dropped",
+      "group": "Arts & Entertainment",
+      "category": "music venue",
+      "town": "Blacksburg",
+      "address": "135 Catnip Ln"
+    },
+    {
+      "id": "f6658171-df3e-464e-985e-01f8e2018183",
+      "name": "Blacksburg Children's Museum",
+      "reason": "flagged Closed? in overrides; not confirmed permanently_closed, not dropped",
+      "group": "Arts & Entertainment",
+      "category": "museum",
+      "town": "Blacksburg",
+      "address": "1470 S Main St Ste 106"
+    },
+    {
+      "id": "4c1af2a3-9640-470c-a1fc-e8387d1e257d",
+      "name": "Clay Corner Inn Blacksburg",
+      "reason": "flagged Closed? in overrides; not confirmed permanently_closed, not dropped",
+      "group": "Arts & Entertainment",
+      "category": "event venue",
+      "town": "Blacksburg",
+      "address": "401 Clay St SW"
+    },
+    {
+      "id": "e472f40f-4f4e-4ca9-81eb-65c9750b23e3",
+      "name": "Club De Bangkok",
+      "reason": "flagged Closed? in overrides; not confirmed permanently_closed, not dropped",
+      "group": "Arts & Entertainment",
+      "category": "arts and entertainment",
+      "town": "Blacksburg",
+      "address": "104 Jackson St NE"
+    },
+    {
+      "id": "75ba1303-1766-4f66-95a8-c2b92ef13f5f",
+      "name": "Grand Ole Garage",
+      "reason": "flagged Closed? in overrides; not confirmed permanently_closed, not dropped",
+      "group": "Arts & Entertainment",
+      "category": "music venue",
+      "town": "Christiansburg",
+      "address": "1575 Depot St NE"
+    },
+    {
+      "id": "0475aaab-d153-4059-916c-0c31464531f5",
+      "name": "Imax Blacksburg",
+      "reason": "flagged Duplicate? in overrides; not a same-name+address pair, not dropped",
+      "group": "Arts & Entertainment",
+      "category": "movie theater",
+      "town": "Blacksburg",
+      "address": "1614 S Main St"
+    },
+    {
+      "id": "feb33c2b-13ec-4626-bd92-e86506856a2a",
+      "name": "Bolte Development Corporation",
+      "reason": "housing (apartment); review whether it belongs",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Blacksburg",
+      "address": "1531 S Main St"
+    },
+    {
+      "id": "ffc5e5b1-20fb-4934-aef1-4fbaf9915686",
+      "name": "Cedar Crest Townhomes",
+      "reason": "housing (apartment); review whether it belongs",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Blacksburg",
+      "address": "1325 Brighton Ct"
+    },
+    {
+      "id": "7349d52d-5efd-411a-b7ec-68ce44b93fbb",
+      "name": "Crossing At Knollwood Apartments",
+      "reason": "housing (apartment); review whether it belongs",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Blacksburg",
+      "address": "303 N Knollwood Dr  Ste 6101"
+    },
+    {
+      "id": "f899fcbf-b1cd-4157-b113-0f80bc144b52",
+      "name": "Fourteen35",
+      "reason": "housing (apartment); review whether it belongs",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Blacksburg",
+      "address": "1435 Toms Creek Rd"
+    },
+    {
+      "id": "44ecaeca-4b0f-47c1-96d6-11c1aff56bf2",
+      "name": "Hub Blacksburg",
+      "reason": "housing (apartment); review whether it belongs",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Blacksburg",
+      "address": "1201 Snyder Lane"
+    },
+    {
+      "id": "25ed82c1-14a8-49f6-9af1-d7407c67fa7b",
+      "name": "Linden Grove Apartments",
+      "reason": "housing (apartment); review whether it belongs",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Christiansburg",
+      "address": "240 Countrie Dr"
+    },
+    {
+      "id": "c2360719-17c9-4f5d-8a17-6504921455e5",
+      "name": "Park37",
+      "reason": "housing (apartment); review whether it belongs",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Blacksburg",
+      "address": "1222 Patrick Henry Dr"
+    },
+    {
+      "id": "70ac7569-3404-47ed-a496-9d958d2753eb",
+      "name": "The Village at Blacksburg",
+      "reason": "housing (apartment); review whether it belongs",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Blacksburg",
+      "address": "1600 Patrick Henry Dr"
+    },
+    {
+      "id": "a11982a3-2615-475a-8bf2-1f3886d9205f",
+      "name": "Terrace View",
+      "reason": "housing (condominium); review whether it belongs",
+      "group": "Professional Services",
+      "category": "condominium",
+      "town": "Blacksburg",
+      "address": "301 Hunt Club Rd"
+    },
+    {
+      "id": "a8cb2f08-5737-49b3-9da0-86bdef3c2514",
+      "name": "Blink",
+      "reason": "no town; address and zip did not place it in the service area",
+      "group": "Auto",
+      "category": "ev charging station",
+      "town": "",
+      "address": ""
+    }
+  ]
+}

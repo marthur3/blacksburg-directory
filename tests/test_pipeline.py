@@ -7,6 +7,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
+from cleanup import (  # noqa: E402
+    OUTSIDE_REASON, classify, fill_missing_towns, infer_town, reason_bucket,
+    service_towns, summary_counts, towns_phrase,
+)
 from groups import GROUPS, assign_group, is_excluded  # noqa: E402
 from refresh import apply_overrides, drop_excluded, latest_release, pull, to_record  # noqa: E402
 
@@ -174,6 +178,86 @@ def test_latest_release_url():
     assert "retrying" in body
 
 
+def _rec(**kw):
+    base = {"id": "x", "name": "X", "category": "cafe", "address": "1 Main", "town": "Blacksburg",
+            "conf": 0.9, "website": "", "phone": "", "flag": "", "group": "Food & Drink"}
+    base.update(kw)
+    return base
+
+
+def test_cleanup_junk_duplicates_and_flags():
+    rows = [
+        _rec(id="hall", name="Lane Hall", category="campus building"),
+        _rec(id="lot", name="Perry Street Parking Garage", category="parking"),
+        _rec(id="atm", name="Bank of America ATM", category="bank or credit union"),
+        _rec(id="keep-a", name="Same Shop", address="10 Main St", conf=0.95, website="https://x.example"),
+        _rec(id="dup-a", name="Same Shop", address="10 Main St", conf=0.4),
+        _rec(id="newport", name="Flying Fur", town="Newport", category="animal or pet service"),
+        _rec(id="radford", name="The CF Group", town="Radford", category="financial service"),
+        _rec(id="closed", name="Maybe Closed Cafe", flag="Closed?"),
+        _rec(id="bb", name="Gillie's", town="Blacksburg"),
+        _rec(id="apt", name="Hub Blacksburg", category="apartment"),
+        _rec(id="lion", name="Food Lion", town="", address="1413 N. Main Street"),
+        _rec(id="blink", name="Blink", town="", address=""),
+    ]
+    cfg = {"service_towns": ["Blacksburg", "Christiansburg", "Radford"]}
+    removed, flagged = classify(rows, cfg)
+    ids = {r["id"] for r in removed}
+    assert "hall" in ids and "lot" in ids and "atm" in ids and "dup-a" in ids
+    assert "keep-a" not in ids
+    assert "newport" in ids, "towns outside the service area are removed"
+    assert next(r["reason"] for r in removed if r["id"] == "newport") == OUTSIDE_REASON
+    assert "radford" not in ids
+    assert "closed" not in ids, "Closed? is not confirmed permanently_closed"
+    assert "bb" not in ids
+    assert "apt" not in ids, "housing is flagged for review, not dropped"
+    assert "lion" not in ids
+    assert next(r for r in rows if r["id"] == "lion")["town"] == "Blacksburg"
+    assert "blink" not in ids
+    flag_ids = {f["id"] for f in flagged}
+    assert "newport" not in flag_ids
+    assert "closed" in flag_ids
+    assert "apt" in flag_ids
+    assert "blink" in flag_ids
+    assert "lion" not in flag_ids
+    counts = dict(summary_counts(removed))
+    assert counts["duplicate"] == 1
+    assert counts["not a business (campus building)"] == 1
+    assert counts[OUTSIDE_REASON] == 1
+    assert reason_bucket("duplicate of Same Shop (keep-a)") == "duplicate"
+
+
+def test_cleanup_keeps_service_towns():
+    cfg = {"service_towns": ["Blacksburg", "Christiansburg", "Radford"]}
+    rows = [
+        _rec(id="1", name="A", town="Blacksburg"),
+        _rec(id="2", name="B", town="Christiansburg"),
+        _rec(id="3", name="C", town="Radford"),
+    ]
+    removed, flagged = classify(rows, cfg)
+    assert removed == []
+    assert flagged == []
+    assert service_towns(CONFIG) == {
+        "blacksburg": "Blacksburg",
+        "christiansburg": "Christiansburg",
+        "radford": "Radford",
+    }
+    assert towns_phrase(cfg=CONFIG) == "Blacksburg, Christiansburg, and Radford"
+    assert towns_phrase(["Blacksburg", "Christiansburg"]) == "Blacksburg and Christiansburg"
+
+
+def test_fill_town_from_address_or_zip():
+    cfg = {"service_towns": ["Blacksburg", "Christiansburg", "Radford"]}
+    lion = _rec(id="lion", name="Food Lion", town="", address="1413 N. Main Street")
+    zip_row = _rec(id="zip", name="Zip Cafe", town="", address="1 Oak", zip="24141")
+    empty = _rec(id="empty", name="Blink", town="", address="")
+    fill_missing_towns([lion, zip_row, empty], cfg)
+    assert lion["town"] == "Blacksburg"
+    assert zip_row["town"] == "Radford"
+    assert empty["town"] == ""
+    assert infer_town(empty, service_towns(cfg)) == ""
+
+
 def test_exclude_joes_diner():
     rec = {"id": "503dc8cb-13f9-4b0a-a2ed-65e8d9e7aefe", "name": "Joe's Diner"}
     assert is_excluded(CONFIG, rec)
@@ -188,7 +272,8 @@ def test_exclude_joes_diner():
 if __name__ == "__main__":
     tests = [test_groups, test_fixture_pull, test_overrides_add_and_hide, test_kind_rules_flags_and_history,
              test_existing_overrides_still_hide, test_drop_landmarks, test_latest_release_url,
-             test_exclude_joes_diner]
+             test_cleanup_junk_duplicates_and_flags, test_cleanup_keeps_service_towns,
+             test_fill_town_from_address_or_zip, test_exclude_joes_diner]
     for fn in tests:
         fn()
         print("ok", fn.__name__)
