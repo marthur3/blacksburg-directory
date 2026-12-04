@@ -3,10 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Blacksburg Business Directory</title>
-<meta name="robots" content="noindex, follow">
-<link rel="canonical" href="https://www.blacksburgconnect.com/directory">
-<meta name="description" content="Every business in Blacksburg, Christiansburg, and Radford on one map, sorted into groups you can browse.">
+<title>Blacksburg Connect Directory</title>
+<meta name="description" content="A map and directory of businesses in Blacksburg, Christiansburg, and Radford, from Blacksburg Connect.">
+<link rel="canonical" href="https://directory.blacksburgconnect.com/">
+<meta property="og:title" content="Blacksburg Connect Directory">
+<meta property="og:description" content="A map and directory of businesses in Blacksburg, Christiansburg, and Radford, from Blacksburg Connect.">
+<meta property="og:url" content="https://directory.blacksburgconnect.com/">
+<meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
@@ -27,10 +30,11 @@
   /* Index panel */
   #panel { display: flex; flex-direction: column; min-width: 0; min-height: 0; overflow: hidden auto; background: var(--paper); border-right: 1px solid var(--stone); }
   #masthead { padding: 18px 20px 14px; background: var(--spruce); color: var(--chalk); }
-  .site-links { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 0 0 10px; font-size: 13px; }
+  .site-links { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 0 0 10px; font-size: 13px; align-items: baseline; }
   .site-links a { color: #d5e0db; text-decoration: none; }
   .site-links a:hover { color: var(--paper); text-decoration: underline; }
   .site-links a[aria-current="page"] { color: var(--paper); font-weight: 700; }
+  .site-links .brand { color: var(--paper); font-weight: 800; font-stretch: 72%; font-size: 16px; margin-right: 4px; }
   h1 { margin: 0; font-size: 34px; line-height: .95; font-weight: 800; font-stretch: 68%; letter-spacing: -.005em; }
   #sub { margin: 6px 0 12px; font-size: 13px; color: #b9c8c1; }
   #q { width: 100%; padding: 10px 12px; border: 0; border-radius: 4px; background: var(--chalk); color: var(--spruce); }
@@ -76,7 +80,13 @@
   .new { margin-left: 6px; padding: 0 5px; font-size: 11px; font-weight: 700; font-stretch: 100%; color: var(--paper); background: var(--maroon); border-radius: 2px; vertical-align: 2px; }
   .feat-badge { margin-left: 6px; padding: 0 5px; font-size: 11px; font-weight: 700; background: #f7e9c8; color: var(--spruce); border-radius: 2px; vertical-align: 2px; }
   .feat-photo { display: block; width: 100%; max-height: 140px; object-fit: cover; background: var(--chalk); margin: 8px 0 0; border-radius: 2px; }
-  .home-cta { margin: 0 0 10px; font-size: 13px; color: #b9c8c1; }
+  .signup { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 10px 0 0; padding: 10px 12px;
+            background: #1c3d37; border-radius: 4px; }
+  .signup p { margin: 0; font-size: 13px; color: #b9c8c1; flex: 1 1 140px; }
+  .signup a.signup-btn { display: inline-block; padding: 6px 12px; background: var(--chalk); color: var(--spruce);
+                         text-decoration: none; border-radius: 3px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+  .signup a.signup-btn:hover { background: var(--paper); }
+  .home-cta { margin: 8px 0 0; font-size: 13px; color: #b9c8c1; }
   .home-cta a { color: #d5e0db; }
   .home-cta a:hover { color: var(--paper); }
   li.biz.pinned { background: #fffdf6; }
@@ -109,7 +119,7 @@
   .maplibregl-popup-content b { display: block; font-size: 16px; font-weight: 700; font-stretch: 78%; }
   #toggle { display: none; }
 
-  body.embed #masthead h1, body.embed #sub, body.embed footer, body.embed .site-links { display: none; }
+  body.embed #masthead h1, body.embed #sub, body.embed footer, body.embed .site-links, body.embed .signup, body.embed .home-cta { display: none; }
   body.embed #masthead { padding: 10px 20px; }
 
   @media (max-width: 820px) {
@@ -120,7 +130,8 @@
     #panel { grid-row: 2; border-right: 0; border-top: 1px solid var(--stone); }
     #masthead { padding: 10px 14px; display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: center; }
     h1, #sub { display: none; }
-    .site-links { margin: 0; }
+    .site-links { margin: 0; grid-column: 1; }
+    .signup { grid-column: 1 / -1; margin-top: 0; }
     #filters { padding: 10px 14px 8px; }
     #groups { display: flex; flex-wrap: nowrap; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 0 -14px; padding: 0 14px; }
     #groups .chip { flex: none; border: 1px solid var(--stone); border-radius: 3px; padding: 4px 10px 4px 8px; }
@@ -139,6 +150,7 @@
 <section id="panel" aria-label="Business index">
   <div id="masthead">
     <nav class="site-links" aria-label="Blacksburg Connect">
+      <a class="brand" id="nl-brand" href="https://blacksburgconnect.com">Blacksburg Connect</a>
       <a href="index.html" aria-current="page">Directory</a>
       <a href="events/">Events</a>
       <a href="best/">Guides</a>
@@ -146,10 +158,13 @@
       <a href="get-featured/">Get featured</a>
       <a id="nl-nav" href="https://blacksburgconnect.com">Newsletter</a>
     </nav>
-    <h1 id="title">Blacksburg Business Directory</h1>
+    <h1 id="title">Blacksburg Connect Directory</h1>
     <p id="sub"></p>
-    <p class="home-cta"><a id="nl-cta" href="https://blacksburgconnect.com">Get the newsletter</a>
-      · <a href="add-your-business/">Add your business</a>
+    <aside class="signup" aria-label="Get Blacksburg Connect">
+      <p>Local stories, events, and places worth knowing. In your inbox.</p>
+      <a class="signup-btn" id="nl-cta" href="https://blacksburgconnect.com/subscribe">Get Blacksburg Connect</a>
+    </aside>
+    <p class="home-cta"><a href="add-your-business/">Add your business</a>
       · <a href="get-featured/">Get featured</a></p>
     <input id="q" type="search" placeholder="Search name, street, or kind of place" aria-label="Search businesses">
     <button id="toggle" type="button">Bigger list</button>
@@ -225,9 +240,14 @@ async function load() {
   const editing = wantsEdit();   // read before render() rewrites the URL
   document.title = $("title").textContent = cfg.title;
   if (cfg.newsletter_url) {
-    const nl = $("nl-nav"), cta = $("nl-cta");
+    const nl = $("nl-nav"), brand = $("nl-brand");
     if (nl) nl.href = cfg.newsletter_url;
-    if (cta) cta.href = cfg.newsletter_url;
+    if (brand) brand.href = cfg.newsletter_url;
+  }
+  const subscribe = cfg.subscribe_url || cfg.newsletter_url;
+  if (subscribe) {
+    const cta = $("nl-cta");
+    if (cta) cta.href = subscribe;
   }
   if (new URLSearchParams(location.search).has("embed")) document.body.classList.add("embed");
 
@@ -247,8 +267,9 @@ async function load() {
   const desc = document.querySelector('meta[name="description"]');
   if (desc) desc.setAttribute("content", `Every business in ${townsPhrase(towns)} on one map, sorted into groups you can browse.`);
   $("newwrap").hidden = !all.some(b => b.isNew);
+  const nlHome = cfg.newsletter_url || "https://blacksburgconnect.com";
   $("foot").innerHTML = data.release === "none" ? "No listings loaded yet."
-    : `Listings from <a href="https://overturemaps.org" target="_blank" rel="noopener">Overture Maps Foundation</a> release ${esc(data.release)}, with local corrections. Updated ${esc(data.updated)}.`;
+    : `Listings from <a href="https://overturemaps.org" target="_blank" rel="noopener">Overture Maps Foundation</a> release ${esc(data.release)}, with local corrections. Updated ${esc(data.updated)}. <a href="${esc(nlHome)}">Blacksburg Connect</a> is the local newsletter for ${esc(townsPhrase(towns))}.`;
 
   readUrl();
   if (state.id && !byId.has(state.id) && removedById.has(state.id)) {
@@ -381,16 +402,13 @@ function allowedPhoto(src) {
   if (/^https?:\/\//.test(src) || src.startsWith("data/featured/")) return src;
   return "";
 }
-function featuredForCategory() {
-  if (!state.c) return [];
+function featuredShown() {
   const rows = [];
   featuredById.forEach(f => {
     const b = byId.get(f.id);
-    if (!b) return;
-    const cat = slug(f.category || b.category);
-    if (cat === state.c) rows.push(b);
+    if (b && shown.includes(b)) rows.push(b);
   });
-  return rows.slice(0, 2);
+  return rows;
 }
 function rowHtml(b, pinned) {
   const q = encodeURIComponent([b.name, b.address, b.town].filter(Boolean).join(", "));
@@ -401,7 +419,7 @@ function rowHtml(b, pinned) {
   const fix = cfg.suggest_url ? `<a href="${esc(cfg.suggest_url)}" target="_blank" rel="noopener">Suggest a correction</a>` : "";
   const where = [b.address, b.town].filter(Boolean).join(", ");
   const feat = featuredById.get(b.id);
-  const badge = feat ? '<span class="feat-badge">Featured in Blacksburg Connect</span>' : "";
+  const badge = feat ? '<span class="feat-badge">Featured</span>' : "";
   const photoSrc = feat ? allowedPhoto(feat.photo) : "";
   const photo = photoSrc ? `<img class="feat-photo" src="${esc(photoSrc)}" alt="">` : "";
   const hours = feat && feat.hours ? `<p>Hours: ${esc(feat.hours)}</p>` : "";
@@ -424,9 +442,8 @@ function drawList(append) {
     list.innerHTML = `<div id="empty">${all.length ? `Nothing matches. Try a broader word, or look across both towns.<br><button class="textbtn" type="button" onclick="clearAll()">Clear filters</button>` : "No listings loaded yet."}</div>`;
     updateRail(); return;
   }
-  const pinned = featuredForCategory().filter(b => shown.includes(b));
-  const pinIds = new Set(pinned.map(b => b.id));
-  const rest = shown.filter(b => !pinIds.has(b.id));
+  const pinned = featuredShown();
+  const rest = shown;
   const from = append ? Math.max(0, list.querySelectorAll("li.biz").length - pinned.length) : 0;
   let html = "";
   if (!append && pinned.length) {
@@ -457,7 +474,9 @@ function jump(L) {
   if (i < 0) return;
   if (i >= limit) { limit = i + PAGE; drawList(false); }
   // Sticky letter headers ignore scrollIntoView once stuck, so position by the first row instead.
-  const list = $("list"), row = list.querySelector(`li.biz[data-id="${CSS.escape(shown[i].id)}"]`);
+  const list = $("list");
+  const row = list.querySelector(`li.biz[data-id="${CSS.escape(shown[i].id)}"]:not(.pinned)`)
+    || list.querySelector(`li.biz[data-id="${CSS.escape(shown[i].id)}"]`);
   if (row) list.scrollTo({ top: list.scrollTop + row.getBoundingClientRect().top - list.getBoundingClientRect().top - 24, behavior: "instant" });
 }
 
@@ -477,7 +496,8 @@ function select(id, fly) {
   if (i < 0) { clearAll(); state.id = id; i = shown.indexOf(b); }
   if (i >= limit) { limit = i + PAGE; drawList(false); }
   $("list").querySelectorAll("li.biz").forEach(li => li.classList.toggle("on", li.dataset.id === id));
-  const list = $("list"), row = list.querySelector(`li.biz[data-id="${CSS.escape(id)}"]`);
+  const list = $("list"), row = list.querySelector(`li.biz[data-id="${CSS.escape(id)}"]:not(.pinned)`)
+    || list.querySelector(`li.biz[data-id="${CSS.escape(id)}"]`);
   if (row) {
     const r = row.getBoundingClientRect(), l = list.getBoundingClientRect();
     if (r.top < l.top + 24 || r.bottom > l.bottom) list.scrollTo({ top: list.scrollTop + r.top - l.top - 24, behavior: "instant" });

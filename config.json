@@ -1,8 +1,9 @@
 {
-  "title": "Blacksburg Business Directory",
+  "title": "Blacksburg Connect Directory",
   "site_name": "Blacksburg Connect",
-  "site_url": "https://marthur3.github.io/blacksburg-directory",
+  "site_url": "https://directory.blacksburgconnect.com",
   "newsletter_url": "https://blacksburgconnect.com",
+  "subscribe_url": "https://blacksburgconnect.com/subscribe",
   "event_submit_url": "",
   "add_business_email": "blacksburgconnect@gmail.com",
   "add_business_url": "",
