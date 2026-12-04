@@ -9,9 +9,10 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from pages import (  # noqa: E402
-    BANNED, FEATURED_CAP, FEATURED_SKIP, KINDS, add_business_action, build,
+    BANNED, FEATURED_CAP, FEATURED_SKIP, KINDS, abs_url, add_business_action, build,
     collect_hood_pages, collect_kind_pages, event_submit_url, featured_cap_violations,
     featured_listings, format_when, include_kind, neighborhood_for, norm_name,
+    subscribe_href,
 )
 
 
@@ -115,7 +116,7 @@ def test_copy_rules_and_jsonld():
         chrome = authored(blob)
         assert not BANNED.search(chrome), chrome
         assert "2080loyalty" not in blob.lower()
-        assert "Get the newsletter" in blob or "calendar" in blob.lower()
+        assert "Get Blacksburg Connect" in blob or "calendar" in blob.lower()
 
     assert 'type="application/ld+json"' in html
     assert "ItemList" in html
@@ -174,6 +175,10 @@ def test_index_nav_points_at_new_routes():
     assert 'href="add-your-business/"' in src
     assert 'href="get-featured/"' in src
     assert "blacksburgconnect.com" in src
+    assert "Get Blacksburg Connect" in src
+    assert "noindex" not in src
+    assert "www.blacksburgconnect.com/directory" not in src
+    assert 'rel="canonical" href="https://directory.blacksburgconnect.com/"' in src
     assert "?id=" in src
     assert "data/removed.json" in src
     assert "data/featured.json" in src
@@ -196,7 +201,11 @@ def test_featured_file_starts_empty():
     doc = json.loads((ROOT / "data" / "featured.json").read_text(encoding="utf-8"))
     assert doc.get("featured") == []
     coffee = (ROOT / "best" / "coffee-shops-blacksburg" / "index.html").read_text(encoding="utf-8")
-    assert "Featured in Blacksburg Connect" not in coffee
+    assert "featured-spots" not in coffee
+    assert 'class="badge"' not in coffee
+    idx = (ROOT / "index.html").read_text(encoding="utf-8")
+    assert "function featuredShown()" in idx
+    assert "const rest = shown;" in idx
 
 
 def test_add_business_mailto_fallback():
@@ -276,6 +285,27 @@ def test_service_towns_in_copy():
 
 
 JOE_ID = "503dc8cb-13f9-4b0a-a2ed-65e8d9e7aefe"
+def test_official_domain_and_indexable():
+    cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+    assert cfg["site_url"] == "https://directory.blacksburgconnect.com"
+    assert cfg["subscribe_url"] == "https://blacksburgconnect.com/subscribe"
+    assert (ROOT / "CNAME").read_text(encoding="utf-8").strip() == "directory.blacksburgconnect.com"
+    assert abs_url(cfg, "index.html") == "https://directory.blacksburgconnect.com/"
+    assert abs_url(cfg, "index.html?id=abc") == "https://directory.blacksburgconnect.com/?id=abc"
+    assert abs_url(cfg, "best/") == "https://directory.blacksburgconnect.com/best/"
+    assert subscribe_href(cfg, 1) == "https://blacksburgconnect.com/subscribe"
+    sm = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
+    robots = (ROOT / "robots.txt").read_text(encoding="utf-8")
+    assert "<loc>https://directory.blacksburgconnect.com/</loc>" in sm
+    assert "marthur3.github.io" not in sm
+    assert "blacksburgconnect.com/directory" not in sm
+    assert "Sitemap: https://directory.blacksburgconnect.com/sitemap.xml" in robots
+    assert "Disallow:" not in robots
+    coffee = (ROOT / "best" / "coffee-shops-blacksburg" / "index.html").read_text(encoding="utf-8")
+    assert 'rel="canonical" href="https://directory.blacksburgconnect.com/best/coffee-shops-blacksburg/"' in coffee
+    assert "noindex" not in coffee
+
+
 JOE_NEEDLES = ("Joe's Diner", "Joe&#x27;s Diner", JOE_ID, "joesdinerva")
 
 
@@ -309,7 +339,7 @@ if __name__ == "__main__":
         test_featured_cap_two_per_category, test_featured_file_starts_empty,
         test_add_business_mailto_fallback, test_no_free_in_rendered_output,
         test_removed_listings_logged_and_absent, test_service_towns_in_copy,
-        test_joes_diner_absent_from_site,
+        test_official_domain_and_indexable, test_joes_diner_absent_from_site,
     ]
     for fn in tests:
         fn()

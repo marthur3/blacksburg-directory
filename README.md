@@ -40,14 +40,23 @@ Then open http://localhost:8000. Search the list, click a category chip, or pick
 
 ## Deploy (GitHub Pages)
 
-This is a static site: `index.html`, `config.json`, `data/`, and the HTML folders `scripts/pages.py` writes. No build step on deploy.
+This is a static site: `index.html`, `config.json`, `data/`, and the HTML folders `scripts/pages.py` writes. No build step on deploy. Public origin is `https://directory.blacksburgconnect.com`. Asset paths are relative, so `https://marthur3.github.io/blacksburg-directory/` keeps working until GitHub Pages starts redirecting it to the custom domain.
 
 1. Push to GitHub (already done for this repo).
 2. Repo **Settings → Actions → General → Workflow permissions**: Read and write (so the monthly refresh can commit `data/`).
-3. Repo **Settings → Pages**: Deploy from **branch `main`**, folder **`/` (root)**. GitHub Pages is not on until you flip this switch; the site files are otherwise ready.
-4. The directory is then at `https://<user>.github.io/blacksburg-directory/`.
+3. Repo **Settings → Pages**: Deploy from **branch `main`**, folder **`/` (root)**.
+4. **Custom domain:** `directory.blacksburgconnect.com` (the `CNAME` file in the repo root). After DNS checks out, turn on **Enforce HTTPS**.
+5. Canonical URLs, `sitemap.xml`, and `robots.txt` come from `site_url` in `config.json`. Re-run `python scripts/pages.py` after changing it.
 
-Cloudflare Pages also works: no build command, output directory `/`.
+### DNS (Cloudflare)
+
+On the `blacksburgconnect.com` zone, add:
+
+| Type | Name | Target | Proxy |
+|---|---|---|---|
+| CNAME | `directory` | `marthur3.github.io` | DNS only (grey cloud) |
+
+Leave GitHub Pages on the `main` branch, site root. After the DNS check is green in **Settings → Pages**, enable **Enforce HTTPS**. GitHub then issues the certificate and redirects `https://marthur3.github.io/blacksburg-directory/` to the custom domain.
 
 Until Pages is enabled, clone the repo and use the local commands above. The first GitHub Actions refresh failed because it still pointed at a retired Overture releases URL; that is fixed, and `data/businesses.json` is populated from the 2026-11-18.0 Places release.
 
@@ -85,9 +94,9 @@ Ids come from `data/businesses.json`. Valid groups are listed in `scripts/groups
 - Set `"suggest_url"` in `config.json` to a form or email link to show "Suggest a correction" on every listing.
 - Events calendar at `/events/` (month and list, category filter). Individual events at `/events/<slug>/`.
 - Guide pages at `/best/<kind>-<town>/` (example: `/best/coffee-shops-blacksburg/`) and town pages at `/<town>/<kind>/` (example: `/christiansburg/restaurants/`).
-- Newsletter call to action on each of those pages. Set `newsletter_url` in `config.json` to the real signup link.
+- Newsletter call to action on each of those pages. `newsletter_url` is the Blacksburg Connect home; `subscribe_url` is the signup page.
 - Add your business at `/add-your-business/`. Default destination is `mailto:` `add_business_email`. Set `add_business_url` to a form endpoint if you add one later.
-- Get featured at `/get-featured/` ($79 a month, six-month minimum, two spots per category). Drive live spots from `data/featured.json`. Do not invent clients. Photos must be supplied by the business; no stock or generated images.
+- Get featured at `/get-featured/`. Drive live spots from `data/featured.json`. Do not invent clients. Photos must be supplied by the business; no stock or generated images.
 
 ## Events
 
@@ -111,7 +120,43 @@ Public submit path: `/events/submit/`. With `event_submit_url` empty, that form 
 
 `scripts/pages.py` builds them from current listings. Re-run it after a refresh. Names and ids in `config.json` `exclude_names` / `exclude_ids` are omitted from the data and from these pages. `service_towns` (Blacksburg, Christiansburg, Radford) is the allowed service area; refresh and cleanup drop anything else as `outside service area`.
 
-Set `site_url` if the public origin is not `https://<user>.github.io/<repo>/` (custom domain). `site_name` is the newsletter name on those pages.
+`site_url` is `https://directory.blacksburgconnect.com`. `site_name` is the newsletter name on those pages.
+
+## Featured listings
+
+Paid spots are marked in `data/featured.json`, not in `data/businesses.json`. The directory ships with none featured:
+
+```json
+{
+  "featured": []
+}
+```
+
+To feature a paying business, add a row with the listing `id` from `data/businesses.json`:
+
+```json
+{
+  "featured": [
+    {
+      "id": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
+      "category": "coffee shop",
+      "photo": "data/featured/example.jpg",
+      "hours": "7am–3pm",
+      "deal": "",
+      "quote_email": ""
+    }
+  ]
+}
+```
+
+Then run `python scripts/pages.py` so guide pages pick it up. On the map, featured listings get a Featured label and a Featured section at the top of the list. They stay in their usual A to Z (or nearest) place; featuring one does not reorder everyone else.
+
+Rules:
+
+- At most two featured spots per category.
+- `photo` must be a business-supplied file under `data/featured/` or an `https://` URL the business gave you. No stock or generated images.
+- Joe's Diner cannot be featured (`FEATURED_SKIP` in `scripts/pages.py`, plus `exclude_ids` / `exclude_names` in `config.json`).
+- Leave the array empty until a client is in. Do not invent clients.
 
 ## Owner edit mode
 
