@@ -6,7 +6,7 @@
 <title>Blacksburg Business Directory</title>
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://www.blacksburgconnect.com/directory">
-<meta name="description" content="Every business in Blacksburg and Christiansburg on one map, sorted into groups you can browse.">
+<meta name="description" content="Every business in Blacksburg, Christiansburg, and Radford on one map, sorted into groups you can browse.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
@@ -158,7 +158,7 @@
     <div id="groups" class="chips" role="group" aria-label="Groups"></div>
     <div id="cats" class="chips" role="group" aria-label="Kinds within this group"></div>
     <div id="opts">
-      <select id="town" aria-label="Town"><option value="">Both towns</option></select>
+      <select id="town" aria-label="Town"><option value="">All towns</option></select>
       <select id="sort" aria-label="Sort"><option value="name">A to Z</option><option value="near">Nearest map center</option></select>
       <label><input type="checkbox" id="inview"> Only what's on the map</label>
       <label id="newwrap" hidden><input type="checkbox" id="newonly"> New listings</label>
@@ -189,6 +189,22 @@ const RASTER = { version: 8, sources: { osm: { type: "raster", tiles: ["https://
 const $ = id => document.getElementById(id);
 const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+function serviceTowns(config) {
+  const out = [], seen = new Set();
+  for (const n of (config && config.service_towns) || []) {
+    const t = String(n || "").trim();
+    const k = t.toLowerCase();
+    if (t && !seen.has(k)) { seen.add(k); out.push(t); }
+  }
+  return out.length ? out : ["Blacksburg", "Christiansburg", "Radford"];
+}
+function townsPhrase(towns) {
+  towns = (towns || []).filter(Boolean);
+  if (!towns.length) return "the area";
+  if (towns.length === 1) return towns[0];
+  if (towns.length === 2) return towns[0] + " and " + towns[1];
+  return towns.slice(0, -1).join(", ") + ", and " + towns[towns.length - 1];
+}
 const color = g => COLORS[g] || COLORS.Other;
 const letterOf = n => { const c = n.trim().charAt(0).toUpperCase(); return c >= "A" && c <= "Z" ? c : "#"; };
 
@@ -225,10 +241,11 @@ async function load() {
   const size = all.reduce((m, b) => (m[b.group] = (m[b.group] || 0) + 1, m), {});
   groups = data.groups.slice().sort((x, y) => (x === "Other") - (y === "Other") || (size[y] || 0) - (size[x] || 0));
 
-  const towns = Object.entries(all.reduce((m, b) => (b.town && (m[b.town] = (m[b.town] || 0) + 1), m), {}))
-    .filter(([, n]) => n >= 20).map(([t]) => t).sort();
-  $("town").insertAdjacentHTML("beforeend", towns.map(t => `<option>${esc(t)}</option>`).join(""));
-  $("sub").textContent = `${all.length.toLocaleString()} places in ${towns.join(" and ") || "town"}, sorted so you can browse them.`;
+  const towns = serviceTowns(cfg);
+  $("town").innerHTML = `<option value="">All towns</option>` + towns.map(t => `<option value="${esc(t)}">${esc(t)}</option>`).join("");
+  $("sub").textContent = `${all.length.toLocaleString()} places in ${townsPhrase(towns)}, sorted so you can browse them.`;
+  const desc = document.querySelector('meta[name="description"]');
+  if (desc) desc.setAttribute("content", `Every business in ${townsPhrase(towns)} on one map, sorted into groups you can browse.`);
   $("newwrap").hidden = !all.some(b => b.isNew);
   $("foot").innerHTML = data.release === "none" ? "No listings loaded yet."
     : `Listings from <a href="https://overturemaps.org" target="_blank" rel="noopener">Overture Maps Foundation</a> release ${esc(data.release)}, with local corrections. Updated ${esc(data.updated)}.`;

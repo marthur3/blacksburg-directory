@@ -50,17 +50,37 @@ HOUSING_CATS = {"apartment", "condominium"}
 ATM_NAME = re.compile(r"\b(?:bitcoin\s+)?(?:eco)?atm\b|\becoatm\b|\bcoinstar\b", re.I)
 
 
-def service_towns(cfg: dict | None = None) -> dict[str, str]:
-    """Lowercase -> canonical town name from config.json service_towns."""
+def service_town_list(cfg: dict | None = None) -> list[str]:
+    """Canonical town names from config.json service_towns, in config order."""
     if cfg is None:
         cfg = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
     names = cfg.get("service_towns") or DEFAULT_SERVICE_TOWNS
-    out = {}
+    out: list[str] = []
+    seen: set[str] = set()
     for name in names:
         label = str(name or "").strip()
-        if label:
-            out[label.lower()] = label
-    return out
+        key = label.lower()
+        if label and key not in seen:
+            seen.add(key)
+            out.append(label)
+    return out or list(DEFAULT_SERVICE_TOWNS)
+
+
+def service_towns(cfg: dict | None = None) -> dict[str, str]:
+    """Lowercase -> canonical town name from config.json service_towns."""
+    return {name.lower(): name for name in service_town_list(cfg)}
+
+
+def towns_phrase(towns: list[str] | None = None, cfg: dict | None = None) -> str:
+    """'Blacksburg, Christiansburg, and Radford' from the service-area list."""
+    names = [t for t in (towns if towns is not None else service_town_list(cfg)) if t]
+    if not names:
+        return "the area"
+    if len(names) == 1:
+        return names[0]
+    if len(names) == 2:
+        return f"{names[0]} and {names[1]}"
+    return f"{', '.join(names[:-1])}, and {names[-1]}"
 
 
 def infer_town(rec: dict, towns: dict[str, str] | None = None) -> str:
@@ -256,6 +276,11 @@ def drop_removed_ids(records: dict[str, dict], removed: list[dict]) -> None:
         records.pop(row.get("id"), None)
 
 
+def drop_excluded_records(records: dict[str, dict], cfg: dict) -> None:
+    for rid in [rid for rid, rec in records.items() if is_excluded(cfg, rec)]:
+        records.pop(rid, None)
+
+
 def apply_cleanup(records: dict[str, dict], cfg: dict | None = None) -> tuple[list[dict], list[dict]]:
     """Classify current records, drop removals, write removed.json and flagged.json.
 
@@ -264,6 +289,7 @@ def apply_cleanup(records: dict[str, dict], cfg: dict | None = None) -> tuple[li
     old listing URLs can still redirect.
     """
     cfg = cfg if cfg is not None else json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
+    drop_excluded_records(records, cfg)
     live = [r for r in records.values() if not is_excluded(cfg, r)]
     live_ids = {r.get("id") for r in records}
     newly, flagged = classify(live, cfg)
@@ -289,7 +315,8 @@ def main() -> None:
     cfg = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
     doc = json.loads(BIZ_PATH.read_text(encoding="utf-8"))
     records = {r["id"]: dict(r) for r in doc.get("businesses") or []}
-    live = [r for r in records.values() if not is_excluded(cfg, r)]
+    drop_excluded_records(records, cfg)
+    live = list(records.values())
     newly, flagged = classify(live, cfg)
     historical = load_removed()
     removed = merge_historical(newly, historical, set(records))

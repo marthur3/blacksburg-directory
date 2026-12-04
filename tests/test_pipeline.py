@@ -9,7 +9,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from cleanup import (  # noqa: E402
     OUTSIDE_REASON, classify, fill_missing_towns, infer_town, reason_bucket,
-    service_towns, summary_counts,
+    service_towns, summary_counts, towns_phrase,
 )
 from groups import GROUPS, assign_group, is_excluded  # noqa: E402
 from refresh import apply_overrides, drop_excluded, latest_release, pull, to_record  # noqa: E402
@@ -242,6 +242,8 @@ def test_cleanup_keeps_service_towns():
         "christiansburg": "Christiansburg",
         "radford": "Radford",
     }
+    assert towns_phrase(cfg=CONFIG) == "Blacksburg, Christiansburg, and Radford"
+    assert towns_phrase(["Blacksburg", "Christiansburg"]) == "Blacksburg and Christiansburg"
 
 
 def test_fill_town_from_address_or_zip():

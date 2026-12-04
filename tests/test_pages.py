@@ -82,6 +82,7 @@ def test_build_writes_required_routes():
         "christiansburg/restaurants/index.html",
         "blacksburg/index.html",
         "christiansburg/index.html",
+        "radford/index.html",
         "newsletter/index.html",
         "add-your-business/index.html",
         "get-featured/index.html",
@@ -256,6 +257,24 @@ def test_removed_listings_logged_and_absent():
     assert lion["town"] == "Blacksburg"
 
 
+def test_service_towns_in_copy():
+    from cleanup import towns_phrase
+    cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+    phrase = towns_phrase(cfg=cfg)
+    assert "Radford" in phrase
+    idx = (ROOT / "index.html").read_text(encoding="utf-8")
+    assert "All towns" in idx
+    assert "Both towns" not in idx
+    assert "service_towns" in idx
+    foot = (ROOT / "get-featured" / "index.html").read_text(encoding="utf-8")
+    assert phrase in foot
+    assert "newsletter for Blacksburg and Christiansburg." not in foot
+    guides = (ROOT / "best" / "index.html").read_text(encoding="utf-8")
+    assert phrase in guides
+    radford = ROOT / "radford" / "index.html"
+    assert radford.exists()
+
+
 JOE_ID = "503dc8cb-13f9-4b0a-a2ed-65e8d9e7aefe"
 JOE_NEEDLES = ("Joe's Diner", "Joe&#x27;s Diner", JOE_ID, "joesdinerva")
 
@@ -269,8 +288,8 @@ def test_joes_diner_absent_from_site():
     for ev in json.loads((ROOT / "events.json").read_text(encoding="utf-8")).get("events") or []:
         assert ev.get("listing_id") != JOE_ID
         assert norm_name(ev.get("venue") or "") != "joesdiner"
-    roots = [ROOT / "best", ROOT / "blacksburg", ROOT / "christiansburg", ROOT / "events",
-             ROOT / "newsletter", ROOT / "add-your-business", ROOT / "get-featured"]
+    roots = [ROOT / "best", ROOT / "blacksburg", ROOT / "christiansburg", ROOT / "radford",
+             ROOT / "events", ROOT / "newsletter", ROOT / "add-your-business", ROOT / "get-featured"]
     files = [ROOT / "sitemap.xml", ROOT / "index.html"]
     for folder in roots:
         files.extend(folder.rglob("*.html"))
@@ -289,7 +308,8 @@ if __name__ == "__main__":
         test_kind_pages_use_real_counts, test_index_nav_points_at_new_routes,
         test_featured_cap_two_per_category, test_featured_file_starts_empty,
         test_add_business_mailto_fallback, test_no_free_in_rendered_output,
-        test_removed_listings_logged_and_absent, test_joes_diner_absent_from_site,
+        test_removed_listings_logged_and_absent, test_service_towns_in_copy,
+        test_joes_diner_absent_from_site,
     ]
     for fn in tests:
         fn()
