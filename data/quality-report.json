@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-04T18:26:37+00:00",
+  "generated": "2026-12-04T18:29:06+00:00",
   "listed": 4722,
   "blocker_count": 0,
-  "warning_count": 319,
+  "warning_count": 330,
   "counts": {
     "block": {},
     "warn": {
@@ -14,7 +14,9 @@
       "unconfirmed-duplicate": 1,
       "malformed-phone": 1,
       "duplicate-phone-same-name": 73,
-      "near-duplicate": 18
+      "near-duplicate": 18,
+      "broken-website": 7,
+      "website-blocked": 4
     }
   },
   "blockers": [],
@@ -508,6 +510,116 @@
       "town": "Radford",
       "category": "food and beverage store",
       "address": "1200 Tyler Ave"
+    },
+    {
+      "check": "broken-website",
+      "severity": "warn",
+      "id": "7ceac857-2bcd-4444-aa1d-cf709cb9c05e",
+      "name": "Stage 2 Smile",
+      "detail": "http://stage2smile.com/ → 503 Service Unavailable",
+      "town": "Blacksburg",
+      "category": "real estate service",
+      "address": "202 Spickard St NE"
+    },
+    {
+      "check": "broken-website",
+      "severity": "warn",
+      "id": "1366a508-a838-4cc6-b647-83f82c020d7e",
+      "name": "John W. Leslie Jr. Jr",
+      "detail": "https://www.carilionclinic.org/providers/john-w-leslie-jr-md?utm_source=local-listing&utm_medium=organic&utm_campaign=website-link → 404 Not Found",
+      "town": "Blacksburg",
+      "category": "specialized health care",
+      "address": "901 Plantation Rd"
+    },
+    {
+      "check": "website-blocked",
+      "severity": "warn",
+      "id": "2aeac0d0-184b-4631-801f-7d4c3187b11b",
+      "name": "Applebee's",
+      "detail": "http://www.applebees.com/ returned 403 (may still work in a browser)",
+      "town": "Christiansburg",
+      "category": "bar",
+      "address": "2790 Market St"
+    },
+    {
+      "check": "broken-website",
+      "severity": "warn",
+      "id": "f1056782-debe-4443-a436-4b37871b1a88",
+      "name": "Main Street Pharmacy",
+      "detail": "https://www.mygnp.com/pharmacies/main-street-pharmacy-blacksburg-va-24060/ → 404 Not Found",
+      "town": "Blacksburg",
+      "category": "pharmacy and drug store",
+      "address": "301 S Main St Ste 107"
+    },
+    {
+      "check": "website-blocked",
+      "severity": "warn",
+      "id": "21c9415e-cf22-4e18-bb5d-65a5109d5a13",
+      "name": "It's Game Time At The Superbowl",
+      "detail": "http://www.nrvsuperbowl.net returned 403 (may still work in a browser)",
+      "town": "Christiansburg",
+      "category": "arcade",
+      "address": "375 Arbor Dr"
+    },
+    {
+      "check": "website-blocked",
+      "severity": "warn",
+      "id": "3bb4d97b-b8df-4b08-b7c7-71316f4a0f7c",
+      "name": "T-mobile",
+      "detail": "https://www.t-mobile.com returned 403 (may still work in a browser)",
+      "town": "Christiansburg",
+      "category": "electronics store",
+      "address": "782 New River Rd"
+    },
+    {
+      "check": "broken-website",
+      "severity": "warn",
+      "id": "c88563be-f851-4dc2-a820-1e3fe01f1526",
+      "name": "North Main Street Laundromat",
+      "detail": "https://www.aboutcleanva.com/home/laundromat-locations/north-main-street-laundromat → 0 <urlopen error [Errno 101] Network is unreachable>",
+      "town": "Blacksburg",
+      "category": "laundry service",
+      "address": "1003 N Main St"
+    },
+    {
+      "check": "broken-website",
+      "severity": "warn",
+      "id": "ae1f4dd8-c0aa-452d-8a27-29f979da4251",
+      "name": "Virginia Tech Career and Professional Development",
+      "detail": "http://www.career.vt.edu/ → 0 <urlopen error [Errno -2] Name or service not known>",
+      "town": "Blacksburg",
+      "category": "college university",
+      "address": "Career Services Building, 870 Washington St SW"
+    },
+    {
+      "check": "broken-website",
+      "severity": "warn",
+      "id": "8edd82c7-2785-4119-aa0a-e58f6405e8e3",
+      "name": "Mcgrady-lambert Electric, Inc",
+      "detail": "https://mcgradylambertelectric.com → 0 <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>",
+      "town": "Christiansburg",
+      "category": "home service",
+      "address": "425 Jennelle Rd"
+    },
+    {
+      "check": "website-blocked",
+      "severity": "warn",
+      "id": "4861f8b8-2896-4c43-8587-8326ff179ff9",
+      "name": "English Meadows",
+      "detail": "https://www.blacksburg.care/ returned 403 (may still work in a browser)",
+      "town": "Blacksburg",
+      "category": "senior living facility",
+      "address": "3400 S Point Dr"
+    },
+    {
+      "check": "broken-website",
+      "severity": "warn",
+      "id": "3acd7913-b2f2-4ab6-87c0-d08a0c88a9bb",
+      "name": "Olive Garden Italian Restaurant",
+      "detail": "https://www.olivegarden.com/locations/va/christiansburg/christiansburg-new-river-mall/1746?cmpid=br%3Aog_ag%3Aie_ch%3Asoc_ca%3AOGFB_sn%3Afacebook_gt%3Achristiansburg-va-1746_pl%3Alocurl_rd%3A1594 → 0 The read operation timed out",
+      "town": "Christiansburg",
+      "category": "restaurant",
+      "address": "2590 N Franklin St"
     }
   ],
   "release": "2026-11-18.0"
