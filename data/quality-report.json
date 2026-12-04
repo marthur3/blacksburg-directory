@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-04T18:16:59+00:00",
+  "generated": "2026-12-04T18:25:16+00:00",
   "listed": 4728,
   "blocker_count": 0,
-  "warning_count": 336,
+  "warning_count": 337,
   "counts": {
     "block": {},
     "warn": {
@@ -17,7 +17,7 @@
       "garbled-name": 1,
       "duplicate-phone-same-name": 73,
       "near-duplicate": 18,
-      "website-blocked": 6,
+      "website-blocked": 7,
       "broken-website": 4
     }
   },
@@ -642,6 +642,16 @@
       "town": "Christiansburg",
       "category": "food and beverage store",
       "address": "510 Peppers Ferry Rd NW"
+    },
+    {
+      "check": "website-blocked",
+      "severity": "warn",
+      "id": "885e20fa-fb9b-40b2-8c9c-69e097766917",
+      "name": "Longshop McCoy Fire & Rescue",
+      "detail": "http://www.lsmfr.org/ returned 403 (may still work in a browser)",
+      "town": "Blacksburg",
+      "category": "fire station",
+      "address": "5770 McCoy Rd"
     },
     {
       "check": "broken-website",
