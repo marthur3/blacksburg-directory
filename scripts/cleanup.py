@@ -2,8 +2,9 @@
 """Flag and remove listings that do not belong in the public directory.
 
 Removals are logged in data/removed.json (id, name, reason) so old ?id= URLs
-can redirect. Borderline towns and unconfirmed Closed?/Duplicate? flags are
-written to data/flagged.json for review — they are not dropped.
+can redirect. Towns in config service_towns stay listed. Other towns are
+removed as 'outside service area'. Empty-town rows are filled from address or
+zip when that places them in the service area; otherwise they are flagged.
 
 Usage:
   python scripts/cleanup.py            # classify current businesses.json, write logs, apply
@@ -27,7 +28,18 @@ REMOVED_PATH = ROOT / "data" / "removed.json"
 FLAGGED_PATH = ROOT / "data" / "flagged.json"
 CONFIG_PATH = ROOT / "config.json"
 
-KEEP_TOWNS = {"blacksburg", "christiansburg"}
+DEFAULT_SERVICE_TOWNS = ["Blacksburg", "Christiansburg", "Radford"]
+OUTSIDE_REASON = "outside service area"
+ZIP_TO_TOWN = {
+    "24060": "Blacksburg", "24061": "Blacksburg", "24062": "Blacksburg",
+    "24073": "Christiansburg",
+    "24141": "Radford", "24142": "Radford", "24143": "Radford",
+}
+# Address cues used only when town is empty. 1413 N Main is Patrick Henry Centre, Blacksburg.
+ADDRESS_TOWN = [
+    (re.compile(r"1413\s*n\.?\s*main", re.I), "Blacksburg"),
+    (re.compile(r"patrick henry", re.I), "Blacksburg"),
+]
 JUNK_CATS = {
     "parking": "not a business (parking)",
     "campus building": "not a business (campus building)",
@@ -36,6 +48,51 @@ JUNK_CATS = {
 }
 HOUSING_CATS = {"apartment", "condominium"}
 ATM_NAME = re.compile(r"\b(?:bitcoin\s+)?(?:eco)?atm\b|\becoatm\b|\bcoinstar\b", re.I)
+
+
+def service_towns(cfg: dict | None = None) -> dict[str, str]:
+    """Lowercase -> canonical town name from config.json service_towns."""
+    if cfg is None:
+        cfg = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
+    names = cfg.get("service_towns") or DEFAULT_SERVICE_TOWNS
+    out = {}
+    for name in names:
+        label = str(name or "").strip()
+        if label:
+            out[label.lower()] = label
+    return out
+
+
+def infer_town(rec: dict, towns: dict[str, str] | None = None) -> str:
+    """Guess a service-area town from zip or address. Empty if we cannot tell."""
+    towns = towns if towns is not None else service_towns()
+    zip_code = re.sub(r"\D", "", str(rec.get("zip") or ""))
+    if len(zip_code) >= 5:
+        guessed = ZIP_TO_TOWN.get(zip_code[:5], "")
+        if guessed.lower() in towns:
+            return towns[guessed.lower()]
+    blob = " ".join(x for x in (rec.get("address") or "", rec.get("zip") or "") if x)
+    m = re.search(r"\b(24060|24061|24062|24073|24141|24142|24143)\b", blob)
+    if m:
+        guessed = ZIP_TO_TOWN.get(m.group(1), "")
+        if guessed.lower() in towns:
+            return towns[guessed.lower()]
+    for pat, label in ADDRESS_TOWN:
+        if pat.search(blob) and label.lower() in towns:
+            return towns[label.lower()]
+    return ""
+
+
+def fill_missing_towns(records: list[dict], cfg: dict | None = None) -> list[dict]:
+    """Set town on listings whose address or zip places them in the service area."""
+    towns = service_towns(cfg)
+    for rec in records:
+        if (rec.get("town") or "").strip():
+            continue
+        guessed = infer_town(rec, towns)
+        if guessed:
+            rec["town"] = guessed
+    return records
 
 
 def name_key(s: str) -> str:
@@ -71,8 +128,10 @@ def keep_score(rec: dict) -> tuple:
     )
 
 
-def classify(records: list[dict]) -> tuple[list[dict], list[dict]]:
-    """Return (removals, flags). Does not mutate records."""
+def classify(records: list[dict], cfg: dict | None = None) -> tuple[list[dict], list[dict]]:
+    """Return (removals, flags). Fills missing towns in place when address/zip allow it."""
+    towns = service_towns(cfg)
+    fill_missing_towns(records, cfg)
     removed: list[dict] = []
     flagged: list[dict] = []
     junk_ids = set()
@@ -104,11 +163,14 @@ def classify(records: list[dict]) -> tuple[list[dict], list[dict]]:
         if rec.get("id") in removed_ids:
             continue
         town = (rec.get("town") or "").strip()
-        if town.lower() not in KEEP_TOWNS:
-            label = town or "(none)"
+        if town and town.lower() not in towns:
+            removed.append(_entry(rec, OUTSIDE_REASON))
+            removed_ids.add(rec.get("id"))
+            continue
+        if not town:
             flagged.append(_entry(
                 rec,
-                f"town is {label}; not dropped (Blacksburg and Christiansburg stay listed)",
+                "no town; address and zip did not place it in the service area",
             ))
         cat = (rec.get("category") or "").strip().lower()
         if cat in HOUSING_CATS:
@@ -204,7 +266,7 @@ def apply_cleanup(records: dict[str, dict], cfg: dict | None = None) -> tuple[li
     cfg = cfg if cfg is not None else json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
     live = [r for r in records.values() if not is_excluded(cfg, r)]
     live_ids = {r.get("id") for r in records}
-    newly, flagged = classify(live)
+    newly, flagged = classify(live, cfg)
     historical = load_removed()
     removed = merge_historical(newly, historical, live_ids)
     drop_removed_ids(records, newly)
@@ -228,7 +290,7 @@ def main() -> None:
     doc = json.loads(BIZ_PATH.read_text(encoding="utf-8"))
     records = {r["id"]: dict(r) for r in doc.get("businesses") or []}
     live = [r for r in records.values() if not is_excluded(cfg, r)]
-    newly, flagged = classify(live)
+    newly, flagged = classify(live, cfg)
     historical = load_removed()
     removed = merge_historical(newly, historical, set(records))
     print_summary(removed, flagged)

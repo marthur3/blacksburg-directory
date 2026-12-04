@@ -1,6 +1,6 @@
 # Blacksburg Business Directory
 
-Map and filterable list of businesses in Blacksburg and Christiansburg, plus an events calendar and search landing pages. Static site, no server, no API keys. The public name is Blacksburg Connect.
+Map and filterable list of businesses in Blacksburg, Christiansburg, and Radford, plus an events calendar and search landing pages. Static site, no server, no API keys. The public name is Blacksburg Connect.
 
 ## Parts
 
@@ -10,12 +10,12 @@ Map and filterable list of businesses in Blacksburg and Christiansburg, plus an 
 | `events.json` | Manual event list. Edit this, then run `scripts/pages.py` |
 | `data/businesses.json` | Generated. Do not edit by hand |
 | `data/removed.json` | Listings dropped by cleanup, with a reason. Old `?id=` URLs redirect to the category |
-| `data/flagged.json` | Borderline towns and unconfirmed Closed?/Duplicate? flags for review. Not dropped |
+| `data/flagged.json` | Empty-town rows we could not place, plus unconfirmed Closed?/Duplicate? flags. Not dropped |
 | `data/featured.json` | Paid featured spots (max two per category). Empty until a client is in |
 | `data/changes.md` | Generated. New and dropped businesses since the last refresh |
 | `overrides.csv` | Your edits. Always wins over the feed |
 | `scripts/refresh.py` | Pulls Overture Places for the bbox in `config.json`, applies overrides |
-| `scripts/cleanup.py` | Flags junk, duplicates, and out-of-area listings; writes `data/removed.json` |
+| `scripts/cleanup.py` | Flags junk and duplicates; drops towns outside `service_towns`; writes `data/removed.json` |
 | `scripts/pages.py` | Writes `/events`, `/best`, town pages, add/get-featured pages, `sitemap.xml`, `robots.txt` |
 | `scripts/groups.py` | Keyword rules that sort categories into groups |
 | `.github/workflows/refresh.yml` | Runs the refresh monthly, on demand, and when `overrides.csv` changes |
@@ -109,7 +109,7 @@ Public submit path: `/events/submit/`. With `event_submit_url` empty, that form 
 
 ## Guide pages
 
-`scripts/pages.py` builds them from current listings. Re-run it after a refresh. Names and ids in `config.json` `exclude_names` / `exclude_ids` are omitted from the data and from these pages.
+`scripts/pages.py` builds them from current listings. Re-run it after a refresh. Names and ids in `config.json` `exclude_names` / `exclude_ids` are omitted from the data and from these pages. `service_towns` (Blacksburg, Christiansburg, Radford) is the allowed service area; refresh and cleanup drop anything else as `outside service area`.
 
 Set `site_url` if the public origin is not `https://<user>.github.io/<repo>/` (custom domain). `site_name` is the newsletter name on those pages.
 

@@ -1412,6 +1412,78 @@
       "category": "train station",
       "town": "Christiansburg",
       "address": ""
+    },
+    {
+      "id": "163c48a4-00cf-4867-8b39-7457b5303d03",
+      "name": "A-1 Heating & Cooling",
+      "reason": "outside service area",
+      "group": "Home & Trades",
+      "category": "home service",
+      "town": "Newport",
+      "address": "108 Spruce Run Rd"
+    },
+    {
+      "id": "c86b4046-94ac-458f-9adc-a7699e2a6b85",
+      "name": "Cricket Wireless Authorized Retailer",
+      "reason": "outside service area",
+      "group": "Professional Services",
+      "category": "telecommunications service",
+      "town": "Sikeston",
+      "address": "600 N Main St Ste B"
+    },
+    {
+      "id": "18d8ed87-5e5e-4c80-94b6-4fd7fe34f7a3",
+      "name": "Flying Fur",
+      "reason": "outside service area",
+      "group": "Pets",
+      "category": "animal or pet service",
+      "town": "Newport",
+      "address": "8889 Virginia Ave"
+    },
+    {
+      "id": "11a87e60-c1fc-4bb9-ba0b-c92f205cf038",
+      "name": "Glenn McDaniel Arts DBA YourArt Gallery",
+      "reason": "outside service area",
+      "group": "Arts & Entertainment",
+      "category": "art gallery",
+      "town": "Lynchburg",
+      "address": "901 Jefferson St Ste S1"
+    },
+    {
+      "id": "40e251ba-6c3b-4e36-a1be-af51693f85a3",
+      "name": "MW ProBuild, LTD.",
+      "reason": "outside service area",
+      "group": "Home & Trades",
+      "category": "building or construction service",
+      "town": "Roanoke",
+      "address": ""
+    },
+    {
+      "id": "7c8288f6-e5ef-4bec-a003-e38439a90e17",
+      "name": "NRV Drywall",
+      "reason": "outside service area",
+      "group": "Home & Trades",
+      "category": "home service",
+      "town": "Pulaski",
+      "address": "4419 Crockett Ave"
+    },
+    {
+      "id": "3d041952-4b5a-405f-877f-b1121c854958",
+      "name": "Stafford Art Glass",
+      "reason": "outside service area",
+      "group": "Arts & Entertainment",
+      "category": "art gallery",
+      "town": "Newport",
+      "address": "8685 Virginia Ave"
+    },
+    {
+      "id": "27974c9b-fc0f-4269-94fb-671091f5b04d",
+      "name": "U.S. Crane & Rigging, Inc",
+      "reason": "outside service area",
+      "group": "Home & Trades",
+      "category": "manufacturer",
+      "town": "Roanoke",
+      "address": "1515 11th St NE"
     }
   ]
 }

@@ -138,110 +138,11 @@
     {
       "id": "a8cb2f08-5737-49b3-9da0-86bdef3c2514",
       "name": "Blink",
-      "reason": "town is (none); not dropped (Blacksburg and Christiansburg stay listed)",
+      "reason": "no town; address and zip did not place it in the service area",
       "group": "Auto",
       "category": "ev charging station",
       "town": "",
       "address": ""
-    },
-    {
-      "id": "407e9316-949a-4c12-910c-5aaf938a230f",
-      "name": "Food Lion Grocery Store of Patrick Henry Centre",
-      "reason": "town is (none); not dropped (Blacksburg and Christiansburg stay listed)",
-      "group": "Food & Drink",
-      "category": "food and beverage store",
-      "town": "",
-      "address": "1413 N. Main Street"
-    },
-    {
-      "id": "11a87e60-c1fc-4bb9-ba0b-c92f205cf038",
-      "name": "Glenn McDaniel Arts DBA YourArt Gallery",
-      "reason": "town is Lynchburg; not dropped (Blacksburg and Christiansburg stay listed)",
-      "group": "Arts & Entertainment",
-      "category": "art gallery",
-      "town": "Lynchburg",
-      "address": "901 Jefferson St Ste S1"
-    },
-    {
-      "id": "163c48a4-00cf-4867-8b39-7457b5303d03",
-      "name": "A-1 Heating & Cooling",
-      "reason": "town is Newport; not dropped (Blacksburg and Christiansburg stay listed)",
-      "group": "Home & Trades",
-      "category": "home service",
-      "town": "Newport",
-      "address": "108 Spruce Run Rd"
-    },
-    {
-      "id": "18d8ed87-5e5e-4c80-94b6-4fd7fe34f7a3",
-      "name": "Flying Fur",
-      "reason": "town is Newport; not dropped (Blacksburg and Christiansburg stay listed)",
-      "group": "Pets",
-      "category": "animal or pet service",
-      "town": "Newport",
-      "address": "8889 Virginia Ave"
-    },
-    {
-      "id": "3d041952-4b5a-405f-877f-b1121c854958",
-      "name": "Stafford Art Glass",
-      "reason": "town is Newport; not dropped (Blacksburg and Christiansburg stay listed)",
-      "group": "Arts & Entertainment",
-      "category": "art gallery",
-      "town": "Newport",
-      "address": "8685 Virginia Ave"
-    },
-    {
-      "id": "7c8288f6-e5ef-4bec-a003-e38439a90e17",
-      "name": "NRV Drywall",
-      "reason": "town is Pulaski; not dropped (Blacksburg and Christiansburg stay listed)",
-      "group": "Home & Trades",
-      "category": "home service",
-      "town": "Pulaski",
-      "address": "4419 Crockett Ave"
-    },
-    {
-      "id": "25781aa4-8144-40d1-bf2f-6f5b910e54f7",
-      "name": "Iglesia el Buen Pastor",
-      "reason": "town is Radford; not dropped (Blacksburg and Christiansburg stay listed)",
-      "group": "Community & Civic",
-      "category": "religious organization",
-      "town": "Radford",
-      "address": "1219 2nd St"
-    },
-    {
-      "id": "5bf8d4b7-59d5-4076-8b3e-a7bb32339178",
-      "name": "The CF Group- Accountants and Advisors",
-      "reason": "town is Radford; not dropped (Blacksburg and Christiansburg stay listed)",
-      "group": "Professional Services",
-      "category": "financial service",
-      "town": "Radford",
-      "address": "1000 E Main St"
-    },
-    {
-      "id": "40e251ba-6c3b-4e36-a1be-af51693f85a3",
-      "name": "MW ProBuild, LTD.",
-      "reason": "town is Roanoke; not dropped (Blacksburg and Christiansburg stay listed)",
-      "group": "Home & Trades",
-      "category": "building or construction service",
-      "town": "Roanoke",
-      "address": ""
-    },
-    {
-      "id": "27974c9b-fc0f-4269-94fb-671091f5b04d",
-      "name": "U.S. Crane & Rigging, Inc",
-      "reason": "town is Roanoke; not dropped (Blacksburg and Christiansburg stay listed)",
-      "group": "Home & Trades",
-      "category": "manufacturer",
-      "town": "Roanoke",
-      "address": "1515 11th St NE"
-    },
-    {
-      "id": "c86b4046-94ac-458f-9adc-a7699e2a6b85",
-      "name": "Cricket Wireless Authorized Retailer",
-      "reason": "town is Sikeston; not dropped (Blacksburg and Christiansburg stay listed)",
-      "group": "Professional Services",
-      "category": "telecommunications service",
-      "town": "Sikeston",
-      "address": "600 N Main St Ste B"
     }
   ]
 }

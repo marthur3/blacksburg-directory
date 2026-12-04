@@ -246,7 +246,14 @@ def test_removed_listings_logged_and_absent():
     assert not any((b.get("category") or "") == "campus building" for b in biz["businesses"])
     buckets = {reason_bucket(r["reason"]) for r in removed}
     assert "duplicate" in buckets
+    assert "outside service area" in buckets
     assert any(b.startswith("not a business") for b in buckets)
+    towns = {(b.get("town") or "") for b in biz["businesses"]}
+    assert "Radford" in towns
+    assert "Newport" not in towns and "Roanoke" not in towns
+    lion = next(b for b in biz["businesses"] if "Food Lion" in (b.get("name") or "")
+                and "1413" in (b.get("address") or ""))
+    assert lion["town"] == "Blacksburg"
 
 
 JOE_ID = "503dc8cb-13f9-4b0a-a2ed-65e8d9e7aefe"

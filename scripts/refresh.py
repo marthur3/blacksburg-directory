@@ -84,6 +84,7 @@ TOWN_FIX = {
     "christiansburg": "Christiansburg",
     "christianburg": "Christiansburg",
     "christiansbrg": "Christiansburg",
+    "radford": "Radford",
 }
 
 
