@@ -157,12 +157,22 @@ def test_existing_overrides_still_hide():
             "group": "Food & Drink", "category": "restaurant", "source": "overture",
         },
         "keep": {"id": "keep", "name": "Stay", "group": "Other", "category": "x", "source": "overture"},
+        "609fe9df-6bb0-4b2d-af97-942faacfd691": {
+            "id": "609fe9df-6bb0-4b2d-af97-942faacfd691", "name": "Bits and Pieces Music Barn",
+            "group": "Arts & Entertainment", "category": "music venue", "source": "overture",
+        },
+        "670de97b-a6d4-4324-aab0-35edb31af35f": {
+            "id": "670de97b-a6d4-4324-aab0-35edb31af35f", "name": "smart Start Blcksbrgva",
+            "group": "Auto", "category": "vehicle parts store", "source": "overture",
+        },
     }
     hidden, _rules = apply_overrides(records)
     assert "keep" in records
     for rid in ("6fc3b67c-e7f8-49be-9a65-e7969d1c4b2d",
                 "126701a9-81ff-4167-80c6-c6f215a63758",
-                "1aaf31cf-3a61-4c9f-b688-bf4416059bd3"):
+                "1aaf31cf-3a61-4c9f-b688-bf4416059bd3",
+                "609fe9df-6bb0-4b2d-af97-942faacfd691",
+                "670de97b-a6d4-4324-aab0-35edb31af35f"):
         assert rid not in records
         assert any(h["id"] == rid for h in hidden)
 

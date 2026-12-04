@@ -1,51 +1,6 @@
 {
   "flagged": [
     {
-      "id": "609fe9df-6bb0-4b2d-af97-942faacfd691",
-      "name": "Bits and Pieces Music Barn",
-      "reason": "flagged Closed? in overrides; not confirmed permanently_closed, not dropped",
-      "group": "Arts & Entertainment",
-      "category": "music venue",
-      "town": "Blacksburg",
-      "address": "135 Catnip Ln"
-    },
-    {
-      "id": "f6658171-df3e-464e-985e-01f8e2018183",
-      "name": "Blacksburg Children's Museum",
-      "reason": "flagged Closed? in overrides; not confirmed permanently_closed, not dropped",
-      "group": "Arts & Entertainment",
-      "category": "museum",
-      "town": "Blacksburg",
-      "address": "1470 S Main St Ste 106"
-    },
-    {
-      "id": "4c1af2a3-9640-470c-a1fc-e8387d1e257d",
-      "name": "Clay Corner Inn Blacksburg",
-      "reason": "flagged Closed? in overrides; not confirmed permanently_closed, not dropped",
-      "group": "Arts & Entertainment",
-      "category": "event venue",
-      "town": "Blacksburg",
-      "address": "401 Clay St SW"
-    },
-    {
-      "id": "e472f40f-4f4e-4ca9-81eb-65c9750b23e3",
-      "name": "Club De Bangkok",
-      "reason": "flagged Closed? in overrides; not confirmed permanently_closed, not dropped",
-      "group": "Arts & Entertainment",
-      "category": "arts and entertainment",
-      "town": "Blacksburg",
-      "address": "104 Jackson St NE"
-    },
-    {
-      "id": "75ba1303-1766-4f66-95a8-c2b92ef13f5f",
-      "name": "Grand Ole Garage",
-      "reason": "flagged Closed? in overrides; not confirmed permanently_closed, not dropped",
-      "group": "Arts & Entertainment",
-      "category": "music venue",
-      "town": "Christiansburg",
-      "address": "1575 Depot St NE"
-    },
-    {
       "id": "0475aaab-d153-4059-916c-0c31464531f5",
       "name": "Imax Blacksburg",
       "reason": "flagged Duplicate? in overrides; not a same-name+address pair, not dropped",

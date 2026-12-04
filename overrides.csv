@@ -2,28 +2,24 @@ action,id,name,group,category,address,town,lat,lng,website,phone,google_place_id
 hide,6fc3b67c-e7f8-49be-9a65-e7969d1c4b2d,,,,,,,,,,,closed campus pop-up,
 hide,126701a9-81ff-4167-80c6-c6f215a63758,,,,,,,,,,,closed; replaced by Baan Thai,
 hide,1aaf31cf-3a61-4c9f-b688-bf4416059bd3,,,,,,,,,,,duplicate of listed Owens Food Court,
+hide,609fe9df-6bb0-4b2d-af97-942faacfd691,Bits and Pieces Music Barn,,,,,,,,,,closed,
+hide,f6658171-df3e-464e-985e-01f8e2018183,Blacksburg Children's Museum,,,,,,,,,,closed,
+hide,4c1af2a3-9640-470c-a1fc-e8387d1e257d,Clay Corner Inn Blacksburg,,,,,,,,,,closed,
+hide,e472f40f-4f4e-4ca9-81eb-65c9750b23e3,Club De Bangkok,,,,,,,,,,closed,
+hide,75ba1303-1766-4f66-95a8-c2b92ef13f5f,Grand Ole Garage,,,,,,,,,,closed,
+hide,670de97b-a6d4-4324-aab0-35edb31af35f,smart Start Blcksbrgva,,,,,,,,,,garbled name and invalid phone,
 edit,bd21984a-300f-4525-9e39-0e518274a47f,,Arts & Entertainment,,,,,,,,,,
 edit,d5b58b17-9f91-4558-a393-06b57e8668c8,,Food & Drink,campus dining,,,,,,,,Virginia Tech dining hall,
 edit,7fd03b21-526c-4c4b-9e88-46128afe6934,,Food & Drink,campus dining,,,,,,,,Virginia Tech dining hall (Dietrick),
+edit,f5a2b776-eeb7-419f-a5e3-3a556ced691a,,Arts & Entertainment,independent media,,,,,,,,,
 add,manual-boudreauxs,Boudreaux's,Food & Drink,restaurant,205 N Main St,Blacksburg,37.230095,-80.414869,https://boudreauxs.com,+15409612330,,Cajun restaurant; missing from Overture,
 add,manual-the-local,The Local,Shopping,retail incubator,414 N Main St,Blacksburg,37.231858,-80.416211,https://www.thelocalblacksburg.com,,,Downtown retail incubator (Moon Hollow Coffee and shops),
 add,manual-slake,SLAKE Sip and Savor,Food & Drink,restaurant,610 N Main St,Blacksburg,37.234109,-80.418727,,+14077172748,,Missing from Overture,
 add,manual-moeya,Moeya Japanese Café,Food & Drink,restaurant,202 S Main St Ste 10,Blacksburg,37.228381,-80.413307,https://moeyajapanesecafe.peblla.com,+15403159063,,Missing from Overture,
 add,manual-baan-thai,Baan Thai,Food & Drink,restaurant,1202 S Main St,Blacksburg,37.218766,-80.402830,https://baanthaibburg.com,+15403159174,,Missing from Overture,
-edit,f5a2b776-eeb7-419f-a5e3-3a556ced691a,,Arts & Entertainment,independent media,,,,,,,,,
-edit,85d8a1a7-55ca-4a82-bc76-e9dc7d2c59da,,,,,,,,,,,,Wrong category
 edit,cabc41e3-9df4-496f-b1a0-f376619678c0,,,,,,,,,,,,Wrong category
-edit,91e3c698-b0a4-47cf-8b37-ebea7692032d,,,,,,,,,,,,Wrong category
-edit,609fe9df-6bb0-4b2d-af97-942faacfd691,,,,,,,,,,,,Closed?
-edit,f6658171-df3e-464e-985e-01f8e2018183,,,,,,,,,,,,Closed?
 edit,8e76a5cf-ec44-45d0-b4fc-efa94fd24402,,,,,,,,,,,,Wrong category
-edit,18ded847-917e-4881-89ee-99d2b5a79d06,,,,,,,,,,,,Wrong category
 edit,1584c117-3203-4535-9d44-7e9fd50f2a7f,,,,,,,,,,,,Wrong category
-edit,483744f7-ef5e-474e-9135-49c44df736b4,,,,,,,,,,,,Wrong category
-edit,4c1af2a3-9640-470c-a1fc-e8387d1e257d,,,,,,,,,,,,Closed?
-edit,e472f40f-4f4e-4ca9-81eb-65c9750b23e3,,,,,,,,,,,,Closed?
 edit,6ddb42e2-65e8-4f91-8737-ce863e933606,,,,,,,,,,,,Wrong category
-edit,75ba1303-1766-4f66-95a8-c2b92ef13f5f,,,,,,,,,,,,Closed?
 edit,0475aaab-d153-4059-916c-0c31464531f5,,,,,,,,,,,,Duplicate?
-edit,39ab055a-19e1-4e0c-bef1-9ef06301c201,,,,,,,,,,,,Wrong category
 edit,7ec80ff4-56f6-4a3d-b8e0-dd98ec170586,,,,,,,,,,,,Wrong category
