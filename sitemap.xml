@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://marthur3.github.io/blacksburg-directory/index.html</loc></url>
+  <url><loc>https://marthur3.github.io/blacksburg-directory/add-your-business/</loc></url>
   <url><loc>https://marthur3.github.io/blacksburg-directory/best/bars-blacksburg/</loc></url>
   <url><loc>https://marthur3.github.io/blacksburg-directory/best/breweries-blacksburg/</loc></url>
   <url><loc>https://marthur3.github.io/blacksburg-directory/best/churches-blacksburg/</loc></url>
@@ -96,5 +97,6 @@
   <url><loc>https://marthur3.github.io/blacksburg-directory/events/example-saturday-market/</loc></url>
   <url><loc>https://marthur3.github.io/blacksburg-directory/events/</loc></url>
   <url><loc>https://marthur3.github.io/blacksburg-directory/events/submit/</loc></url>
+  <url><loc>https://marthur3.github.io/blacksburg-directory/get-featured/</loc></url>
   <url><loc>https://marthur3.github.io/blacksburg-directory/newsletter/</loc></url>
 </urlset>

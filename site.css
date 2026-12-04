@@ -191,6 +191,20 @@ a.place-card:hover, a.event-card:hover { border-color: var(--lichen); }
   font-stretch: 78%;
 }
 .place-card p, .event-card p { margin: 0; font-size: 14px; color: var(--lichen); }
+.place-card.featured {
+  border-color: #e0c57a;
+  background: #fffdf6;
+}
+.place-card.featured h3 a { color: inherit; text-decoration: none; }
+.feat-photo {
+  display: block;
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  background: var(--chalk);
+  margin: 0 0 8px;
+  border-radius: 2px;
+}
 .badge {
   display: inline-block;
   margin-left: 6px;

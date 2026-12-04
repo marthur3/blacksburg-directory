@@ -1,0 +1,247 @@
+{
+  "flagged": [
+    {
+      "id": "609fe9df-6bb0-4b2d-af97-942faacfd691",
+      "name": "Bits and Pieces Music Barn",
+      "reason": "flagged Closed? in overrides; not confirmed permanently_closed, not dropped",
+      "group": "Arts & Entertainment",
+      "category": "music venue",
+      "town": "Blacksburg",
+      "address": "135 Catnip Ln"
+    },
+    {
+      "id": "f6658171-df3e-464e-985e-01f8e2018183",
+      "name": "Blacksburg Children's Museum",
+      "reason": "flagged Closed? in overrides; not confirmed permanently_closed, not dropped",
+      "group": "Arts & Entertainment",
+      "category": "museum",
+      "town": "Blacksburg",
+      "address": "1470 S Main St Ste 106"
+    },
+    {
+      "id": "4c1af2a3-9640-470c-a1fc-e8387d1e257d",
+      "name": "Clay Corner Inn Blacksburg",
+      "reason": "flagged Closed? in overrides; not confirmed permanently_closed, not dropped",
+      "group": "Arts & Entertainment",
+      "category": "event venue",
+      "town": "Blacksburg",
+      "address": "401 Clay St SW"
+    },
+    {
+      "id": "e472f40f-4f4e-4ca9-81eb-65c9750b23e3",
+      "name": "Club De Bangkok",
+      "reason": "flagged Closed? in overrides; not confirmed permanently_closed, not dropped",
+      "group": "Arts & Entertainment",
+      "category": "arts and entertainment",
+      "town": "Blacksburg",
+      "address": "104 Jackson St NE"
+    },
+    {
+      "id": "75ba1303-1766-4f66-95a8-c2b92ef13f5f",
+      "name": "Grand Ole Garage",
+      "reason": "flagged Closed? in overrides; not confirmed permanently_closed, not dropped",
+      "group": "Arts & Entertainment",
+      "category": "music venue",
+      "town": "Christiansburg",
+      "address": "1575 Depot St NE"
+    },
+    {
+      "id": "0475aaab-d153-4059-916c-0c31464531f5",
+      "name": "Imax Blacksburg",
+      "reason": "flagged Duplicate? in overrides; not a same-name+address pair, not dropped",
+      "group": "Arts & Entertainment",
+      "category": "movie theater",
+      "town": "Blacksburg",
+      "address": "1614 S Main St"
+    },
+    {
+      "id": "feb33c2b-13ec-4626-bd92-e86506856a2a",
+      "name": "Bolte Development Corporation",
+      "reason": "housing (apartment); review whether it belongs",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Blacksburg",
+      "address": "1531 S Main St"
+    },
+    {
+      "id": "ffc5e5b1-20fb-4934-aef1-4fbaf9915686",
+      "name": "Cedar Crest Townhomes",
+      "reason": "housing (apartment); review whether it belongs",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Blacksburg",
+      "address": "1325 Brighton Ct"
+    },
+    {
+      "id": "7349d52d-5efd-411a-b7ec-68ce44b93fbb",
+      "name": "Crossing At Knollwood Apartments",
+      "reason": "housing (apartment); review whether it belongs",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Blacksburg",
+      "address": "303 N Knollwood Dr  Ste 6101"
+    },
+    {
+      "id": "f899fcbf-b1cd-4157-b113-0f80bc144b52",
+      "name": "Fourteen35",
+      "reason": "housing (apartment); review whether it belongs",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Blacksburg",
+      "address": "1435 Toms Creek Rd"
+    },
+    {
+      "id": "44ecaeca-4b0f-47c1-96d6-11c1aff56bf2",
+      "name": "Hub Blacksburg",
+      "reason": "housing (apartment); review whether it belongs",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Blacksburg",
+      "address": "1201 Snyder Lane"
+    },
+    {
+      "id": "25ed82c1-14a8-49f6-9af1-d7407c67fa7b",
+      "name": "Linden Grove Apartments",
+      "reason": "housing (apartment); review whether it belongs",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Christiansburg",
+      "address": "240 Countrie Dr"
+    },
+    {
+      "id": "c2360719-17c9-4f5d-8a17-6504921455e5",
+      "name": "Park37",
+      "reason": "housing (apartment); review whether it belongs",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Blacksburg",
+      "address": "1222 Patrick Henry Dr"
+    },
+    {
+      "id": "70ac7569-3404-47ed-a496-9d958d2753eb",
+      "name": "The Village at Blacksburg",
+      "reason": "housing (apartment); review whether it belongs",
+      "group": "Professional Services",
+      "category": "apartment",
+      "town": "Blacksburg",
+      "address": "1600 Patrick Henry Dr"
+    },
+    {
+      "id": "a11982a3-2615-475a-8bf2-1f3886d9205f",
+      "name": "Terrace View",
+      "reason": "housing (condominium); review whether it belongs",
+      "group": "Professional Services",
+      "category": "condominium",
+      "town": "Blacksburg",
+      "address": "301 Hunt Club Rd"
+    },
+    {
+      "id": "a8cb2f08-5737-49b3-9da0-86bdef3c2514",
+      "name": "Blink",
+      "reason": "town is (none); not dropped (Blacksburg and Christiansburg stay listed)",
+      "group": "Auto",
+      "category": "ev charging station",
+      "town": "",
+      "address": ""
+    },
+    {
+      "id": "407e9316-949a-4c12-910c-5aaf938a230f",
+      "name": "Food Lion Grocery Store of Patrick Henry Centre",
+      "reason": "town is (none); not dropped (Blacksburg and Christiansburg stay listed)",
+      "group": "Food & Drink",
+      "category": "food and beverage store",
+      "town": "",
+      "address": "1413 N. Main Street"
+    },
+    {
+      "id": "11a87e60-c1fc-4bb9-ba0b-c92f205cf038",
+      "name": "Glenn McDaniel Arts DBA YourArt Gallery",
+      "reason": "town is Lynchburg; not dropped (Blacksburg and Christiansburg stay listed)",
+      "group": "Arts & Entertainment",
+      "category": "art gallery",
+      "town": "Lynchburg",
+      "address": "901 Jefferson St Ste S1"
+    },
+    {
+      "id": "163c48a4-00cf-4867-8b39-7457b5303d03",
+      "name": "A-1 Heating & Cooling",
+      "reason": "town is Newport; not dropped (Blacksburg and Christiansburg stay listed)",
+      "group": "Home & Trades",
+      "category": "home service",
+      "town": "Newport",
+      "address": "108 Spruce Run Rd"
+    },
+    {
+      "id": "18d8ed87-5e5e-4c80-94b6-4fd7fe34f7a3",
+      "name": "Flying Fur",
+      "reason": "town is Newport; not dropped (Blacksburg and Christiansburg stay listed)",
+      "group": "Pets",
+      "category": "animal or pet service",
+      "town": "Newport",
+      "address": "8889 Virginia Ave"
+    },
+    {
+      "id": "3d041952-4b5a-405f-877f-b1121c854958",
+      "name": "Stafford Art Glass",
+      "reason": "town is Newport; not dropped (Blacksburg and Christiansburg stay listed)",
+      "group": "Arts & Entertainment",
+      "category": "art gallery",
+      "town": "Newport",
+      "address": "8685 Virginia Ave"
+    },
+    {
+      "id": "7c8288f6-e5ef-4bec-a003-e38439a90e17",
+      "name": "NRV Drywall",
+      "reason": "town is Pulaski; not dropped (Blacksburg and Christiansburg stay listed)",
+      "group": "Home & Trades",
+      "category": "home service",
+      "town": "Pulaski",
+      "address": "4419 Crockett Ave"
+    },
+    {
+      "id": "25781aa4-8144-40d1-bf2f-6f5b910e54f7",
+      "name": "Iglesia el Buen Pastor",
+      "reason": "town is Radford; not dropped (Blacksburg and Christiansburg stay listed)",
+      "group": "Community & Civic",
+      "category": "religious organization",
+      "town": "Radford",
+      "address": "1219 2nd St"
+    },
+    {
+      "id": "5bf8d4b7-59d5-4076-8b3e-a7bb32339178",
+      "name": "The CF Group- Accountants and Advisors",
+      "reason": "town is Radford; not dropped (Blacksburg and Christiansburg stay listed)",
+      "group": "Professional Services",
+      "category": "financial service",
+      "town": "Radford",
+      "address": "1000 E Main St"
+    },
+    {
+      "id": "40e251ba-6c3b-4e36-a1be-af51693f85a3",
+      "name": "MW ProBuild, LTD.",
+      "reason": "town is Roanoke; not dropped (Blacksburg and Christiansburg stay listed)",
+      "group": "Home & Trades",
+      "category": "building or construction service",
+      "town": "Roanoke",
+      "address": ""
+    },
+    {
+      "id": "27974c9b-fc0f-4269-94fb-671091f5b04d",
+      "name": "U.S. Crane & Rigging, Inc",
+      "reason": "town is Roanoke; not dropped (Blacksburg and Christiansburg stay listed)",
+      "group": "Home & Trades",
+      "category": "manufacturer",
+      "town": "Roanoke",
+      "address": "1515 11th St NE"
+    },
+    {
+      "id": "c86b4046-94ac-458f-9adc-a7699e2a6b85",
+      "name": "Cricket Wireless Authorized Retailer",
+      "reason": "town is Sikeston; not dropped (Blacksburg and Christiansburg stay listed)",
+      "group": "Professional Services",
+      "category": "telecommunications service",
+      "town": "Sikeston",
+      "address": "600 N Main St Ste B"
+    }
+  ]
+}

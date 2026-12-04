@@ -9,10 +9,14 @@ Map and filterable list of businesses in Blacksburg and Christiansburg, plus an 
 | `index.html` | Map, search, group chips, town filter, shareable links (`?g=food-drink`) |
 | `events.json` | Manual event list. Edit this, then run `scripts/pages.py` |
 | `data/businesses.json` | Generated. Do not edit by hand |
+| `data/removed.json` | Listings dropped by cleanup, with a reason. Old `?id=` URLs redirect to the category |
+| `data/flagged.json` | Borderline towns and unconfirmed Closed?/Duplicate? flags for review. Not dropped |
+| `data/featured.json` | Paid featured spots (max two per category). Empty until a client is in |
 | `data/changes.md` | Generated. New and dropped businesses since the last refresh |
 | `overrides.csv` | Your edits. Always wins over the feed |
 | `scripts/refresh.py` | Pulls Overture Places for the bbox in `config.json`, applies overrides |
-| `scripts/pages.py` | Writes `/events`, `/best`, town pages, `sitemap.xml`, `robots.txt` |
+| `scripts/cleanup.py` | Flags junk, duplicates, and out-of-area listings; writes `data/removed.json` |
+| `scripts/pages.py` | Writes `/events`, `/best`, town pages, add/get-featured pages, `sitemap.xml`, `robots.txt` |
 | `scripts/groups.py` | Keyword rules that sort categories into groups |
 | `.github/workflows/refresh.yml` | Runs the refresh monthly, on demand, and when `overrides.csv` changes |
 | `.github/workflows/test.yml` | Offline fixture + grouping + page checks on every push |
@@ -82,6 +86,8 @@ Ids come from `data/businesses.json`. Valid groups are listed in `scripts/groups
 - Events calendar at `/events/` (month and list, category filter). Individual events at `/events/<slug>/`.
 - Guide pages at `/best/<kind>-<town>/` (example: `/best/coffee-shops-blacksburg/`) and town pages at `/<town>/<kind>/` (example: `/christiansburg/restaurants/`).
 - Newsletter call to action on each of those pages. Set `newsletter_url` in `config.json` to the real signup link.
+- Add your business at `/add-your-business/`. Default destination is `mailto:` `add_business_email`. Set `add_business_url` to a form endpoint if you add one later.
+- Get featured at `/get-featured/` ($79 a month, six-month minimum, two spots per category). Drive live spots from `data/featured.json`. Do not invent clients. Photos must be supplied by the business; no stock or generated images.
 
 ## Events
 

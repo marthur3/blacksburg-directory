@@ -1,0 +1,1417 @@
+{
+  "removed": [
+    {
+      "id": "99f692df-8b7b-43ab-8bbc-50edbfc046f1",
+      "name": "Aztec Rental",
+      "reason": "duplicate of Aztec Rental (6ba2eaca-eb35-48b3-8f18-9ab8dfd923fc)",
+      "group": "Arts & Entertainment",
+      "category": "event or party service",
+      "town": "Christiansburg",
+      "address": "412 ROANOKE St"
+    },
+    {
+      "id": "67ecace5-2881-4363-8773-5eb5733b988b",
+      "name": "Bath & Body Works",
+      "reason": "duplicate of Bath & Body Works (f778d408-a594-48f8-b44d-4a330a0e70f3)",
+      "group": "Beauty & Personal Care",
+      "category": "personal care and beauty store",
+      "town": "Christiansburg",
+      "address": "782 New River Rd"
+    },
+    {
+      "id": "3e18cd19-eeaf-496b-8574-21572a20d338",
+      "name": "Beamer-Lawson Indoor Practice Facility",
+      "reason": "duplicate of Beamer-Lawson Indoor Practice Facility (93d4012c-d455-41aa-8d23-3c677cff5e80)",
+      "group": "Fitness & Recreation",
+      "category": "sport or fitness facility",
+      "town": "Blacksburg",
+      "address": "Beamer Way"
+    },
+    {
+      "id": "58b97d1c-15a3-4e56-802b-b7ff38f00d24",
+      "name": "Blacksburg Ballet",
+      "reason": "duplicate of Blacksburg Ballet (94d41b6c-d1f5-4384-a26e-e0f79f7196bc)",
+      "group": "Fitness & Recreation",
+      "category": "sport or fitness facility",
+      "town": "Blacksburg",
+      "address": "1101 N Main St"
+    },
+    {
+      "id": "223b3246-0374-4e44-98c2-e9ea824012fb",
+      "name": "Blacksburg Library",
+      "reason": "duplicate of Blacksburg Library (87faa365-33ca-4150-90c7-9886b9be9cbc)",
+      "group": "Education",
+      "category": "library",
+      "town": "Blacksburg",
+      "address": "200 Miller St"
+    },
+    {
+      "id": "d36d5c31-a0fc-4c1c-9fee-d18dba490c64",
+      "name": "Bojangles'",
+      "reason": "duplicate of Bojangles (9c905182-0765-441e-8ecf-08c093a16c0d)",
+      "group": "Food & Drink",
+      "category": "fast food restaurant",
+      "town": "Christiansburg",
+      "address": "2195 N Franklin St"
+    },
+    {
+      "id": "2377a4c0-ea27-4940-9190-31d4fdba0c7e",
+      "name": "BP",
+      "reason": "duplicate of BP (59185312-438c-4fea-990c-9560446d085d)",
+      "group": "Auto",
+      "category": "gas station",
+      "town": "Blacksburg",
+      "address": "1710 Prices Fork Rd"
+    },
+    {
+      "id": "9fa98247-39fe-404b-8f87-1955a6d08a0f",
+      "name": "Burrows Burleson VT tennis center",
+      "reason": "duplicate of Burrows Burleson VT tennis center (4cf70989-d079-4904-9552-f8ef89457507)",
+      "group": "Fitness & Recreation",
+      "category": "sport court",
+      "town": "Blacksburg",
+      "address": "270 Virginia St"
+    },
+    {
+      "id": "dac82970-e22c-4db6-a0ac-43e7d35509f8",
+      "name": "Burton & Company",
+      "reason": "duplicate of Burton & Company (ecfa84d2-ad04-4236-87d0-43219a992acf)",
+      "group": "Professional Services",
+      "category": "financial service",
+      "town": "Christiansburg",
+      "address": "45 W Main St"
+    },
+    {
+      "id": "3a06449d-c967-4923-a135-79f43d3af43f",
+      "name": "Carilion Clinic Cardiology - Blacksburg",
+      "reason": "duplicate of Carilion Clinic Cardiology - Blacksburg (8181a72d-753c-4d70-923d-829a4b8edfc1)",
+      "group": "Health & Medical",
+      "category": "pediatric clinic",
+      "town": "Blacksburg",
+      "address": "901 Plantation Rd"
+    },
+    {
+      "id": "761314b5-541f-4839-b9bb-202c59746e11",
+      "name": "Cellular Sales",
+      "reason": "duplicate of Cellular Sales (ed04355a-756b-4ab1-b554-eb65de3f8e6c)",
+      "group": "Shopping",
+      "category": "electronics store",
+      "town": "Christiansburg",
+      "address": "2670 Market St"
+    },
+    {
+      "id": "658490f0-f63e-4cc2-9cf8-eacab66405a2",
+      "name": "Christiansburg Middle School Soccer Fields",
+      "reason": "duplicate of Christiansburg Middle School Soccer Fields (ef0034af-a61d-4863-9788-46a22a26c98e)",
+      "group": "Fitness & Recreation",
+      "category": "sport field",
+      "town": "Blacksburg",
+      "address": "Buffalo Wild Wings, 460 Turner St NW"
+    },
+    {
+      "id": "13a8299c-dfad-4d00-8ca8-615495b6fb3b",
+      "name": "Edible Arrangements",
+      "reason": "duplicate of Edible Arrangements (751e3120-c1b0-4bef-9d80-352696dd3069)",
+      "group": "Shopping",
+      "category": "flowers and gifts store",
+      "town": "Blacksburg",
+      "address": "1360 S Main St"
+    },
+    {
+      "id": "4d6c415b-0360-480f-8cfe-57cababe5076",
+      "name": "Firestone Complete Auto Care",
+      "reason": "duplicate of Firestone Complete Auto Care (e886bf10-c083-4aff-93c3-692c3c29ec13)",
+      "group": "Auto",
+      "category": "automotive service",
+      "town": "Blacksburg",
+      "address": "305 Ferguson Dr"
+    },
+    {
+      "id": "4f4aa7b3-9c80-4a51-83e9-b75d96b43764",
+      "name": "Freedom Chiropractic",
+      "reason": "duplicate of Freedom Chiropractic (f19e93fd-1b04-4e4d-8022-fec8588e311a)",
+      "group": "Health & Medical",
+      "category": "complementary and alternative medicine",
+      "town": "Christiansburg",
+      "address": "209 Roanoke St"
+    },
+    {
+      "id": "6a813cb3-1ffe-4e90-a3c6-18b421dfc5c9",
+      "name": "G&H Appliance",
+      "reason": "duplicate of G&h Appliance (b8c1b2c8-793f-4297-80a7-e3ff65446236)",
+      "group": "Shopping",
+      "category": "hardware home and garden store",
+      "town": "Christiansburg",
+      "address": "1290 Roanoke St"
+    },
+    {
+      "id": "93d3f135-8bc2-469f-b597-7739ab0fda12",
+      "name": "Go Race Suspension",
+      "reason": "duplicate of Go Race Suspension (4ea44974-9ef8-4103-b8f0-8b9d10b82cf1)",
+      "group": "Auto",
+      "category": "vehicle dealer",
+      "town": "Blacksburg",
+      "address": "1600 Turning Leaf Ln"
+    },
+    {
+      "id": "5b6deab0-cd22-40cb-a372-d1f4ab2182a9",
+      "name": "Huckleberry Trail",
+      "reason": "duplicate of Huckleberry Trail (5994eac9-8b20-4eab-aebc-52be8d52d080)",
+      "group": "Fitness & Recreation",
+      "category": "park",
+      "town": "Blacksburg",
+      "address": "200 Miller St"
+    },
+    {
+      "id": "86259505-2981-4ed9-9ed8-1684b967b998",
+      "name": "Human Touch Home Health",
+      "reason": "duplicate of Human Touch Home Health (bcd50b7b-1597-4129-94a1-a8a819d40b0c)",
+      "group": "Health & Medical",
+      "category": "medical service",
+      "town": "Blacksburg",
+      "address": "2401 S Main St Ste K"
+    },
+    {
+      "id": "f3f0277f-2751-47d3-8980-aa49431adff4",
+      "name": "In Balance Yoga",
+      "reason": "duplicate of In Balance Yoga (a3fdd2ac-6ae6-42da-a9a8-8ac0f9f9ee11)",
+      "group": "Fitness & Recreation",
+      "category": "fitness studio",
+      "town": "Blacksburg",
+      "address": "1512 N. Main St."
+    },
+    {
+      "id": "7eeb8ec8-638e-42b2-95bf-b0cba83c3613",
+      "name": "Integrity Shirts",
+      "reason": "duplicate of Integrity Shirts (19e809af-f667-4e09-bada-3860163448b1)",
+      "group": "Shopping",
+      "category": "fashion and apparel store",
+      "town": "Blacksburg",
+      "address": "3130 Commerce St"
+    },
+    {
+      "id": "974388e9-aa2f-4f55-9ddb-96aecabb01b0",
+      "name": "Jamerson Athletic Center",
+      "reason": "duplicate of Jamerson Athletic Center (0acb8a9b-b0a8-421a-b8f2-477bdb1770c1)",
+      "group": "Fitness & Recreation",
+      "category": "gym",
+      "town": "Blacksburg",
+      "address": "675 Washington St SE"
+    },
+    {
+      "id": "cd0a628e-a162-46ff-a285-59d279d1a1dd",
+      "name": "Jeannie's In The Bottle Hair Salon",
+      "reason": "duplicate of Jeannie's In The Bottle Hair Salon (d40b95b3-4e8b-42a3-95c1-b8220e8bbd5b)",
+      "group": "Beauty & Personal Care",
+      "category": "personal or beauty service",
+      "town": "Blacksburg",
+      "address": "1999 S Main St"
+    },
+    {
+      "id": "e2bb8458-66e8-4e21-813b-0facd71516d8",
+      "name": "John Patterson, MD",
+      "reason": "duplicate of John Patterson, Md (9cf4d551-e7d9-4e6b-b675-c4be0c5c151a)",
+      "group": "Health & Medical",
+      "category": "specialized health care",
+      "town": "Blacksburg",
+      "address": "801 Davis St Ste 1"
+    },
+    {
+      "id": "e29282d5-a421-4ccf-85b2-8584aba5239f",
+      "name": "KeyMe Locksmiths",
+      "reason": "duplicate of KeyMe Locksmiths (b67983f5-cf9f-496c-81a4-8e546b11deed)",
+      "group": "Home & Trades",
+      "category": "home service",
+      "town": "Blacksburg",
+      "address": "115 Kent St"
+    },
+    {
+      "id": "6b8a7285-9fce-466a-b422-a5d0948aa85c",
+      "name": "Main Street Pharmacy",
+      "reason": "duplicate of Main Street Pharmacy (f1056782-debe-4443-a436-4b37871b1a88)",
+      "group": "Health & Medical",
+      "category": "pharmacy and drug store",
+      "town": "Blacksburg",
+      "address": "301 S Main St Ste 107"
+    },
+    {
+      "id": "2465c8fd-3280-417c-9d16-ea3bbd26df59",
+      "name": "Mandell Real Estate Group",
+      "reason": "duplicate of Mandell Real Estate Group (d69031e7-003c-41f9-80c5-893c34161749)",
+      "group": "Professional Services",
+      "category": "real estate service",
+      "town": "Blacksburg",
+      "address": "2001 S Main St STE 103"
+    },
+    {
+      "id": "1a987ab2-018e-4c8c-9287-f1d5e3596c19",
+      "name": "Mazen Hasan, MD",
+      "reason": "duplicate of Mazen Hasan, MD (e44adf49-f21b-4079-a51b-9180e5932269)",
+      "group": "Health & Medical",
+      "category": "specialized health care",
+      "town": "Blacksburg",
+      "address": "825 Davis St Ste A"
+    },
+    {
+      "id": "c6be9b06-e824-48b2-bd11-85db602ae20e",
+      "name": "Merryman Athletic Facility",
+      "reason": "duplicate of Merryman Athletic Facility (5bcb2de1-3de2-4179-9e31-606d7f200667)",
+      "group": "Fitness & Recreation",
+      "category": "gym",
+      "town": "Blacksburg",
+      "address": "165 Virginia Tech"
+    },
+    {
+      "id": "be036d35-5c35-45f1-9b3b-01b57daf59b9",
+      "name": "Michael Davis, DO",
+      "reason": "duplicate of Michael Davis, DO (5d50f858-0e36-457f-9764-168fe4b63090)",
+      "group": "Health & Medical",
+      "category": "diagnostics imaging or lab service",
+      "town": "Christiansburg",
+      "address": "1600 Roanoke St., Ste D"
+    },
+    {
+      "id": "07e3d411-e175-46bc-a8ce-1a8d675da853",
+      "name": "Michael With the Good Hair",
+      "reason": "duplicate of Michael With the Good Hair (22d4b22b-e663-447d-9976-141a64b1d652)",
+      "group": "Beauty & Personal Care",
+      "category": "wellness service",
+      "town": "Christiansburg",
+      "address": "415 Roanoke St"
+    },
+    {
+      "id": "523cce21-0563-4abd-91bc-5495a29ba6e7",
+      "name": "Midtown - Blacksburg",
+      "reason": "duplicate of Midtown - Blacksburg (f7057060-f9fa-435c-a875-333bf3de27c2)",
+      "group": "Professional Services",
+      "category": "real estate service",
+      "town": "Blacksburg",
+      "address": "501 S Main St"
+    },
+    {
+      "id": "4fbb919a-cb72-4a08-a0fc-af8d8da247ba",
+      "name": "Modern Day Roofing",
+      "reason": "duplicate of Modern Day Roofing (f70b7c28-dbb8-466c-86b5-e94451d965a9)",
+      "group": "Home & Trades",
+      "category": "home service",
+      "town": "Christiansburg",
+      "address": "1950 Palmer St"
+    },
+    {
+      "id": "a5aaff84-386a-4403-a3f6-ba74976dc10d",
+      "name": "Montgomery County Moose Lodge 1470, Christiansburg, Va.",
+      "reason": "duplicate of Montgomery County Moose Lodge 1470, Christiansburg, Va. (7428dec7-ad28-4735-90c4-913b22aae51d)",
+      "group": "Professional Services",
+      "category": "environmental or ecological service",
+      "town": "Christiansburg",
+      "address": "255 Ridinger St"
+    },
+    {
+      "id": "d1727e8a-50f8-4689-bc9f-9d660f235c6b",
+      "name": "NAPA Auto Parts",
+      "reason": "duplicate of NAPA Auto Parts (57ff5602-faff-4f9d-9f16-0b9c64ea100f)",
+      "group": "Auto",
+      "category": "vehicle parts store",
+      "town": "Christiansburg",
+      "address": "1655 NORTH FRANKLIN ST"
+    },
+    {
+      "id": "35626a26-a3f8-44d8-b60f-01a068a3b15f",
+      "name": "National Bank - South Main",
+      "reason": "duplicate of National Bank - South Main (e176d98e-e6f9-43b7-bba5-826215bf7821)",
+      "group": "Professional Services",
+      "category": "bank or credit union",
+      "town": "Blacksburg",
+      "address": "3600 S Main St"
+    },
+    {
+      "id": "e1118df2-ce62-408f-8f96-5de03ff3e68e",
+      "name": "Nice Dreams",
+      "reason": "duplicate of Nice Dreams (6d201e40-8225-4606-8bbb-ecf53909e638)",
+      "group": "Shopping",
+      "category": "flowers and gifts store",
+      "town": "Blacksburg",
+      "address": "115 N Main St"
+    },
+    {
+      "id": "eca6502d-c63e-49bd-9978-fa7d1484d5b8",
+      "name": "NRCC Engineering Design Technology",
+      "reason": "duplicate of NRCC Engineering Design Technology (18474df8-5845-4c3a-a15c-21861c6304eb)",
+      "group": "Education",
+      "category": "college university",
+      "town": "Christiansburg",
+      "address": "400 New River Rd"
+    },
+    {
+      "id": "16d49581-cdd1-442b-b89d-28feca1ed7d5",
+      "name": "Oak Tree Park",
+      "reason": "duplicate of Oak Tree Park (18380ca2-e7ee-4925-9679-67104af9bea7)",
+      "group": "Fitness & Recreation",
+      "category": "park",
+      "town": "Christiansburg",
+      "address": "144 Oak Tree Blvd NW"
+    },
+    {
+      "id": "3806ed91-3598-49fb-beb7-6451d8e653a7",
+      "name": "Premier Transfer And Storage, Inc.",
+      "reason": "duplicate of Premier Transfer and Storage, Inc. (e1fd4584-d32d-4241-b9db-695d532d11f3)",
+      "group": "Home & Trades",
+      "category": "",
+      "town": "Blacksburg",
+      "address": "3101 Commerce St"
+    },
+    {
+      "id": "c265a0f5-fe9e-4098-a100-cb95c91772e3",
+      "name": "Price's Fork Community Church",
+      "reason": "duplicate of Price's Fork Community Church (98c468d4-6a31-4fa6-b21a-265b6b22ec14)",
+      "group": "Community & Civic",
+      "category": "religious organization",
+      "town": "Blacksburg",
+      "address": "4236 Prices Fork Rd"
+    },
+    {
+      "id": "a5eaa63f-7960-4a96-98f6-b368f9ce5f7d",
+      "name": "Salem Stone Corp.",
+      "reason": "duplicate of Salem Stone Corp. (6257a875-1e97-4726-9229-54430523e8ac)",
+      "group": "Other",
+      "category": "",
+      "town": "Blacksburg",
+      "address": "677 Jennelle Rd"
+    },
+    {
+      "id": "3dd7bf0a-c840-4dcf-9fc7-27c539afa30e",
+      "name": "Savida Health Blacksburg",
+      "reason": "duplicate of Savida Health Blacksburg (30dc61e7-8e8e-42bf-84f0-0f12cc2ad957)",
+      "group": "Health & Medical",
+      "category": "physical medicine and rehabilitation",
+      "town": "Blacksburg",
+      "address": "2609 Sheffield Dr"
+    },
+    {
+      "id": "2c6ea3a8-b441-426c-9a29-de207bd629e1",
+      "name": "Scouts BSA Troop 158",
+      "reason": "duplicate of Scouts BSA Troop 158 (affcee42-d6f7-47af-b84c-76592c9b58ab)",
+      "group": "Community & Civic",
+      "category": "youth organization",
+      "town": "Blacksburg",
+      "address": "2308 Merrimac Rd"
+    },
+    {
+      "id": "a188e6ff-7ae3-4284-8744-6086076f260b",
+      "name": "St John Neumann Academy",
+      "reason": "duplicate of St. John Neumann Academy (3c850558-b4a9-4815-ac7c-1e51a83013e2)",
+      "group": "Education",
+      "category": "education",
+      "town": "Blacksburg",
+      "address": "3600 Yellow Sulphur Rd"
+    },
+    {
+      "id": "7cd82729-ba95-4ecb-953d-d4da312f41e1",
+      "name": "St. Luke and Odd Fellows Hall",
+      "reason": "duplicate of St. Luke and Odd Fellows Hall (38feb332-c202-451c-bba5-112efa7197c5)",
+      "group": "Arts & Entertainment",
+      "category": "museum",
+      "town": "Blacksburg",
+      "address": "203 Gilbert St"
+    },
+    {
+      "id": "44c17669-02d1-4378-9984-f9ecf0371268",
+      "name": "Straight Talk",
+      "reason": "duplicate of Straight Talk (fd9ea530-1e74-4626-aab7-c5cea3e6c22a)",
+      "group": "Professional Services",
+      "category": "corporate or business office",
+      "town": "Christiansburg",
+      "address": "2400 N Franklin St"
+    },
+    {
+      "id": "4dace5c8-8bd0-4aae-a9cd-115facef9c38",
+      "name": "The JF Beauty Suite",
+      "reason": "duplicate of The JF Beauty Suite (4b8b0000-5542-4f79-ba49-6a1fa323decd)",
+      "group": "Beauty & Personal Care",
+      "category": "",
+      "town": "Christiansburg",
+      "address": "103 College St NW"
+    },
+    {
+      "id": "2b118f9c-cba5-4ab6-8683-2d80d02183a3",
+      "name": "The Local Jam",
+      "reason": "duplicate of The Local Jam (9812a0a4-8d3c-47bd-907d-d5a80af78a31)",
+      "group": "Arts & Entertainment",
+      "category": "art gallery",
+      "town": "Blacksburg",
+      "address": "206 Draper Rd NW"
+    },
+    {
+      "id": "af9b5be9-ce7b-411c-a528-78be677a50dd",
+      "name": "Ulta Beauty",
+      "reason": "duplicate of Ulta Beauty (e62838a3-0976-4a96-9c25-faa9a0cf0165)",
+      "group": "Beauty & Personal Care",
+      "category": "personal or beauty service",
+      "town": "Christiansburg",
+      "address": "782 New River Road Northwest, Ste 602"
+    },
+    {
+      "id": "3dbe7270-a401-445c-a319-c0f361ecac7c",
+      "name": "Va Tech",
+      "reason": "duplicate of Va Tech (c3791beb-7116-4aa4-ab65-ffae6b4bf30a)",
+      "group": "Education",
+      "category": "specialty school",
+      "town": "Blacksburg",
+      "address": "829 Davis St"
+    },
+    {
+      "id": "f4db0348-ff20-443c-991b-5e47a43d491a",
+      "name": "Victoria Taylor, Licensed Acupuncturist",
+      "reason": "duplicate of Victoria Taylor, Licensed Acupuncturist (d8a63a38-86cf-45e3-8ed8-c71c963fd043)",
+      "group": "Other",
+      "category": "",
+      "town": "Christiansburg",
+      "address": "3143 Yellow Sulphur Rd"
+    },
+    {
+      "id": "81612ac7-da3a-4f21-8919-d028ae3b8abb",
+      "name": "Virginia Polytechnic Institute",
+      "reason": "duplicate of Virginia Polytechnic Institute (848be6b4-c743-4b5e-943e-7465ff2359c6)",
+      "group": "Education",
+      "category": "college university",
+      "town": "Blacksburg",
+      "address": "902 Prices Fork Rd"
+    },
+    {
+      "id": "b560bb02-3820-46e9-b1ae-81097d24122a",
+      "name": "Virginia Tech & State University",
+      "reason": "duplicate of Virginia Tech & State University (ac76817e-afcf-4853-9503-26213035ee90)",
+      "group": "Community & Civic",
+      "category": "community and government",
+      "town": "Blacksburg",
+      "address": "307 Church St SE"
+    },
+    {
+      "id": "f353f8c0-0604-4d04-ab9b-e269e552f0b3",
+      "name": "Virginia Tech Career and Professional Development",
+      "reason": "duplicate of Virginia Tech Career and Professional Development (ae1f4dd8-c0aa-452d-8a27-29f979da4251)",
+      "group": "Professional Services",
+      "category": "professional service",
+      "town": "Blacksburg",
+      "address": "Career Services Building, 870 Washington St SW"
+    },
+    {
+      "id": "56f76389-3740-4462-a919-f70f3f1010c3",
+      "name": "Virginia Tech Department of Agricultural, Leadership, & Community Education",
+      "reason": "duplicate of Virginia Tech Department of Agricultural, Leadership, & Community Education (c02d0a33-b3b6-40b2-8490-7d1b0b4ac62d)",
+      "group": "Education",
+      "category": "college university",
+      "town": "Blacksburg",
+      "address": "Litton Reaves Hall, 175 W Campus Dr"
+    },
+    {
+      "id": "cd192285-b3d8-4068-a14b-88a50d87c9d5",
+      "name": "Virginia Tech University",
+      "reason": "duplicate of Virginia Tech University (98fe5222-9e49-4aad-b507-8966d5240865)",
+      "group": "Education",
+      "category": "college university",
+      "town": "Blacksburg",
+      "address": "216 Prices Fork Rd"
+    },
+    {
+      "id": "a984a35e-c86d-4fdd-b655-2041d4f2ea6d",
+      "name": "Virginia Tech War Memorial",
+      "reason": "duplicate of Virginia Tech War Memorial (9e6fae10-e074-4f94-84ad-e2284f1df5e1)",
+      "group": "Fitness & Recreation",
+      "category": "sport or fitness facility",
+      "town": "Blacksburg",
+      "address": "Virginia Tech, 208 Turner St NW"
+    },
+    {
+      "id": "0ef74f2e-ea63-4fe0-82e4-f511fcb49dcc",
+      "name": "Virginia Varsity Storage",
+      "reason": "duplicate of Virginia Varsity Storage (182ba58d-6a39-412a-bf99-75c72984308f)",
+      "group": "Home & Trades",
+      "category": "storage facility",
+      "town": "Christiansburg",
+      "address": "400 Cambria St NW"
+    },
+    {
+      "id": "507ecf3a-7c0d-4657-ac5f-e0114df5d53e",
+      "name": "Aéroport du Virginia Tech",
+      "reason": "not a business (airport)",
+      "group": "Other",
+      "category": "airport",
+      "town": "Blacksburg",
+      "address": ""
+    },
+    {
+      "id": "e5d944e6-79de-42c7-aae3-d99f2ab094a0",
+      "name": "Virginia Tech Montgomery Executive Airport",
+      "reason": "not a business (airport)",
+      "group": "Other",
+      "category": "airport",
+      "town": "Blacksburg",
+      "address": "1601 Research Center Dr"
+    },
+    {
+      "id": "3959fb19-e8d9-4efb-b681-e9a647b13e71",
+      "name": "Bank of America ATM",
+      "reason": "not a business (atm or kiosk)",
+      "group": "Professional Services",
+      "category": "bank or credit union",
+      "town": "Blacksburg",
+      "address": "205 College Ave"
+    },
+    {
+      "id": "25bab8cb-70da-47f2-8ac0-f4f43944d089",
+      "name": "Bitcoin ATM Christiansburg - Coinhub",
+      "reason": "not a business (atm or kiosk)",
+      "group": "Other",
+      "category": "",
+      "town": "Christiansburg",
+      "address": "1580 N Franklin St Unit 5"
+    },
+    {
+      "id": "82cf1242-c270-443f-9881-e3a7e835cc92",
+      "name": "Bitstop Bitcoin ATM",
+      "reason": "not a business (atm or kiosk)",
+      "group": "Other",
+      "category": "",
+      "town": "Blacksburg",
+      "address": "4351 Prices Fork Road"
+    },
+    {
+      "id": "01980b01-5a94-4a3d-b8ba-ee24300943ac",
+      "name": "Bitstop Bitcoin ATM",
+      "reason": "not a business (atm or kiosk)",
+      "group": "Other",
+      "category": "",
+      "town": "Christiansburg",
+      "address": "2115 Roanoke St"
+    },
+    {
+      "id": "cc8c87c3-c8d3-46dd-9d4e-a558aafda403",
+      "name": "Coinstar Kiosk",
+      "reason": "not a business (atm or kiosk)",
+      "group": "Professional Services",
+      "category": "financial service",
+      "town": "Christiansburg",
+      "address": "555 N Franklin St NE"
+    },
+    {
+      "id": "7faa1883-e174-4bf1-9a61-956f1016a0fb",
+      "name": "Coinstar Kiosk",
+      "reason": "not a business (atm or kiosk)",
+      "group": "Professional Services",
+      "category": "financial service",
+      "town": "Christiansburg",
+      "address": "2400 North Franklin Street"
+    },
+    {
+      "id": "abc20eb6-cacc-43da-85d7-d1cf0a3f2ee4",
+      "name": "Coinstar Kiosk",
+      "reason": "not a business (atm or kiosk)",
+      "group": "Professional Services",
+      "category": "financial service",
+      "town": "Blacksburg",
+      "address": "903 University City Boulevard"
+    },
+    {
+      "id": "ff09f954-94fb-4fae-96af-c2eb6d1b904d",
+      "name": "Coinstar Kiosk - Bitcoin ATM",
+      "reason": "not a business (atm or kiosk)",
+      "group": "Professional Services",
+      "category": "financial service",
+      "town": "Christiansburg",
+      "address": "1530 North Franklin Street"
+    },
+    {
+      "id": "dcfef1a8-964e-4c68-b906-e51f54048eb2",
+      "name": "Coinstar Kiosk - Bitcoin ATM",
+      "reason": "not a business (atm or kiosk)",
+      "group": "Professional Services",
+      "category": "financial service",
+      "town": "Blacksburg",
+      "address": "801 Hethwood Boulevard"
+    },
+    {
+      "id": "75b1d5e4-5cbf-4342-add0-4995d76e15d7",
+      "name": "Coinstar Kiosk - Bitcoin ATM",
+      "reason": "not a business (atm or kiosk)",
+      "group": "Professional Services",
+      "category": "financial service",
+      "town": "Blacksburg",
+      "address": "1322 South Main Street"
+    },
+    {
+      "id": "897fb913-4985-42e2-a797-dea1b5f63eea",
+      "name": "Coinstar Kiosk - Bitcoin ATM",
+      "reason": "not a business (atm or kiosk)",
+      "group": "Professional Services",
+      "category": "financial service",
+      "town": "Blacksburg",
+      "address": "1413 North Main Street"
+    },
+    {
+      "id": "ca1ccf16-b4ca-4584-85f3-45cf3438942b",
+      "name": "Coinstar Kiosk - Bitcoin ATM",
+      "reason": "not a business (atm or kiosk)",
+      "group": "Professional Services",
+      "category": "financial service",
+      "town": "Christiansburg",
+      "address": "1530 Roanoke Street"
+    },
+    {
+      "id": "0d342fb2-50a6-412c-a81f-481994fb7a31",
+      "name": "ecoATM",
+      "reason": "not a business (atm or kiosk)",
+      "group": "Other",
+      "category": "",
+      "town": "Christiansburg",
+      "address": "555 N Franklin St"
+    },
+    {
+      "id": "e0f2f5c5-5495-4339-b2a1-0952c5f23137",
+      "name": "ecoATM",
+      "reason": "not a business (atm or kiosk)",
+      "group": "Other",
+      "category": "",
+      "town": "Christiansburg",
+      "address": "2400 N Franklin St"
+    },
+    {
+      "id": "d2fcea05-f1f1-4f65-b87c-1c0b7887a46b",
+      "name": "ecoATM",
+      "reason": "not a business (atm or kiosk)",
+      "group": "Other",
+      "category": "",
+      "town": "Christiansburg",
+      "address": "782 New River Rd"
+    },
+    {
+      "id": "47aec8f4-0500-4763-93ef-def60e52dc48",
+      "name": "Skyline National Bank ATM",
+      "reason": "not a business (atm or kiosk)",
+      "group": "Professional Services",
+      "category": "bank or credit union",
+      "town": "Blacksburg",
+      "address": "1206 S Main St"
+    },
+    {
+      "id": "8422776a-cac6-4bfe-8d36-a7c559d497c6",
+      "name": "Wells Fargo ATM",
+      "reason": "not a business (atm or kiosk)",
+      "group": "Professional Services",
+      "category": "bank or credit union",
+      "town": "Blacksburg",
+      "address": "1 Squires Student Ctr"
+    },
+    {
+      "id": "eb8d8a32-c7e3-4959-acc7-b2b6d35b70b1",
+      "name": "Andrews Information Systems Building",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "1700 Pratt Dr"
+    },
+    {
+      "id": "ff5f5033-4717-48ac-b9ab-272116ec7ee4",
+      "name": "Architecture Annex",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "140 Otey St NW"
+    },
+    {
+      "id": "53bd4214-6b71-4da7-bcc5-5c225e4e1c84",
+      "name": "Barringer Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "240 Kent St"
+    },
+    {
+      "id": "98ae264a-4fc1-4e6e-8803-59843b9ea752",
+      "name": "Bishop-Favrao Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "1345 Perry St"
+    },
+    {
+      "id": "780d7fa1-6d4c-428b-9e45-63ac9e7c697a",
+      "name": "Burchard Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "1327 Perry St"
+    },
+    {
+      "id": "ff16d49b-b120-46b9-80e0-55d82cb6dc63",
+      "name": "Center For Unit Load Design",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "1650 Research Center Dr"
+    },
+    {
+      "id": "f9f51021-90d6-412d-a2c5-998408db8a58",
+      "name": "Cheatham Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "310 W Campus Dr"
+    },
+    {
+      "id": "a58d2f02-24f0-4683-95e7-532aa065f171",
+      "name": "Cochrane Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "790 Washington St SW"
+    },
+    {
+      "id": "541a05a2-b8a8-4959-9ebc-523726f9e901",
+      "name": "Cochrane Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "790 Washington St SE"
+    },
+    {
+      "id": "222cbf5e-ed84-4661-bb32-d64b945cb77b",
+      "name": "Cowgill Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "1359 Perry St"
+    },
+    {
+      "id": "878cff0c-f2ae-4869-b135-036cb046b473",
+      "name": "Cranwell International Center",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "406 Ingles Ct"
+    },
+    {
+      "id": "a83c88d9-d551-4fe6-8168-46d4c1855917",
+      "name": "Davidson Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "1040 Drillfield Dr"
+    },
+    {
+      "id": "544cd955-97ca-4ffb-9d64-14a292b2adfd",
+      "name": "Derring Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "926 W Campus Dr"
+    },
+    {
+      "id": "d5fd875b-16b7-4d2b-88e8-2495bca78b2f",
+      "name": "Eggleston Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "410-510 Drillfield Dr"
+    },
+    {
+      "id": "23612384-ce29-4d85-bf38-c1d07b8b2e37",
+      "name": "Engel Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "340 W Campus Dr"
+    },
+    {
+      "id": "86203e80-06f8-417a-ad7b-a4c57b275bcf",
+      "name": "G. Burke Johnston Student Center",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "1387 Virginia Tech"
+    },
+    {
+      "id": "3c7db5a3-b5db-4ada-9655-d8d2bd49b9ef",
+      "name": "Goodwin Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "635 Prices Fork Rd"
+    },
+    {
+      "id": "28f46335-99c1-425c-8f55-65320232a21a",
+      "name": "Hahn Hall South Wing",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "800 Virginia Tech"
+    },
+    {
+      "id": "d625e9d0-fe22-4cde-ab1b-7132b198473d",
+      "name": "Hancock Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "490 Old Turner St"
+    },
+    {
+      "id": "573fc6c1-b02a-4857-b8ff-faf7d39c5161",
+      "name": "Health and Safety Building",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "575 Beamer Way"
+    },
+    {
+      "id": "59f743c0-b0c6-406e-ac4c-466003ae7a83",
+      "name": "Henderson Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "210 Virginia Tech"
+    },
+    {
+      "id": "ae18e2ae-02dc-48e6-8e63-707fa265f722",
+      "name": "Henderson Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "210 Virginia St"
+    },
+    {
+      "id": "6a66d1c1-3d6b-4fec-840d-1f0bfc403bfc",
+      "name": "Hillcrest Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "385 W Campus Dr"
+    },
+    {
+      "id": "8c0493a4-7da5-4c21-976f-cfdadcb6741e",
+      "name": "Holden Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "410 Old Turner St"
+    },
+    {
+      "id": "59ddd96f-f829-4656-95d4-5eacec3fe0c1",
+      "name": "Hutcheson Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "250 Drillfield Dr"
+    },
+    {
+      "id": "bea29d1c-05ef-4077-8eb5-86f5389daccc",
+      "name": "Integrated Life Sciences Building",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "1981 Kraft Dr"
+    },
+    {
+      "id": "7f52de2b-d729-4259-a2d9-051db99029c2",
+      "name": "Kelly Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "325 Stanger St"
+    },
+    {
+      "id": "ed4f2265-1e88-47ea-a4a7-c1d9efaaca32",
+      "name": "Kroehling Advanced Materials Foundry",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "145 Inventive Ln"
+    },
+    {
+      "id": "f4bf5b2f-10da-43d9-a701-0eb24812e1ef",
+      "name": "Lane Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "280 Alumni Mall"
+    },
+    {
+      "id": "1f4f7246-6473-4649-b93d-30d4a300e079",
+      "name": "Latham Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "220 Ag Quad Ln"
+    },
+    {
+      "id": "a149d567-0d06-467b-818b-6f22251f5b5c",
+      "name": "Latham Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "220 Virginia St"
+    },
+    {
+      "id": "9daba8f9-f438-467f-bf50-e0e74c26a8ed",
+      "name": "Lavery Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "409 Barger St."
+    },
+    {
+      "id": "776d8ba6-3b1f-41b6-9502-29f2a00053c9",
+      "name": "Lee Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "570 Washington St SW"
+    },
+    {
+      "id": "80a0ea0d-3d52-463c-b934-721304ca5020",
+      "name": "Major Williams Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "220 Stanger St"
+    },
+    {
+      "id": "cd987375-4128-499a-9f37-fa80f4003ef0",
+      "name": "Math Emporium",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "801 University City Blvd"
+    },
+    {
+      "id": "e90691e1-6f7a-4acc-911e-6c3331b0cfee",
+      "name": "McBryde Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "225 Stanger St"
+    },
+    {
+      "id": "1ef92343-86c9-49e5-8249-67846d81784f",
+      "name": "Miles Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "460 Washington St SW"
+    },
+    {
+      "id": "b3aed321-c7fa-4e68-9b97-ee215f63ed23",
+      "name": "New Classroom Building",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": ""
+    },
+    {
+      "id": "727e5db7-dcc6-4188-825e-23f70400830c",
+      "name": "Norris Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "495 Old Turner St"
+    },
+    {
+      "id": "5d6182e1-7057-478b-aadf-919fb824171c",
+      "name": "Pamplin Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "850 Drillfield Dr"
+    },
+    {
+      "id": "06314f10-9828-41ed-8c51-5d08aadf25a1",
+      "name": "Parking Services",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "205 Virginia Tech"
+    },
+    {
+      "id": "4c61ae79-f2aa-4c5c-ad2e-bc9ba027fb4c",
+      "name": "Patton Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "Patton Hall, 750 Drillfield Dr"
+    },
+    {
+      "id": "17bfa485-d4bc-4a3d-9e87-02d8bb8b90aa",
+      "name": "Payne Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "380 Drillfield Dr"
+    },
+    {
+      "id": "e86482b9-8d5b-4a2d-b8d8-b44638b0a112",
+      "name": "Payne Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "380 Drillfield Dr"
+    },
+    {
+      "id": "0a5e1b79-f16d-4b27-ad5c-5cd21d3e6ce3",
+      "name": "Peddrew Yates Residence Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "610 Washington St SE"
+    },
+    {
+      "id": "abca7e75-b5ec-4bc0-ac7b-9e6d8932fb65",
+      "name": "Price Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "170 Virginia Tech"
+    },
+    {
+      "id": "40cb6753-8da3-449c-998d-b07e58a6e46f",
+      "name": "Randolph Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "460 Old Turner St"
+    },
+    {
+      "id": "f8257c28-f03b-45ab-9f99-2f17ca837ee4",
+      "name": "Robert Femoyer Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "280 Stanger St"
+    },
+    {
+      "id": "651278d0-f362-4af5-88a7-780ec8fb6800",
+      "name": "Roy Holden Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "710 Drillfield Dr"
+    },
+    {
+      "id": "858daa98-f316-4e49-ab65-bda111f90e2f",
+      "name": "Sandy Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "210 Drillfield Dr"
+    },
+    {
+      "id": "8aececad-d76b-4aca-9fee-292938f671aa",
+      "name": "Saunders Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "490 W Campus Dr"
+    },
+    {
+      "id": "159953c4-40b0-4d39-9989-f24383307c69",
+      "name": "Seitz Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "Ag-Quad Ln"
+    },
+    {
+      "id": "e5b97cd0-5aa0-4590-a0c1-b095bfa0e904",
+      "name": "Shanks Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "180 Turner St NW"
+    },
+    {
+      "id": "852f01e7-0d85-4b6b-8b08-b9c2e947c3f5",
+      "name": "Smyth Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "Drillfield Drive"
+    },
+    {
+      "id": "a0a7ed46-8920-4809-82d7-1ee659675081",
+      "name": "Southgate Center",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "Southgate Drive"
+    },
+    {
+      "id": "2492543f-cf1f-4477-a740-bbd1c389e7f0",
+      "name": "Squires Student Center",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "290 College Ave"
+    },
+    {
+      "id": "f6248b15-a7c4-465f-aacf-41ac61ddc42a",
+      "name": "Sterrett Facilities Complex",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "Southgate Drive"
+    },
+    {
+      "id": "407d57ff-541f-4a43-906a-65b0bd88b99d",
+      "name": "Student Services Building",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "Washington St."
+    },
+    {
+      "id": "4819be5c-4e70-47b0-9253-595a9ab81b5a",
+      "name": "Surge Space Building",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "435 Turner St NW"
+    },
+    {
+      "id": "d4ca2402-01ea-4331-a1c7-422dd98961b6",
+      "name": "Torgersen Bridge",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "620 Drillfield Dr"
+    },
+    {
+      "id": "e1cbb744-cca4-476c-a649-dbb7d2704d4d",
+      "name": "Turner Place at Lavery Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "409 Barger St"
+    },
+    {
+      "id": "1d2f47d5-63a0-4f13-be3a-22a314d14cf1",
+      "name": "Virginia Bioinformatics Institute",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "1015 Life Science Cir"
+    },
+    {
+      "id": "a450fb29-6ca3-40ee-917e-2d19fddedbcf",
+      "name": "Virginia Tech Durham Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "1145 Perry St"
+    },
+    {
+      "id": "71dc5e82-2f6e-41f2-ae22-decf33c50e23",
+      "name": "Virginia Tech Education Abroad",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "526 Prices Fork Rd"
+    },
+    {
+      "id": "259e51bc-db34-4be3-bb36-97e6fdafbfc9",
+      "name": "Virginia Tech Graduate Life Center",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "155 Otey St NW"
+    },
+    {
+      "id": "206cbeb5-c942-4fd0-a568-13e69c961fe4",
+      "name": "Virginia Tech Language and Culture Institute",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "840 University City Blvd"
+    },
+    {
+      "id": "c36893f5-4a6c-4e30-8d5e-1fe838eaf0cb",
+      "name": "Virginia Tech Office of Diversity and Inclusion",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "300 Turner St NW"
+    },
+    {
+      "id": "645669f2-21fb-4195-a594-9fd22f390b6d",
+      "name": "VTTI",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "3500 Transportation Research Plz"
+    },
+    {
+      "id": "64cf714a-3d85-4aae-8fc1-75edcbe6c290",
+      "name": "Wallace Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": ""
+    },
+    {
+      "id": "b14a3884-bfb9-44d6-b141-4ab56cfee483",
+      "name": "Whittemore Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "1185 Perry St"
+    },
+    {
+      "id": "07ced8aa-a07b-4244-abd1-34d779461137",
+      "name": "Williams Hall",
+      "reason": "not a business (campus building)",
+      "group": "Education",
+      "category": "campus building",
+      "town": "Blacksburg",
+      "address": "890 Drillfield Dr"
+    },
+    {
+      "id": "63a86da8-24fd-417c-84d4-b40dfea82982",
+      "name": "Falling Branch Park & Ride",
+      "reason": "not a business (parking)",
+      "group": "Fitness & Recreation",
+      "category": "parking",
+      "town": "Christiansburg",
+      "address": "Falling Branch Rd."
+    },
+    {
+      "id": "45f08d07-8f84-4920-a5c6-2bb6df6871bf",
+      "name": "Litton Reaves Lot",
+      "reason": "not a business (parking)",
+      "group": "Other",
+      "category": "parking",
+      "town": "Blacksburg",
+      "address": "Life Science Cir"
+    },
+    {
+      "id": "b5e916ee-1267-448d-85d8-32e5dca4e190",
+      "name": "Perry Street Parking Garage",
+      "reason": "not a business (parking)",
+      "group": "Other",
+      "category": "parking",
+      "town": "Blacksburg",
+      "address": "Virginia Tech, 1344 N Main St"
+    },
+    {
+      "id": "9f7e52c7-9c94-4b4e-8698-a5c889b71ab9",
+      "name": "Perry Street Parking Garage",
+      "reason": "not a business (parking)",
+      "group": "Other",
+      "category": "parking",
+      "town": "Blacksburg",
+      "address": "1330 Virginia Tech"
+    },
+    {
+      "id": "bb94bf6c-f141-422e-9f48-1c74e4c85c84",
+      "name": "Perry Street Parking Garage",
+      "reason": "not a business (parking)",
+      "group": "Other",
+      "category": "parking",
+      "town": "Blacksburg",
+      "address": "Virginia Tech, 1344 N Main St"
+    },
+    {
+      "id": "62757f33-c8e7-49ad-9cbe-f38f5965edf5",
+      "name": "Chrisman Mill Railroad Crossing",
+      "reason": "not a business (railroad crossing)",
+      "group": "Other",
+      "category": "travel and transportation",
+      "town": "Christiansburg",
+      "address": ""
+    },
+    {
+      "id": "e74051b3-ebbf-47be-b6ff-0d0906c0ac57",
+      "name": "Cambria Freight Station",
+      "reason": "not a business (train station)",
+      "group": "Other",
+      "category": "train station",
+      "town": "Christiansburg",
+      "address": ""
+    },
+    {
+      "id": "8d724494-0a7a-4723-947f-82489bf8f5be",
+      "name": "Christiansburg station",
+      "reason": "not a business (train station)",
+      "group": "Other",
+      "category": "train station",
+      "town": "Christiansburg",
+      "address": ""
+    }
+  ]
+}

@@ -21,5 +21,5 @@ jobs:
       - name: Generated pages stay in sync
         run: |
           python scripts/pages.py
-          git add -A best blacksburg christiansburg events newsletter sitemap.xml robots.txt 404.html
-          git diff --cached --exit-code -- best blacksburg christiansburg events newsletter sitemap.xml robots.txt 404.html
+          git add -A best blacksburg christiansburg events newsletter add-your-business get-featured sitemap.xml robots.txt 404.html
+          git diff --cached --exit-code -- best blacksburg christiansburg events newsletter add-your-business get-featured sitemap.xml robots.txt 404.html

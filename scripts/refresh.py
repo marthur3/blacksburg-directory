@@ -20,6 +20,7 @@ import urllib.request
 import duckdb
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from cleanup import apply_cleanup  # noqa: E402
 from groups import GROUPS, group_for, is_excluded  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -289,6 +290,7 @@ def main() -> None:
             records[rec["id"]] = rec
     hidden, rules = apply_overrides(records)
     hidden = drop_excluded(records, hidden)
+    apply_cleanup(records)
 
     old = {}
     if OUT.exists():

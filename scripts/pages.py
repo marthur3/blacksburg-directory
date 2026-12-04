@@ -16,14 +16,17 @@ from collections import Counter
 from urllib.parse import quote
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from cleanup import load_removed  # noqa: E402
 from groups import GROUPS, is_excluded  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "config.json"
 BIZ_PATH = ROOT / "data" / "businesses.json"
 EVENTS_PATH = ROOT / "events.json"
+FEATURED_PATH = ROOT / "data" / "featured.json"
 
 FEATURED_SKIP = {"joesdiner"}
+FEATURED_CAP = 2
 BANNED = re.compile(r"\bfree\b|2080loyalty|boomerangme|\brichie\b|passkit", re.I)
 ALWAYS_KINDS = {"coffee-shops", "restaurants"}
 MIN_KIND = 4
@@ -49,7 +52,8 @@ KINDS = [
 ]
 
 TOWNS = ["Blacksburg", "Christiansburg"]
-GENERATED_DIRS = ("best", "blacksburg", "christiansburg", "events", "newsletter")
+GENERATED_DIRS = ("best", "blacksburg", "christiansburg", "events", "newsletter",
+                  "add-your-business", "get-featured")
 
 
 def slug(s: str) -> str:
@@ -146,6 +150,67 @@ def pretty_phone(p: str) -> str:
     return p
 
 
+def featured_cap_violations(rows: list[dict], cap: int | None = None) -> dict[str, int]:
+    """Categories that exceed the paid featured cap. Empty means the file is valid."""
+    cap = FEATURED_CAP if cap is None else cap
+    counts = Counter((r.get("category") or "").strip().lower() for r in rows)
+    return {c: n for c, n in counts.items() if c and n > cap}
+
+
+def allowed_photo(src: str) -> str:
+    """Business-supplied paths only. No stock, AI, or decorative placeholders."""
+    src = (src or "").strip()
+    if src.startswith("https://") or src.startswith("http://"):
+        return src
+    if src.startswith("data/featured/"):
+        return src
+    return ""
+
+
+def load_paid_featured(cfg: dict, businesses: list[dict]) -> list[dict]:
+    if not FEATURED_PATH.exists():
+        return []
+    doc = json.loads(FEATURED_PATH.read_text(encoding="utf-8"))
+    by_id = {b["id"]: b for b in businesses}
+    out = []
+    for row in doc.get("featured") or []:
+        rid = row.get("id") or ""
+        listing = by_id.get(rid)
+        if not listing or is_excluded(cfg, listing):
+            continue
+        cat = (row.get("category") or listing.get("category") or "").strip().lower()
+        out.append({
+            "id": rid,
+            "category": cat,
+            "photo": allowed_photo(row.get("photo") or ""),
+            "hours": row.get("hours") or "",
+            "deal": row.get("deal") or "",
+            "quote_email": row.get("quote_email") or "",
+            "listing": listing,
+        })
+    over = featured_cap_violations(out)
+    if over:
+        bits = ", ".join(f"{c} ({n})" for c, n in sorted(over.items()))
+        raise SystemExit(f"featured.json has more than {FEATURED_CAP} spots per category: {bits}")
+    return out
+
+
+def paid_featured_in(rows: list[dict], featured: list[dict], cap: int | None = None) -> list[dict]:
+    cap = FEATURED_CAP if cap is None else cap
+    ids = {b.get("id") for b in rows}
+    return [f for f in featured if f.get("id") in ids][:cap]
+
+
+def contact_email(cfg: dict) -> str:
+    return cfg.get("add_business_email") or "blacksburgconnect@gmail.com"
+
+
+def add_business_action(cfg: dict) -> str:
+    if cfg.get("add_business_url"):
+        return str(cfg["add_business_url"])
+    return f"mailto:{contact_email(cfg)}"
+
+
 def featured_listings(rows: list[dict], limit: int = 4) -> list[dict]:
     """A short 'on the radar' set. Not a ranking. Never includes skipped names."""
     counts = Counter(norm_name(b.get("name") or "") for b in rows)
@@ -192,8 +257,17 @@ def without_excluded(cfg: dict, rows: list[dict]) -> list[dict]:
     return [b for b in rows if not is_excluded(cfg, b)]
 
 
+def without_removed(rows: list[dict], removed_ids: set[str] | None = None) -> list[dict]:
+    ids = removed_ids if removed_ids is not None else {r["id"] for r in load_removed() if r.get("id")}
+    return [b for b in rows if b.get("id") not in ids]
+
+
 def rel(depth: int, path: str) -> str:
     return ("../" * depth) + path.lstrip("/")
+
+
+def newsletter_href(cfg: dict, depth: int) -> str:
+    return cfg.get("newsletter_url") or rel(depth, "newsletter/")
 
 
 def nav_html(cfg: dict, depth: int, current: str) -> str:
@@ -202,7 +276,9 @@ def nav_html(cfg: dict, depth: int, current: str) -> str:
         ("directory", "Directory", rel(depth, "index.html")),
         ("events", "Events", rel(depth, "events/")),
         ("guides", "Guides", rel(depth, "best/")),
-        ("newsletter", "Newsletter", rel(depth, "newsletter/")),
+        ("add", "Add your business", rel(depth, "add-your-business/")),
+        ("featured", "Get featured", rel(depth, "get-featured/")),
+        ("newsletter", "Newsletter", newsletter_href(cfg, depth)),
     ]
     links = []
     for key, label, href in items:
@@ -318,7 +394,7 @@ def jsonld_script(blocks: list[dict]) -> str:
     return f'<script type="application/ld+json">{blob}</script>'
 
 
-def place_card(b: dict, depth: int, heading: str = "h3") -> str:
+def place_card(b: dict, depth: int, heading: str = "h3", featured: dict | None = None) -> str:
     where = ", ".join(x for x in (b.get("address"), b.get("town")) if x)
     cat = (b.get("category") or b.get("group") or "").capitalize() if b.get("category") else (b.get("group") or "")
     href = rel(depth, f"index.html?id={quote(b.get('id') or '')}")
@@ -326,10 +402,43 @@ def place_card(b: dict, depth: int, heading: str = "h3") -> str:
     if b.get("phone"):
         extra.append(pretty_phone(b["phone"]))
     bits = " · ".join(x for x in (cat, where, *extra) if x)
+    if featured:
+        return featured_card(b, featured, depth, heading, bits, href)
     return f'''<a class="place-card" href="{esc(href)}">
   <{heading}>{esc(b.get("name"))}</{heading}>
   <p>{esc(bits)}</p>
 </a>'''
+
+
+def featured_card(b: dict, feat: dict, depth: int, heading: str, bits: str, href: str) -> str:
+    src = allowed_photo(feat.get("photo") or "")
+    photo = f'<img class="feat-photo" src="{esc(src)}" alt="">' if src else ""
+    extras = []
+    if feat.get("hours"):
+        extras.append(f"<p>Hours: {esc(feat['hours'])}</p>")
+    if feat.get("deal"):
+        extras.append(f"<p>{esc(feat['deal'])}</p>")
+    quote_html = ""
+    email = feat.get("quote_email") or ""
+    if email:
+        quote_html = (f'<p><a class="btn" href="mailto:{esc(email)}?subject='
+                      f'{quote("Quote request")}">Request a quote</a></p>')
+    return f'''<article class="place-card featured">
+  {photo}
+  <{heading}><a href="{esc(href)}">{esc(b.get("name"))}</a>
+    <span class="badge">Featured in Blacksburg Connect</span></{heading}>
+  <p>{esc(bits)}</p>
+  {"".join(extras)}
+  {quote_html}
+</article>'''
+
+
+def featured_section(spots: list[dict], depth: int) -> str:
+    if not spots:
+        return ""
+    cards = "\n".join(place_card(f["listing"], depth, featured=f) for f in spots)
+    return (f'<section class="spotlight featured-spots"><h2>Featured in Blacksburg Connect</h2>\n'
+            f'<div class="grid">{cards}</div></section>')
 
 
 def listing_section(title: str, rows: list[dict], depth: int, cls: str = "place-list") -> str:
@@ -659,6 +768,7 @@ def build_events(cfg: dict, events_doc: dict, businesses: list[dict], written: s
     <p><button class="btn primary" type="submit">Send</button></p>
   </form>
     <p class="meta">This opens a GitHub issue or an email, depending on how config.json is set.</p>
+  {newsletter_cta(cfg, depth)}
 </main>
 <script>
 (function () {{
@@ -718,32 +828,42 @@ def kind_group(kind: dict) -> str:
     return mapping.get(kind["slug"], "")
 
 
+def list_cta(depth: int) -> str:
+    return (f'<p class="meta"><a href="{esc(rel(depth, "add-your-business/"))}">Add your business</a>'
+            f' · <a href="{esc(rel(depth, "get-featured/"))}">Get featured</a></p>')
+
+
 def build_kind_and_best(cfg: dict, businesses: list[dict], written: set[pathlib.Path],
-                        kind_pages) -> None:
+                        kind_pages, paid_featured: list[dict] | None = None) -> None:
+    paid_featured = paid_featured or []
     kind_index = {(t, k["slug"]) for t, k, _ in kind_pages}
     for town, kind, rows in kind_pages:
         group = kind_group(kind)
         n = len(rows)
         label = kind["label"]
+        spots = paid_featured_in(rows, paid_featured)
+        feat_ids = {f["id"] for f in spots}
         # Town kind page
         depth = 2
         path = town_kind_path(town, kind["slug"])
-        spotlight = featured_listings(rows)
+        spotlight = [b for b in featured_listings(rows) if b.get("id") not in feat_ids]
         spot_html = ""
         if spotlight:
             cards = "\n".join(place_card(b, depth) for b in spotlight)
             spot_html = f'<section class="spotlight"><h2>On the radar</h2>\n<div class="grid">{cards}</div></section>'
-        rest = [b for b in rows if b not in spotlight]
+        rest = [b for b in rows if b.get("id") not in feat_ids and b not in spotlight]
         body = f'''<main class="wrap">
   <header class="page-head">
     {crumbs_html([("Home", rel(depth, "index.html")), (town, rel(depth, slug(town) + "/")), (label.capitalize(), "")])}
     <h1>{esc(label.capitalize())} in {esc(town)}</h1>
     <p class="lede">{esc(lead_kind(label, town, n))}</p>
     <p class="meta">{n} listings · <a href="{esc(map_href(depth, group=group, category=kind_map_category(kind), town=town))}">Open on the map</a></p>
+    {list_cta(depth)}
   </header>
   {newsletter_cta(cfg, depth)}
+  {featured_section(spots, depth)}
   {spot_html}
-  {listing_section("All listings", rest or rows, depth)}
+  {listing_section("All listings", rest or [b for b in rows if b.get("id") not in feat_ids], depth)}
   {related_html("Also nearby", related_for_kind(town, kind, kind_index, group))}
 </main>'''
         title = f"{label.capitalize()} in {town}, VA | {site_name(cfg)}"
@@ -779,10 +899,12 @@ def build_kind_and_best(cfg: dict, businesses: list[dict], written: set[pathlib.
     <h1>{esc(label.capitalize())} in {esc(town)}</h1>
     <p class="lede">{esc(intro)}</p>
     <p class="meta">{n} listings · <a href="{esc(rel(depth, path))}">Complete list</a> · <a href="{esc(map_href(depth, group=group, category=kind_map_category(kind), town=town))}">Map</a></p>
+    {list_cta(depth)}
   </header>
   {newsletter_cta(cfg, depth)}
+  {featured_section(spots, depth)}
   {spot_html}
-  {listing_section("The rest of the list", rest or rows, depth)}
+  {listing_section("The rest of the list", rest or [b for b in rows if b.get("id") not in feat_ids], depth)}
   {related_html("Keep looking", related)}
 </main>'''
         title = f"{label.capitalize()} in {town}, a local guide | {site_name(cfg)}"
@@ -809,7 +931,8 @@ def build_groups_and_hoods(cfg: dict, written: set[pathlib.Path], group_pages, h
     <p class="lede">{esc(lead_group(group, town, n))}</p>
     <p class="meta">{n} listings · <a href="{esc(map_href(depth, group=group, town=town))}">Open on the map</a></p>
   </header>
-  {newsletter_cta(cfg, depth)}
+    {newsletter_cta(cfg, depth)}
+  {list_cta(depth)}
   {listing_section("All listings", rows, depth)}
   {related_html("Also", [
       (f"{town} hub", rel(2, slug(town) + "/")),
@@ -838,7 +961,8 @@ def build_groups_and_hoods(cfg: dict, written: set[pathlib.Path], group_pages, h
     <p class="lede">{esc(lead_hood(hood, town, n))}</p>
     <p class="meta">{n} listings</p>
   </header>
-  {newsletter_cta(cfg, depth)}
+    {newsletter_cta(cfg, depth)}
+  {list_cta(depth)}
   {listing_section("Places in this pocket of town", rows, depth)}
   {related_html("Also", [
       (f"{town} hub", rel(2, slug(town) + "/")),
@@ -885,7 +1009,8 @@ def build_hubs(cfg: dict, businesses: list[dict], written: set[pathlib.Path],
     <h1>{esc(town)}</h1>
     <p class="lede">{n} listings in {esc(town)}, grouped for search and for people who want a page, not only a map.</p>
   </header>
-  {newsletter_cta(cfg, depth)}
+    {newsletter_cta(cfg, depth)}
+  {list_cta(depth)}
   <h2>By kind</h2>
   <div class="guide-index">{kind_links}</div>
   <h2>By directory group</h2>
@@ -912,7 +1037,8 @@ def build_hubs(cfg: dict, businesses: list[dict], written: set[pathlib.Path],
     <h1>Local guides</h1>
     <p class="lede">Pages for the searches people actually type. Each one is built from the directory, then points back to the map and the calendar.</p>
   </header>
-  {newsletter_cta(cfg, depth)}
+    {newsletter_cta(cfg, depth)}
+  {list_cta(depth)}
   <div class="guide-index">{"".join(links)}</div>
   <p><a href="{esc(rel(depth, "blacksburg/"))}">Blacksburg hub</a> · <a href="{esc(rel(depth, "christiansburg/"))}">Christiansburg hub</a></p>
 </main>'''
@@ -960,6 +1086,85 @@ def build_hubs(cfg: dict, businesses: list[dict], written: set[pathlib.Path],
                  description="That page is not on Blacksburg Connect.",
                  canonical=abs_url(cfg, "404.html"), depth=depth, current="", body=body)
     write_page(written, ROOT / "404.html", page)
+
+
+def build_listing_forms(cfg: dict, written: set[pathlib.Path]) -> None:
+    depth = 1
+    dest = add_business_action(cfg)
+    dest_js = json.dumps(dest)
+    groups = "".join(f"<option>{esc(g)}</option>" for g in GROUPS)
+    body = f'''<main class="wrap">
+  <header class="page-head">
+    {crumbs_html([("Home", rel(depth, "index.html")), ("Add your business", "")])}
+    <h1>Add your business</h1>
+    <p class="lede">Get listed in the Blacksburg Connect directory. Name, address, and phone go on the map, sorted A to Z in your category. A person reviews each submission before it appears.</p>
+  </header>
+  <form class="stack" id="add-business-form">
+    <label>Business name <input name="name" required maxlength="120"></label>
+    <label>Address <input name="address" required maxlength="200"></label>
+    <label>Phone <input name="phone" maxlength="40"></label>
+    <label>Website <input name="website" type="url" placeholder="https://" maxlength="200"></label>
+    <label>Category
+      <select name="category" required>
+        <option value="">Choose a category</option>
+        {groups}
+      </select>
+    </label>
+    <label>Contact email <input name="email" type="email" required maxlength="120"></label>
+    <p><button class="btn primary" type="submit">Get listed</button></p>
+  </form>
+  <p class="meta">A person reviews each submission. It is sent to <a href="mailto:{esc(contact_email(cfg))}">{esc(contact_email(cfg))}</a>.</p>
+  {newsletter_cta(cfg, depth)}
+</main>
+<script>
+(function () {{
+  const dest = {dest_js};
+  const form = document.getElementById("add-business-form");
+  form.addEventListener("submit", function (e) {{
+    if (dest.indexOf("http") === 0) {{
+      form.action = dest;
+      form.method = "POST";
+      return;
+    }}
+    e.preventDefault();
+    const fd = new FormData(form);
+    const lines = [];
+    fd.forEach((v, k) => {{ if (v) lines.push(k + ": " + v); }});
+    const title = "Add your business: " + (fd.get("name") || "");
+    const body = lines.join("\\n");
+    const base = dest.split("?")[0];
+    location.href = base + "?subject=" + encodeURIComponent(title) + "&body=" + encodeURIComponent(body);
+  }});
+}})();
+</script>'''
+    page = shell(cfg, title=f"Add your business | {site_name(cfg)}",
+                 description="Get listed in the Blacksburg Connect directory. Send your name, address, phone, website, and category.",
+                 canonical=abs_url(cfg, "add-your-business/"), depth=depth, current="add", body=body,
+                 jsonld=[breadcrumb_ld(cfg, [("Home", "index.html"), ("Add your business", "add-your-business/")])])
+    write_page(written, ROOT / "add-your-business" / "index.html", page)
+
+    email = contact_email(cfg)
+    body = f'''<main class="wrap">
+  <header class="page-head">
+    {crumbs_html([("Home", rel(depth, "index.html")), ("Get featured", "")])}
+    <h1>Get featured</h1>
+    <p class="lede">A featured spot sits at the top of its category, above the A to Z list, with a Featured in Blacksburg Connect badge. Optional extras: photos you supply, hours, a current deal, and a Request a quote button.</p>
+  </header>
+  <ul>
+    <li>$79 a month</li>
+    <li>Six-month minimum</li>
+    <li>Two spots per category</li>
+  </ul>
+  <p>Photos must come from the business. We do not use stock images or generated images.</p>
+  <p>Write <a href="mailto:{esc(email)}">{esc(email)}</a> to request a spot. There are no featured businesses until a client is in.</p>
+  <p class="meta"><a href="{esc(rel(depth, "add-your-business/"))}">Add your business</a> to the A to Z list first, or at the same time.</p>
+  {newsletter_cta(cfg, depth)}
+</main>'''
+    page = shell(cfg, title=f"Get featured | {site_name(cfg)}",
+                 description="Featured listings in Blacksburg Connect. $79 a month, six-month minimum, two spots per category.",
+                 canonical=abs_url(cfg, "get-featured/"), depth=depth, current="featured", body=body,
+                 jsonld=[breadcrumb_ld(cfg, [("Home", "index.html"), ("Get featured", "get-featured/")])])
+    write_page(written, ROOT / "get-featured" / "index.html", page)
 
 
 def build_sitemap(cfg: dict, written: set[pathlib.Path], extra_paths: list[str]) -> None:
@@ -1014,7 +1219,7 @@ def sweep_stale(written: set[pathlib.Path]) -> None:
 
 def build() -> list[str]:
     cfg, biz_doc, events_doc = load()
-    businesses = without_excluded(cfg, biz_doc.get("businesses") or [])
+    businesses = without_removed(without_excluded(cfg, biz_doc.get("businesses") or []))
     events_doc = {
         **events_doc,
         "events": [
@@ -1022,14 +1227,16 @@ def build() -> list[str]:
             if not is_excluded(cfg, {"id": ev.get("listing_id") or "", "name": ev.get("venue") or ev.get("title") or ""})
         ],
     }
+    paid = load_paid_featured(cfg, businesses)
     written: set[pathlib.Path] = set()
     kind_pages = collect_kind_pages(businesses)
     group_pages = collect_group_pages(businesses)
     hood_pages = collect_hood_pages(businesses)
     build_events(cfg, events_doc, businesses, written)
-    build_kind_and_best(cfg, businesses, written, kind_pages)
+    build_kind_and_best(cfg, businesses, written, kind_pages, paid)
     build_groups_and_hoods(cfg, written, group_pages, hood_pages)
     build_hubs(cfg, businesses, written, kind_pages, group_pages, hood_pages)
+    build_listing_forms(cfg, written)
     build_sitemap(cfg, written, [])
     sweep_stale(written)
     paths = sorted(str(p.relative_to(ROOT)) for p in written)

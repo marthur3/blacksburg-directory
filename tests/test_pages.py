@@ -9,9 +9,9 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from pages import (  # noqa: E402
-    BANNED, FEATURED_SKIP, KINDS, build, collect_hood_pages, collect_kind_pages,
-    event_submit_url, featured_listings, format_when, include_kind,
-    neighborhood_for, norm_name,
+    BANNED, FEATURED_CAP, FEATURED_SKIP, KINDS, add_business_action, build,
+    collect_hood_pages, collect_kind_pages, event_submit_url, featured_cap_violations,
+    featured_listings, format_when, include_kind, neighborhood_for, norm_name,
 )
 
 
@@ -83,6 +83,8 @@ def test_build_writes_required_routes():
         "blacksburg/index.html",
         "christiansburg/index.html",
         "newsletter/index.html",
+        "add-your-business/index.html",
+        "get-featured/index.html",
         "sitemap.xml",
         "robots.txt",
         "404.html",
@@ -168,7 +170,83 @@ def test_index_nav_points_at_new_routes():
     src = (ROOT / "index.html").read_text(encoding="utf-8")
     assert 'href="events/"' in src
     assert 'href="best/"' in src
-    assert 'href="newsletter/"' in src
+    assert 'href="add-your-business/"' in src
+    assert 'href="get-featured/"' in src
+    assert "blacksburgconnect.com" in src
+    assert "?id=" in src
+    assert "data/removed.json" in src
+    assert "data/featured.json" in src
+
+
+def test_featured_cap_two_per_category():
+    ok = [
+        {"id": "1", "category": "coffee shop"},
+        {"id": "2", "category": "coffee shop"},
+        {"id": "3", "category": "restaurant"},
+        {"id": "4", "category": "restaurant"},
+    ]
+    assert FEATURED_CAP == 2
+    assert featured_cap_violations(ok) == {}
+    over = ok + [{"id": "5", "category": "coffee shop"}]
+    assert featured_cap_violations(over)["coffee shop"] == 3
+
+
+def test_featured_file_starts_empty():
+    doc = json.loads((ROOT / "data" / "featured.json").read_text(encoding="utf-8"))
+    assert doc.get("featured") == []
+    coffee = (ROOT / "best" / "coffee-shops-blacksburg" / "index.html").read_text(encoding="utf-8")
+    assert "Featured in Blacksburg Connect" not in coffee
+
+
+def test_add_business_mailto_fallback():
+    cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+    assert cfg.get("add_business_url") in ("", None)
+    assert add_business_action(cfg).startswith("mailto:blacksburgconnect@gmail.com")
+    html = (ROOT / "add-your-business" / "index.html").read_text(encoding="utf-8")
+    assert "Get listed" in html
+    assert "Add your business" in html
+    feat = (ROOT / "get-featured" / "index.html").read_text(encoding="utf-8")
+    assert "$79" in feat
+    assert "six-month" in feat.lower() or "Six-month" in feat
+    assert "two spots per category" in feat.lower()
+    assert "blacksburgconnect@gmail.com" in feat
+
+
+def test_no_free_in_rendered_output():
+    pages = [
+        ROOT / "index.html",
+        ROOT / "add-your-business" / "index.html",
+        ROOT / "get-featured" / "index.html",
+        ROOT / "newsletter" / "index.html",
+        ROOT / "best" / "coffee-shops-blacksburg" / "index.html",
+        ROOT / "events" / "index.html",
+        ROOT / "blacksburg" / "index.html",
+    ]
+    for path in pages:
+        text = path.read_text(encoding="utf-8")
+        chrome = re.sub(r'<a class="place-card".*?</a>', "", text, flags=re.S)
+        chrome = re.sub(r"<script.*?</script>", "", chrome, flags=re.S)
+        assert not BANNED.search(chrome), f"{path} has banned copy"
+        low = text.lower()
+        for word in ("boomerangme", "passkit", "2080loyalty"):
+            assert word not in low, path
+        assert not re.search(r"\brichie\b", low), path
+
+
+def test_removed_listings_logged_and_absent():
+    from cleanup import load_removed, reason_bucket
+    biz = json.loads((ROOT / "data" / "businesses.json").read_text(encoding="utf-8"))
+    live = {b["id"] for b in biz["businesses"]}
+    removed = load_removed()
+    assert removed, "cleanup should log removals"
+    for row in removed:
+        assert row["id"] and row["name"] and row["reason"]
+        assert row["id"] not in live
+    # Campus buildings are junk, not live listings.
+    assert not any((b.get("category") or "") == "campus building" for b in biz["businesses"])
+    buckets = {reason_bucket(r["reason"]) for r in removed}
+    assert "duplicate" in buckets
+    assert any(b.startswith("not a business") for b in buckets)
 
 
 JOE_ID = "503dc8cb-13f9-4b0a-a2ed-65e8d9e7aefe"
@@ -184,7 +262,8 @@ def test_joes_diner_absent_from_site():
     for ev in json.loads((ROOT / "events.json").read_text(encoding="utf-8")).get("events") or []:
         assert ev.get("listing_id") != JOE_ID
         assert norm_name(ev.get("venue") or "") != "joesdiner"
-    roots = [ROOT / "best", ROOT / "blacksburg", ROOT / "christiansburg", ROOT / "events", ROOT / "newsletter"]
+    roots = [ROOT / "best", ROOT / "blacksburg", ROOT / "christiansburg", ROOT / "events",
+             ROOT / "newsletter", ROOT / "add-your-business", ROOT / "get-featured"]
     files = [ROOT / "sitemap.xml", ROOT / "index.html"]
     for folder in roots:
         files.extend(folder.rglob("*.html"))
@@ -201,7 +280,9 @@ if __name__ == "__main__":
         test_always_kinds_even_when_small, test_build_writes_required_routes,
         test_copy_rules_and_jsonld, test_example_events_are_marked,
         test_kind_pages_use_real_counts, test_index_nav_points_at_new_routes,
-        test_joes_diner_absent_from_site,
+        test_featured_cap_two_per_category, test_featured_file_starts_empty,
+        test_add_business_mailto_fallback, test_no_free_in_rendered_output,
+        test_removed_listings_logged_and_absent, test_joes_diner_absent_from_site,
     ]
     for fn in tests:
         fn()
