@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-04T18:25:16+00:00",
-  "listed": 4728,
+  "generated": "2026-12-04T18:26:37+00:00",
+  "listed": 4722,
   "blocker_count": 0,
-  "warning_count": 337,
+  "warning_count": 319,
   "counts": {
     "block": {},
     "warn": {
@@ -10,15 +10,11 @@
       "missing-address": 91,
       "coord-town-mismatch": 15,
       "manual-add": 5,
-      "unconfirmed-closed": 5,
       "missing-town": 2,
       "unconfirmed-duplicate": 1,
-      "malformed-phone": 2,
-      "garbled-name": 1,
+      "malformed-phone": 1,
       "duplicate-phone-same-name": 73,
-      "near-duplicate": 18,
-      "website-blocked": 7,
-      "broken-website": 4
+      "near-duplicate": 18
     }
   },
   "blockers": [],
@@ -174,26 +170,6 @@
       "address": ""
     },
     {
-      "check": "unconfirmed-closed",
-      "severity": "warn",
-      "id": "609fe9df-6bb0-4b2d-af97-942faacfd691",
-      "name": "Bits and Pieces Music Barn",
-      "detail": "flagged Closed? in overrides; still live until hidden",
-      "town": "Blacksburg",
-      "category": "music venue",
-      "address": "135 Catnip Ln"
-    },
-    {
-      "check": "unconfirmed-closed",
-      "severity": "warn",
-      "id": "f6658171-df3e-464e-985e-01f8e2018183",
-      "name": "Blacksburg Children's Museum",
-      "detail": "flagged Closed? in overrides; still live until hidden",
-      "town": "Blacksburg",
-      "category": "museum",
-      "address": "1470 S Main St Ste 106"
-    },
-    {
       "check": "missing-address",
       "severity": "warn",
       "id": "cec5fcb4-650d-4a4d-a5c7-c9046c4154ed",
@@ -254,26 +230,6 @@
       "address": "900 Lusters Gate Rd"
     },
     {
-      "check": "unconfirmed-closed",
-      "severity": "warn",
-      "id": "4c1af2a3-9640-470c-a1fc-e8387d1e257d",
-      "name": "Clay Corner Inn Blacksburg",
-      "detail": "flagged Closed? in overrides; still live until hidden",
-      "town": "Blacksburg",
-      "category": "event venue",
-      "address": "401 Clay St SW"
-    },
-    {
-      "check": "unconfirmed-closed",
-      "severity": "warn",
-      "id": "e472f40f-4f4e-4ca9-81eb-65c9750b23e3",
-      "name": "Club De Bangkok",
-      "detail": "flagged Closed? in overrides; still live until hidden",
-      "town": "Blacksburg",
-      "category": "arts and entertainment",
-      "address": "104 Jackson St NE"
-    },
-    {
       "check": "coord-town-mismatch",
       "severity": "warn",
       "id": "8b965a10-7ed7-4298-af64-aeed996700e9",
@@ -312,16 +268,6 @@
       "town": "Christiansburg",
       "category": "gas station",
       "address": "900 Lusters Gate Rd"
-    },
-    {
-      "check": "unconfirmed-closed",
-      "severity": "warn",
-      "id": "75ba1303-1766-4f66-95a8-c2b92ef13f5f",
-      "name": "Grand Ole Garage",
-      "detail": "flagged Closed? in overrides; still live until hidden",
-      "town": "Christiansburg",
-      "category": "music venue",
-      "address": "1575 Depot St NE"
     },
     {
       "check": "coord-town-mismatch",
@@ -392,26 +338,6 @@
       "town": "Blacksburg",
       "category": "restaurant",
       "address": "610 N Main St"
-    },
-    {
-      "check": "garbled-name",
-      "severity": "warn",
-      "id": "670de97b-a6d4-4324-aab0-35edb31af35f",
-      "name": "smart Start Blcksbrgva",
-      "detail": "low-vowel token 'Blcksbrgva'",
-      "town": "Christiansburg",
-      "category": "vehicle parts store",
-      "address": "175 Independence Blvd"
-    },
-    {
-      "check": "malformed-phone",
-      "severity": "warn",
-      "id": "670de97b-a6d4-4324-aab0-35edb31af35f",
-      "name": "smart Start Blcksbrgva",
-      "detail": "phone '+108008803394' is not a 10-digit US number",
-      "town": "Christiansburg",
-      "category": "vehicle parts store",
-      "address": "175 Independence Blvd"
     },
     {
       "check": "manual-add",
@@ -582,116 +508,6 @@
       "town": "Radford",
       "category": "food and beverage store",
       "address": "1200 Tyler Ave"
-    },
-    {
-      "check": "website-blocked",
-      "severity": "warn",
-      "id": "800e5417-aa43-42c0-868e-ff144e45e3e6",
-      "name": "Tru by Hilton Radford",
-      "detail": "https://www.hilton.com/en/hotels/roarvru-tru-radford/?SEO_id=GMB-AMER-RU-ROARVRU&y_source=1_MTYwNjA1MjItNzE1LWxvY2F0aW9uLndlYnNpdGU%3D returned 403 (may still work in a browser)",
-      "town": "Christiansburg",
-      "category": "hotel",
-      "address": "2300 Tyler Rd"
-    },
-    {
-      "check": "website-blocked",
-      "severity": "warn",
-      "id": "2aeac0d0-184b-4631-801f-7d4c3187b11b",
-      "name": "Applebee's",
-      "detail": "http://www.applebees.com/ returned 403 (may still work in a browser)",
-      "town": "Christiansburg",
-      "category": "bar",
-      "address": "2790 Market St"
-    },
-    {
-      "check": "broken-website",
-      "severity": "warn",
-      "id": "f438d691-1cff-4a96-ac4d-193a7a165c29",
-      "name": "Drive Away Cars",
-      "detail": "http://www.driveawaycars.net → 0 <urlopen error [Errno -2] Name or service not known>",
-      "town": "Christiansburg",
-      "category": "auto dealer",
-      "address": "3395 N Franklin St"
-    },
-    {
-      "check": "broken-website",
-      "severity": "warn",
-      "id": "4fbe9668-8539-4089-8c65-31c390161fc9",
-      "name": "Main Street Inn",
-      "detail": "http://www.mainstreetinnblacksburg.com/ → 404 Not Found",
-      "town": "Blacksburg",
-      "category": "inn",
-      "address": "205 S Main St"
-    },
-    {
-      "check": "website-blocked",
-      "severity": "warn",
-      "id": "d301c23e-db6a-418d-b727-dfa498f0853e",
-      "name": "T-Mobile",
-      "detail": "https://www.t-mobile.com/stores/bd/t-mobile-radford-va-24141-5rsq?utm_source=facebook&utm_medium=lastmile&utm_campaign=5RSQ returned 403 (may still work in a browser)",
-      "town": "Radford",
-      "category": "electronics store",
-      "address": "7391 Peppers Ferry Blvd Spc 7"
-    },
-    {
-      "check": "website-blocked",
-      "severity": "warn",
-      "id": "d4d473e3-312b-40a7-8a70-74ff2150cc2d",
-      "name": "Tienda Latina Emily",
-      "detail": "https://tienda-latina-emily-va-1.hub.biz/ returned 403 (may still work in a browser)",
-      "town": "Christiansburg",
-      "category": "food and beverage store",
-      "address": "510 Peppers Ferry Rd NW"
-    },
-    {
-      "check": "website-blocked",
-      "severity": "warn",
-      "id": "885e20fa-fb9b-40b2-8c9c-69e097766917",
-      "name": "Longshop McCoy Fire & Rescue",
-      "detail": "http://www.lsmfr.org/ returned 403 (may still work in a browser)",
-      "town": "Blacksburg",
-      "category": "fire station",
-      "address": "5770 McCoy Rd"
-    },
-    {
-      "check": "broken-website",
-      "severity": "warn",
-      "id": "cbec9afc-dcaf-4990-ab2c-ffc741eb4de9",
-      "name": "Cafe De Bangkok",
-      "detail": "http://www.blacksburgthai.com → 0 <urlopen error [Errno -2] Name or service not known>",
-      "town": "Blacksburg",
-      "category": "restaurant",
-      "address": "104 Jackson St NE"
-    },
-    {
-      "check": "broken-website",
-      "severity": "warn",
-      "id": "5f59362a-9761-4a5a-bb99-1d0e0f65239c",
-      "name": "Peacework",
-      "detail": "https://www.peacework.org → 0 The read operation timed out",
-      "town": "Blacksburg",
-      "category": "civic organization",
-      "address": "620 N Main St  Ste 306"
-    },
-    {
-      "check": "website-blocked",
-      "severity": "warn",
-      "id": "e07243db-ec2a-4d64-96f0-24f039bd2510",
-      "name": "Rudasill's Garage",
-      "detail": "http://www.napaautocare.com returned 403 (may still work in a browser)",
-      "town": "Blacksburg",
-      "category": "automotive service",
-      "address": "2884 Old Fort Rd"
-    },
-    {
-      "check": "website-blocked",
-      "severity": "warn",
-      "id": "8d2a2738-4cdd-4823-8b46-03d3bd56d41c",
-      "name": "Carilion Clinic Cardiology - Christiansburg",
-      "detail": "https://www.carilionclinic.org/locations/carilion-clinic-cardiology-christiansburg?utm_source=local-listing&utm_medium=organic&utm_campaign=website-link returned 403 (may still work in a browser)",
-      "town": "Christiansburg",
-      "category": "specialized health care",
-      "address": "1201 Elm St"
     }
   ],
   "release": "2026-11-18.0"
