@@ -1,26 +1,36 @@
 {
-  "generated": "2026-12-04T19:29:53+00:00",
-  "listed": 4634,
+  "generated": "2026-12-25T16:17:16+00:00",
+  "listed": 5179,
   "blocker_count": 0,
-  "warning_count": 328,
+  "warning_count": 351,
   "counts": {
     "block": {},
     "warn": {
-      "empty-category": 112,
-      "missing-address": 90,
-      "coord-town-mismatch": 15,
-      "manual-add": 5,
-      "missing-town": 2,
+      "missing-address": 97,
+      "empty-category": 115,
+      "coord-town-mismatch": 14,
+      "manual-add": 2,
+      "missing-town": 1,
       "unconfirmed-duplicate": 1,
-      "malformed-phone": 1,
-      "duplicate-phone-same-name": 73,
-      "near-duplicate": 18,
-      "broken-website": 5,
-      "website-blocked": 6
+      "malformed-phone": 2,
+      "duplicate-phone-same-name": 81,
+      "near-duplicate": 27,
+      "broken-website": 6,
+      "website-blocked": 5
     }
   },
   "blockers": [],
   "warnings": [
+    {
+      "check": "missing-address",
+      "severity": "warn",
+      "id": "03d45b9e-685d-487b-b553-48459827c17d",
+      "name": "345 Landscaping",
+      "detail": "address is empty",
+      "town": "Blacksburg",
+      "category": "home service",
+      "address": ""
+    },
     {
       "check": "empty-category",
       "severity": "warn",
@@ -64,16 +74,6 @@
     {
       "check": "empty-category",
       "severity": "warn",
-      "id": "0639bb1b-bcc1-4384-8b90-7e32159df58c",
-      "name": "Alumni Mall",
-      "detail": "no category; grouped as Other",
-      "town": "Blacksburg",
-      "category": "",
-      "address": "1470 S Main St"
-    },
-    {
-      "check": "empty-category",
-      "severity": "warn",
       "id": "d2942bee-7875-4da7-8f18-ccba48d3c6d9",
       "name": "Ama Achiamah, MD",
       "detail": "no category; grouped as Other",
@@ -100,6 +100,16 @@
       "town": "Christiansburg",
       "category": "",
       "address": "225 Central Ave, Ofc 6"
+    },
+    {
+      "check": "missing-address",
+      "severity": "warn",
+      "id": "ebe57864-0c89-4eb1-b5c5-8d6a023e84a7",
+      "name": "Appalachian Design Build Inc",
+      "detail": "address is empty",
+      "town": "Christiansburg",
+      "category": "home service",
+      "address": ""
     },
     {
       "check": "empty-category",
@@ -144,11 +154,31 @@
     {
       "check": "missing-address",
       "severity": "warn",
+      "id": "ae75ce45-53de-49a1-8355-a0272fb20a68",
+      "name": "Auburn Baptist Christian Academy, Riner",
+      "detail": "address is empty",
+      "town": "Christiansburg",
+      "category": "christian place of worship",
+      "address": ""
+    },
+    {
+      "check": "missing-address",
+      "severity": "warn",
       "id": "eae926ed-742e-4a71-b1ab-b934b1a7acb2",
       "name": "Audie Murphy Memorial Monument, VA",
       "detail": "address is empty",
       "town": "Christiansburg",
       "category": "monument",
+      "address": ""
+    },
+    {
+      "check": "missing-address",
+      "severity": "warn",
+      "id": "79f8e4cd-c47d-471f-8de1-3b94b71595c9",
+      "name": "Avitar",
+      "detail": "address is empty",
+      "town": "Christiansburg",
+      "category": "convenience store",
       "address": ""
     },
     {
@@ -162,33 +192,13 @@
       "address": "1202 S Main St"
     },
     {
-      "check": "missing-address",
+      "check": "empty-category",
       "severity": "warn",
       "id": "20940e3f-6831-43ce-8a4c-51ea1c8d1e03",
       "name": "Barrett C. Hall",
-      "detail": "address is empty",
+      "detail": "no category; grouped as Other",
       "town": "Christiansburg",
       "category": "",
-      "address": ""
-    },
-    {
-      "check": "missing-address",
-      "severity": "warn",
-      "id": "cec5fcb4-650d-4a4d-a5c7-c9046c4154ed",
-      "name": "Blacksburg Historic District",
-      "detail": "address is empty",
-      "town": "Blacksburg",
-      "category": "historic site",
-      "address": ""
-    },
-    {
-      "check": "missing-address",
-      "severity": "warn",
-      "id": "a8cb2f08-5737-49b3-9da0-86bdef3c2514",
-      "name": "Blink",
-      "detail": "address is empty",
-      "town": "",
-      "category": "ev charging station",
       "address": ""
     },
     {
@@ -200,26 +210,6 @@
       "town": "",
       "category": "ev charging station",
       "address": ""
-    },
-    {
-      "check": "missing-address",
-      "severity": "warn",
-      "id": "7d2eb33e-0f60-445d-b817-0699483c3242",
-      "name": "Blue Ridge Autoharps by John Hollandsworth",
-      "detail": "address is empty",
-      "town": "Christiansburg",
-      "category": "musical instrument and pro audio store",
-      "address": ""
-    },
-    {
-      "check": "manual-add",
-      "severity": "warn",
-      "id": "manual-boudreauxs",
-      "name": "Boudreaux's",
-      "detail": "not in the latest Overture pull; kept via overrides.csv add",
-      "town": "Blacksburg",
-      "category": "restaurant",
-      "address": "205 N Main St"
     },
     {
       "check": "coord-town-mismatch",
@@ -254,32 +244,12 @@
     {
       "check": "coord-town-mismatch",
       "severity": "warn",
-      "id": "8ac1cfb0-9c3d-4604-9a92-9c2bd4edd71f",
-      "name": "Edward Jones - Financial Advisor: Valerie L Wheeler",
-      "detail": "labeled Blacksburg, pin sits in Christiansburg",
-      "town": "Blacksburg",
-      "category": "financial service",
-      "address": "4900 Preston Forest Dr"
-    },
-    {
-      "check": "coord-town-mismatch",
-      "severity": "warn",
       "id": "9ff83686-f58c-48d6-9860-23266c40091a",
       "name": "Exxon",
       "detail": "labeled Christiansburg, pin sits in Blacksburg",
       "town": "Christiansburg",
       "category": "gas station",
       "address": "900 Lusters Gate Rd"
-    },
-    {
-      "check": "coord-town-mismatch",
-      "severity": "warn",
-      "id": "25781aa4-8144-40d1-bf2f-6f5b910e54f7",
-      "name": "Iglesia el Buen Pastor",
-      "detail": "labeled Radford, pin sits in Blacksburg",
-      "town": "Radford",
-      "category": "religious organization",
-      "address": "1219 2nd St"
     },
     {
       "check": "unconfirmed-duplicate",
@@ -302,14 +272,14 @@
       "address": "120 Ponderosa Dr NE Ste d"
     },
     {
-      "check": "manual-add",
+      "check": "malformed-phone",
       "severity": "warn",
-      "id": "manual-moeya",
-      "name": "Moeya Japanese Café",
-      "detail": "not in the latest Overture pull; kept via overrides.csv add",
+      "id": "80a0ea0d-3d52-463c-b934-721304ca5020",
+      "name": "Major Williams Hall",
+      "detail": "phone '+124060' is not a 10-digit US number",
       "town": "Blacksburg",
-      "category": "restaurant",
-      "address": "202 S Main St Ste 10"
+      "category": "college university",
+      "address": "220 Stanger St"
     },
     {
       "check": "coord-town-mismatch",
@@ -322,24 +292,24 @@
       "address": "700 New River Rd"
     },
     {
-      "check": "missing-town",
+      "check": "coord-town-mismatch",
       "severity": "warn",
-      "id": "3cd5b11e-a375-4569-a936-265dda232462",
-      "name": "Radford Army Ammunition Plant",
-      "detail": "town is empty",
-      "town": "",
-      "category": "military site",
-      "address": "Gate ten Rd"
+      "id": "c7d9d1fb-7806-49bf-b7fd-633550112df6",
+      "name": "New River Valley Disability Resource Center",
+      "detail": "labeled Christiansburg, pin sits in Radford",
+      "town": "Christiansburg",
+      "category": "social or community service",
+      "address": "53 W Main St"
     },
     {
-      "check": "manual-add",
+      "check": "coord-town-mismatch",
       "severity": "warn",
-      "id": "manual-slake",
-      "name": "SLAKE Sip and Savor",
-      "detail": "not in the latest Overture pull; kept via overrides.csv add",
-      "town": "Blacksburg",
-      "category": "restaurant",
-      "address": "610 N Main St"
+      "id": "f8651a05-582b-444f-9351-f5bd090044ac",
+      "name": "Nourish Wellness Path",
+      "detail": "labeled Christiansburg, pin sits in Radford",
+      "town": "Christiansburg",
+      "category": "wellness service",
+      "address": "Downtown Park, 55 College St NW"
     },
     {
       "check": "manual-add",
@@ -354,32 +324,42 @@
     {
       "check": "duplicate-phone-same-name",
       "severity": "warn",
-      "id": "f635c8b5-8374-4ea5-b3aa-c492523882c2",
+      "id": "b9b8a0e0-b134-4fd2-9ed9-f84d3ee95afd",
       "name": "Aaron's",
-      "detail": "2 listings share 5403811103: 1546 N Franklin St; 210 Marshall Dr",
+      "detail": "2 listings share 5403811103: 210 Marshall Dr; 1546 N Franklin St",
       "town": "Christiansburg",
-      "category": "electronics store",
-      "address": "1546 N Franklin St"
+      "category": "rental service",
+      "address": "210 Marshall Dr"
     },
     {
       "check": "duplicate-phone-same-name",
       "severity": "warn",
-      "id": "6027c743-0ff1-4799-b97a-b1a8bfe733c5",
+      "id": "32bfb555-9487-455c-bae4-6080716a487c",
+      "name": "All Natural Tree Experts",
+      "detail": "2 listings share 5402301098: 30 Belmont Dr; 114 Pepper St Ste A",
+      "town": "Christiansburg",
+      "category": "professional service",
+      "address": "30 Belmont Dr"
+    },
+    {
+      "check": "duplicate-phone-same-name",
+      "severity": "warn",
+      "id": "61f6ad0f-e0fc-40a0-9425-5bb3325bf5ab",
       "name": "All Pest Control Inc",
-      "detail": "2 listings share 5403823181: 516 Roanoke St; 890 Roanoke St",
+      "detail": "2 listings share 5403823181: 890 Roanoke St; 516 Roanoke St",
       "town": "Christiansburg",
       "category": "home service",
-      "address": "516 Roanoke St"
+      "address": "890 Roanoke St"
     },
     {
       "check": "duplicate-phone-same-name",
       "severity": "warn",
-      "id": "6597da5c-bf39-4971-8200-28a9b7495882",
+      "id": "65300667-827d-4c11-a9ae-1d8003d21a58",
       "name": "Atlantic Bay Mortgage Group",
-      "detail": "2 listings share 5406399711: 1001 W Main St; 616 W Main St A",
+      "detail": "2 listings share 5406399711: 616 W Main St  Ste A; 1001 W Main St",
       "town": "Radford",
       "category": "financial service",
-      "address": "1001 W Main St"
+      "address": "616 W Main St  Ste A"
     },
     {
       "check": "duplicate-phone-same-name",
@@ -396,7 +376,7 @@
       "severity": "warn",
       "id": "dcc25931-591a-4e58-9894-c3c2c0034d82",
       "name": "Ballpark Signs",
-      "detail": "2 listings share 5402397677: 105 Harrison St; 1580 Roanoke St",
+      "detail": "2 listings share 5402397677: 105 Harrison St; PO Box 452",
       "town": "Radford",
       "category": "design service",
       "address": "105 Harrison St"
@@ -404,32 +384,22 @@
     {
       "check": "duplicate-phone-same-name",
       "severity": "warn",
-      "id": "26ff6692-2369-4554-a42d-6109dbb6e0da",
+      "id": "14a3ef71-593f-4697-b77c-a7ac5ad6dc3f",
       "name": "Barber & Beauty",
-      "detail": "2 listings share 5403824926: 1562 N Franklin St; 610 Peppers Ferry Rd NW Ste G",
+      "detail": "2 listings share 5403824926: 610 Peppers Ferry Rd NW Ste G; 1562 N Franklin St",
       "town": "Christiansburg",
       "category": "personal or beauty service",
-      "address": "1562 N Franklin St"
+      "address": "610 Peppers Ferry Rd NW Ste G"
     },
     {
       "check": "duplicate-phone-same-name",
       "severity": "warn",
-      "id": "0a4bf797-2bd3-4185-bae5-23643bc03118",
-      "name": "Bell Electric",
-      "detail": "2 listings share 5405525397: 560 Depot St NE; 1711 N Main St",
+      "id": "538d436f-19f7-403b-a7ce-a35e5776f054",
+      "name": "Beauty with Coco",
+      "detail": "2 listings share 5409981450: 144 Oak Tree Blvd NW; 1997 S Main St",
       "town": "Christiansburg",
-      "category": "home service",
-      "address": "560 Depot St NE"
-    },
-    {
-      "check": "duplicate-phone-same-name",
-      "severity": "warn",
-      "id": "c4374f43-f946-4938-bc55-24b93d3a7807",
-      "name": "Belmont Christian Church",
-      "detail": "2 listings share 5403828521: 2149 Dominion Dr; 1500 Peppers Ferry Rd NW",
-      "town": "Christiansburg",
-      "category": "christian place of worship",
-      "address": "2149 Dominion Dr"
+      "category": "personal or beauty service",
+      "address": "144 Oak Tree Blvd NW"
     },
     {
       "check": "near-duplicate",
@@ -484,6 +454,16 @@
     {
       "check": "near-duplicate",
       "severity": "warn",
+      "id": "7a93ee3a-5454-45b1-ac32-010832e11638",
+      "name": "Ameriprise Financial",
+      "detail": "within 30m of Keith Weltens - Financial Advisor, Ameriprise Financial Services, LLC (e28329f0-3979-42cc-9d89-d58bfd8b55d4)",
+      "town": "Radford",
+      "category": "financial service",
+      "address": "202 Third Ave"
+    },
+    {
+      "check": "near-duplicate",
+      "severity": "warn",
       "id": "098e1ffb-5eca-4b48-9058-2b0b943e8956",
       "name": "Patty Mostaghimi, RE/MAX 8",
       "detail": "within 30m of RE/MAX 8 (d6ba6339-d100-4937-a4be-1e9a922f1497)",
@@ -494,133 +474,123 @@
     {
       "check": "near-duplicate",
       "severity": "warn",
-      "id": "419d295a-b667-48ef-9c12-0a09cf28d6c9",
-      "name": "Blue Rhino",
-      "detail": "within 30m of Blue Rhino Propane Exchange (651e7d1e-922f-43ff-b074-793d44522dd5)",
+      "id": "56103520-ad2f-4482-91d3-75d7b02d1eba",
+      "name": "Ascential Buildings / PineView Buildings of Christiansburg",
+      "detail": "within 30m of Pine View Buildings of Christiansburg (4ed5951a-1753-46f7-8f8e-8d8d208c51f8)",
+      "town": "Christiansburg",
+      "category": "real estate service",
+      "address": "302 Radford St"
+    },
+    {
+      "check": "broken-website",
+      "severity": "warn",
+      "id": "9510e555-66ba-4826-8ce7-51a4cbeda601",
+      "name": "University Club at Virginia Tech",
+      "detail": "http://www.uclub.vt.edu/ → 502 Bad Gateway",
       "town": "Blacksburg",
-      "category": "rental service",
-      "address": "850 UNIVERSITY CITY BLVD"
-    },
-    {
-      "check": "near-duplicate",
-      "severity": "warn",
-      "id": "07adaf28-a279-435b-84be-bb62af615b85",
-      "name": "Food Lion",
-      "detail": "within 30m of FOOD LION #399 (791b6cef-a4dc-4091-90f0-31dd017dcaca)",
-      "town": "Radford",
-      "category": "food and beverage store",
-      "address": "1200 Tyler Ave"
+      "category": "elementary school",
+      "address": "100 Otey St"
     },
     {
       "check": "broken-website",
       "severity": "warn",
-      "id": "6989b637-db29-4fd5-bda1-c09f4bec9875",
-      "name": "Submerged Scuba",
-      "detail": "https://www.techdivecenter.com → 0 <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
-      "town": "Christiansburg",
-      "category": "sport or fitness facility",
-      "address": "690 Radford St  # 3303"
-    },
-    {
-      "check": "website-blocked",
-      "severity": "warn",
-      "id": "847c9295-6153-4878-91ea-1f29f7bfe9ca",
-      "name": "Duncan Honda Motorsports",
-      "detail": "http://www.duncanmotorsports.net returned 403 (may still work in a browser)",
-      "town": "Christiansburg",
-      "category": "vehicle dealer",
-      "address": "2030 Roanoke St"
-    },
-    {
-      "check": "website-blocked",
-      "severity": "warn",
-      "id": "811fbf44-3470-40c2-8c3c-b20e14c0076a",
-      "name": "Mark Q. Anderson, Attorney At Law",
-      "detail": "http://markqandersonlaw.com returned 403 (may still work in a browser)",
-      "town": "Christiansburg",
-      "category": "attorney or law firm",
-      "address": "106 S Franklin St  Ste B2"
-    },
-    {
-      "check": "website-blocked",
-      "severity": "warn",
-      "id": "6b8d5253-a642-4151-bf59-8f4a48f87910",
-      "name": "Whitebarrel Winery-Blacksburg",
-      "detail": "http://whitebarrel.com returned 403 (may still work in a browser)",
-      "town": "Blacksburg",
-      "category": "winery",
-      "address": "103 S Main St"
-    },
-    {
-      "check": "website-blocked",
-      "severity": "warn",
-      "id": "25bca419-4605-42b8-ba3a-e0e54930d9d6",
-      "name": "The Beast of Blacksburg Pizzeria and Bar",
-      "detail": "http://www.thebeastofblacksburg.com/ returned 403 (may still work in a browser)",
-      "town": "Blacksburg",
-      "category": "restaurant",
-      "address": "860 University City Blvd"
-    },
-    {
-      "check": "broken-website",
-      "severity": "warn",
-      "id": "4909d62f-5320-4e3a-8d40-beadfceee625",
-      "name": "Cut Hair Salon Radford Va",
-      "detail": "http://thecutsalon.net → 0 <urlopen error [Errno -2] Name or service not known>",
-      "town": "Radford",
-      "category": "personal or beauty service",
-      "address": "6103 Fulk Dr Ste A"
-    },
-    {
-      "check": "website-blocked",
-      "severity": "warn",
-      "id": "3d2d3966-440f-482b-9e4f-2f100e608823",
-      "name": "Calvary United Methodist Church",
-      "detail": "http://www.umc.org returned 403 (may still work in a browser)",
-      "town": "Christiansburg",
-      "category": "christian place of worship",
-      "address": "1600 S Franklin St"
-    },
-    {
-      "check": "website-blocked",
-      "severity": "warn",
-      "id": "d44f8969-b8c5-42af-8c5b-73bac4782107",
-      "name": "Cambria Coin Laundry",
-      "detail": "http://www.cambriacornerstonelaundry.com/ returned 403 (may still work in a browser)",
-      "town": "Christiansburg",
-      "category": "laundry service",
-      "address": "1945 Cambria St NE Virginia 111"
-    },
-    {
-      "check": "broken-website",
-      "severity": "warn",
-      "id": "0f416071-0bc7-424c-9d25-96aeb97388ac",
-      "name": "Panera Bread",
-      "detail": "http://www.Paneabread.com/ → 0 <urlopen error [Errno -2] Name or service not known>",
-      "town": "Christiansburg",
-      "category": "casual eatery",
-      "address": "2610 N Franklin Street"
-    },
-    {
-      "check": "broken-website",
-      "severity": "warn",
-      "id": "fdd323c1-5ab3-4fc4-b222-fa4df3f3896d",
-      "name": "War Memorial Gymnasium",
-      "detail": "http://www.vt.edu/about/buildings/war-memorial-gymnasium.html → 404 Not Found",
-      "town": "Blacksburg",
-      "category": "gym",
-      "address": "370 Drillfield Dr"
-    },
-    {
-      "check": "broken-website",
-      "severity": "warn",
-      "id": "dd132ec7-6470-4581-8ad0-0c53727985e7",
-      "name": "Blacksburg Skatepark",
+      "id": "86e4fe45-3ba8-4e8b-980e-d1a12dbf18fc",
+      "name": "Marcia's Park",
       "detail": "https://blacksburg.gov → 404 Not Found",
       "town": "Blacksburg",
-      "category": "skate park",
-      "address": "615 Patrick Henry Dr"
+      "category": "park",
+      "address": "200 Clay St SW"
+    },
+    {
+      "check": "broken-website",
+      "severity": "warn",
+      "id": "4b3538eb-1723-41c9-b8c2-8b10385c0fab",
+      "name": "Hussein Al-Mohamad, DO, RPVI, FACC",
+      "detail": "https://lgphysicians.com/ → 404",
+      "town": "Blacksburg",
+      "category": "specialized health care",
+      "address": "801 Davis St"
+    },
+    {
+      "check": "website-blocked",
+      "severity": "warn",
+      "id": "cdcfff6c-be32-407d-807f-09ffb38cbc0d",
+      "name": "Whitebarrel Wine And Tapas Bar",
+      "detail": "http://whitebarrel.com/our-restaurants/whitebarrel-wine-tapas-bar-blacksburg/ returned 403 (may still work in a browser)",
+      "town": "Blacksburg",
+      "category": "bar",
+      "address": "301 S Main St #102"
+    },
+    {
+      "check": "broken-website",
+      "severity": "warn",
+      "id": "c86153fd-453f-482b-85af-293f460bc2a4",
+      "name": "LewisGale Physicians - Family Medicine",
+      "detail": "https://lgphysicians.com/location/3700-south-main → 404",
+      "town": "Blacksburg",
+      "category": "diagnostics imaging or lab service",
+      "address": "3700 S Main St Ste A"
+    },
+    {
+      "check": "website-blocked",
+      "severity": "warn",
+      "id": "8825e36d-9194-4c5e-b185-0f37809516dd",
+      "name": "Green Care Turf Management",
+      "detail": "http://www.greencareturf.com returned 403 (may still work in a browser)",
+      "town": "Christiansburg",
+      "category": "home service",
+      "address": "444 Aurora Lane"
+    },
+    {
+      "check": "website-blocked",
+      "severity": "warn",
+      "id": "39e5f99b-c3eb-4572-8a15-b9fa4d29275e",
+      "name": "Verizon Authorized Retailer – Cellular Sales",
+      "detail": "https://www.cellularsales.com/store/stores/virginia/christiansburg/new-river-valley-100348/ returned 403 (may still work in a browser)",
+      "town": "Christiansburg",
+      "category": "electronics store",
+      "address": "782 New River Rd Ste 644"
+    },
+    {
+      "check": "broken-website",
+      "severity": "warn",
+      "id": "a4c1255f-af5d-4240-868c-eacd5f37e448",
+      "name": "East Coasters Bike Shop",
+      "detail": "http://www.eastcoasters.com/ → 404 Page not found",
+      "town": "Blacksburg",
+      "category": "technical service",
+      "address": "1400 S Main St Ste 3"
+    },
+    {
+      "check": "website-blocked",
+      "severity": "warn",
+      "id": "9233e4ae-7f03-4fd8-9664-f1dcf1f98de2",
+      "name": "Metro by T-Mobile",
+      "detail": "https://www.metrobyt-mobile.com/storelocator returned 403 (may still work in a browser)",
+      "town": "Blacksburg",
+      "category": "electronics store",
+      "address": "3620 S MAIN St"
+    },
+    {
+      "check": "broken-website",
+      "severity": "warn",
+      "id": "f15e8058-4c60-4d3e-b7cd-d814b31ec3ec",
+      "name": "Cambria Historic District",
+      "detail": "http://www.cityseekr.com/christiansburg/tourist-attractions-sightseeing/poi-cambria-historic-district-940508.html → 404 Not Found",
+      "town": "Christiansburg",
+      "category": "historic site",
+      "address": ""
+    },
+    {
+      "check": "website-blocked",
+      "severity": "warn",
+      "id": "7c542fb1-2a2c-4a96-809a-9cbf27a2cdd1",
+      "name": "Fastenal Fulfillment Center",
+      "detail": "https://www.fastenal.com/ returned 403 (may still work in a browser)",
+      "town": "Christiansburg",
+      "category": "manufacturer",
+      "address": "710 Scattergood Dr"
     }
   ],
-  "release": "2026-11-18.0"
+  "release": "2026-12-16.0"
 }

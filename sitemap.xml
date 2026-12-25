@@ -3,6 +3,7 @@
   <url><loc>https://directory.blacksburgconnect.com/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/add-your-business/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/best/bars-blacksburg/</loc></url>
+  <url><loc>https://directory.blacksburgconnect.com/best/bars-radford/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/best/breweries-blacksburg/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/best/churches-blacksburg/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/best/churches-christiansburg/</loc></url>
@@ -13,6 +14,7 @@
   <url><loc>https://directory.blacksburgconnect.com/best/dentists-blacksburg/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/best/dentists-christiansburg/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/best/dentists-radford/</loc></url>
+  <url><loc>https://directory.blacksburgconnect.com/best/farmers-markets-christiansburg/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/best/gyms-blacksburg/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/best/gyms-christiansburg/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/best/gyms-radford/</loc></url>
@@ -22,6 +24,7 @@
   <url><loc>https://directory.blacksburgconnect.com/best/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/best/museums-blacksburg/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/best/museums-christiansburg/</loc></url>
+  <url><loc>https://directory.blacksburgconnect.com/best/museums-radford/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/best/parks-blacksburg/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/best/parks-christiansburg/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/best/parks-radford/</loc></url>
@@ -36,7 +39,6 @@
   <url><loc>https://directory.blacksburgconnect.com/best/salons-radford/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/best/theaters-blacksburg/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/best/theaters-christiansburg/</loc></url>
-  <url><loc>https://directory.blacksburgconnect.com/best/theaters-radford/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/blacksburg/arts-entertainment/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/blacksburg/auto/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/blacksburg/bars/</loc></url>
@@ -82,6 +84,7 @@
   <url><loc>https://directory.blacksburgconnect.com/christiansburg/dentists/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/christiansburg/downtown/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/christiansburg/education/</loc></url>
+  <url><loc>https://directory.blacksburgconnect.com/christiansburg/farmers-markets/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/christiansburg/fitness-recreation/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/christiansburg/food-drink/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/christiansburg/gyms/</loc></url>
@@ -111,6 +114,7 @@
   <url><loc>https://directory.blacksburgconnect.com/newsletter/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/radford/arts-entertainment/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/radford/auto/</loc></url>
+  <url><loc>https://directory.blacksburgconnect.com/radford/bars/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/radford/beauty-personal-care/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/radford/churches/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/radford/coffee-shops/</loc></url>
@@ -125,6 +129,7 @@
   <url><loc>https://directory.blacksburgconnect.com/radford/hotels/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/radford/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/radford/lodging/</loc></url>
+  <url><loc>https://directory.blacksburgconnect.com/radford/museums/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/radford/other/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/radford/parks/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/radford/pet-care/</loc></url>
@@ -133,5 +138,4 @@
   <url><loc>https://directory.blacksburgconnect.com/radford/restaurants/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/radford/salons/</loc></url>
   <url><loc>https://directory.blacksburgconnect.com/radford/shopping/</loc></url>
-  <url><loc>https://directory.blacksburgconnect.com/radford/theaters/</loc></url>
 </urlset>

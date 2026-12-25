@@ -17,15 +17,6 @@
       "category": "ev charging station",
       "town": "",
       "address": ""
-    },
-    {
-      "id": "3cd5b11e-a375-4569-a936-265dda232462",
-      "name": "Radford Army Ammunition Plant",
-      "reason": "no town; address and zip did not place it in the service area",
-      "group": "Community & Civic",
-      "category": "military site",
-      "town": "",
-      "address": "Gate ten Rd"
     }
   ]
 }

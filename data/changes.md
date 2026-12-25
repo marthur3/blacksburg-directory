@@ -1,9 +1,826 @@
-# Changes in 2026-11-18.0 (2026-12-04)
+# Changes in 2026-12-16.0 (2026-12-25)
 
-4634 listed, 0 new, 0 dropped.
+5179 listed, 682 new, 137 dropped.
 
 ## New
-- none
+- 107.1 PSK (Arts & Entertainment) 7080 Lee Hwy
+- 2351 Glade (Food & Drink) 2351 Glade Rd
+- 345 Landscaping (Home & Trades)
+- 4 Seasons Lawn Care of the NRV (Home & Trades) 1530 Radford Rd
+- A2I2 (Professional Services) 1200 Lakewood Dr
+- Abella Cafe (Arts & Entertainment) 204 Draper Rd SW
+- Abraham-hardee Sofia E Do (Health & Medical) 3700 S Main St  # A
+- Academic Primary Care Associates, Llc. (Health & Medical) 2265 Kraft Dr
+- Adam Harrison-re/max 8 (Professional Services) 712 N Main St
+- Agee Inc. (Food & Drink) 1450 Radford Rd
+- Air Force ROTC (Professional Services) 355 Old Turner St
+- AJ's Antiques & eBay Services (Shopping) 205 W Main St Apt 6
+- Alamo (Auto) 55 Ponderosa Dr
+- Alcohol Safety Action Program (Community & Civic) 175 Independence Blvd
+- Alejandro's Mexican Grill (Food & Drink) 782 New River Rd
+- Alejandro's Mexican Grill (Food & Drink) 1635 N Franklin St
+- All Cats Are Legends (Professional Services) 201 Park St
+- All Faith Realty & Auctions Inc. (Professional Services) 407 Roanoke St
+- All Natural Tree Experts (Professional Services) 30 Belmont Dr
+- All-American Dog Sports (Pets) 515 Farmingdale Ln
+- Alpha Kappa Psi (Community & Civic) 102 Lucas Dr
+- Alpha Pizzeria Inc (Home & Trades) 610 N Main St
+- Amanda Hardwick (Community & Civic) 120 Ponderosa Dr
+- American Gun and Loan (Shopping) 1695 N Franklin St
+- American Homes Of Va, Inc (Food & Drink) 220 N Main St
+- American Homes Of Virginia Inc (Food & Drink) 220 N Main St
+- American Red Cross Donor Center (Community & Civic) 250 S Main St
+- Amin Builds (Home & Trades) 560 Depot St NE B
+- Amy Hunter Family Denistry (Health & Medical) 115 Suite 3
+- Andrew Burns (Health & Medical) 400 Roanoke St
+- Angela M. Mcgoldrick, Lpc (Health & Medical) 400 Roanoke St
+- Appalachian Design Build Inc (Home & Trades)
+- Appalachian Mountains Joint Venture (Community & Civic) 1700 Kraft Dr
+- Architecture Annex (Education) 160 Otey St
+- Aria M. Behrouzi, Do (Health & Medical) 205 Roanoke St
+- Arnold Design Studio (Home & Trades) 930 Cambria St NE
+- Ashley Carroll Hair Studio (Beauty & Personal Care) 1999 South Main Street
+- Aspen Motion Technologies (Professional Services) 1120 W Rock Rd
+- Aspire (Professional Services) 105 Roanoke St E #101
+- Associated Bank (Professional Services) 417 N Franklin St
+- Associated Bank (Professional Services) 1201 Toms Creek Rd
+- Auburn Baptist Christian Academy, Riner (Community & Civic)
+- Automated Business Services (Professional Services) 305 E Main St
+- Autoptions Collision Center (Auto) 2091 Roanoke St
+- Avitar (Shopping)
+- Awful Arthur's (Food & Drink) 213 Draper Road
+- B T & M (Professional Services) 795 Roanoke St
+- Baan Thai Blacksburg (Food & Drink) 1202 S Main St
+- Baking is for Lovers (Food & Drink) 4 W Main St
+- Barrys Music (Shopping) 1083 E Main St
+- Bb&t (Professional Services) 1201 E Main St
+- Beamer-Lawson Indoor Practice Facility (Fitness & Recreation) Beamer Way
+- Bear Dance Market (Shopping) 3205 Roanoke St
+- Beauty with Coco (Beauty & Personal Care) 144 Oak Tree Blvd NW
+- Beholder's Eye (Shopping) 700 N Main St
+- Beijing Buffet (Food & Drink) 1200 S Main St
+- Bell Oil Company (Auto) 2753 Peppers Fry Rd NW
+- Belspring Baptist Church (Community & Civic) 2r058, 6866 Depot Rd
+- Best Western (Lodging) 900 Plantation Rd
+- Better Agreements (Professional Services) 305 Washington St SW
+- Big Dawg Car Wash (Auto) Depot Street
+- Billy Maddy-re/max 8 (Professional Services) 1200 Elm St
+- Billy's Wildlife Control (Arts & Entertainment) 2225 Janna Rd
+- Birkenstock (Shopping) 100 New River Rd New River Valley Mall
+- Bishops Marine Upolstory (Shopping) 66 Staples St
+- Bit & Bee Produce (Food & Drink) 7441 Lee Hwy
+- Blacksburg Alcohol Rehab Centers (Health & Medical)
+- Blacksburg Concrete (Home & Trades) 101 College Ave
+- Blacksburg Critter Care and Boarding, LLC (Pets) 1711 Brunswick Dr
+- Blacksburg Insulation (Home & Trades) 209 N Main St #217
+- Blacksburg Locksmith Service (Home & Trades)
+- Blacksburg Old & Used Book Co. (Shopping) 110 Draper Rd NW
+- Blacksburg Rugby Field (Fitness & Recreation) Country Club Dr. SE
+- Blacksburg Taphouse (Food & Drink) 607 N Main St
+- Blacksburg Taxes Department (Community & Civic) 300 S Main St
+- Blacksburg Utility Billing (Community & Civic) 300 S Main St
+- Blue Ridge Counseling Services (Health & Medical) 519 2nd St
+- Bob Refuge Service (Community & Civic) 3275 N Franklin St
+- Body Mechanics Therapeutic Massage (Beauty & Personal Care) 714 S Main St
+- Bogen's Steakhouse (Food & Drink) 622 N Main St
+- Bojangles' (Food & Drink) 2195 North Franklin Street
+- Bolte Retail Management Inc (Food & Drink) 1531 S Main St
+- Boost Mobile Christiansburg (Shopping) 55 Merrimac Rd
+- Boudreaux's (Food & Drink) 205 N Main St
+- Bourbon St Po Boys (Food & Drink) 113 S Main St
+- Bradley M. Allen, Md (Health & Medical) 1201 Elm St
+- Bradley M. Mccrady, Do (Health & Medical) 215 Gilbert St
+- Brandy Ware Massage (Beauty & Personal Care) 714 S Main St
+- Brenda H Flora Llc (Professional Services) 517 Roanoke St
+- Brendas Bakery (Food & Drink) E Main St, Radford, VA 24141
+- Briarwood Pool (Shopping) 2210 Tall Oaks Dr
+- Brickhouse Cardio Club (Fitness & Recreation) 930 Roanoke St
+- BTO Yogurt (Food & Drink) 1019 E Main St
+- BTS Take Out Full Menu (Lodging) 218 Tyler Ave
+- Buckshot Lane (Other) 2495 Buckshot Ln
+- Burger 37 (Food & Drink) 290 College Ave
+- Burton & Company (Professional Services) 45 W Main St
+- Cafe 24 (Food & Drink) E. Main Street
+- Calvary Chapel New River Valley (Community & Civic) 1580 N Franklin St
+- Cambria Depot (Arts & Entertainment) 630 Depot St NE
+- Cambria Toy Station (Shopping) 630 Depot St NE
+- Camilla K. Tsui, Md (Health & Medical) 901 Plantation Rd
+- CampusHaul (Home & Trades) 140 Windsor Drive Northwest
+- Cardinal Hydration (Other) 2000 Kraft Drive Southwest
+- Carilion Clinic Family Medicine (Health & Medical) 701 Randolph St suite 120
+- Carol Lidgard-re/max 8 (Professional Services) 712 N Main St
+- Carrie Champine (Health & Medical) 826 Davis St
+- Catholic Campus Ministry (Community & Civic) 1016 Fairfax St
+- Cato (Shopping) 782 New River Rd
+- Cburg Boy Scout Troop 145 (Community & Civic) 490 N High St
+- Cellar 6-Pak (Food & Drink) 302 N Main St
+- Central Service LLC (Auto) 250 Jennelle Rd
+- Century 21 Wampler Realty (Professional Services) 600 Radford St
+- CFT Christian Fellowship Tabernacle (Community & Civic) 1817 Radford Rd
+- Chase Bank (Professional Services) 101 S Franklin St
+- China Garden Restaurant (Food & Drink) 703 W Main St
+- Chp Energy Solutions - New River Valley Office (Community & Civic) 400 Industrial Dr
+- Christ Church (Community & Civic) 6226 University Park Dr
+- Christiansburg Comprehensive Treatment Center (Health & Medical) 2100 Roanoke St Ste 1
+- Christiansburg Farmer's Market (Shopping) Radford St
+- Christiansburg Farmer’s Market (Shopping) 1600 N Franklin St
+- Christiansburg Huckleberry Park (Fitness & Recreation) 300 Huckleberry Park Dr NW
+- Christiansburg Middle School Soccer Fields (Fitness & Recreation) Buffalo Wild Wings, 460 Turner St NW
+- Christiansburg Treasurer (Community & Civic) 100 E Main St
+- Christiansburg, Parks & Recreation Department, Armory Gym (Community & Civic) 15 College St NW
+- Christopher P. Mertes, M.D. (Health & Medical) 901 Plantation Rd
+- Chris’s Men’s Fine Clothing (Shopping) 1580 North Franklin Street
+- Cici's (Food & Drink) 200 Marshall Dr
+- Classic Floors of Virginia (Home & Trades) 1520 N Main St Ste 202
+- Claytor Lake Water Sports (Professional Services) 126 Monroe St
+- Clothes Stop (Shopping) 630 Washington St SW
+- Clouded Spaces Window Cleaning (Home & Trades) 690 North Dr
+- CMG Leasing Downtown Blacksburg (Professional Services) 205 Church St SE
+- Cochrane Hall (Education) 790 Washington St SE
+- COLE ART USA (Shopping) 185 Craig St
+- College of Architecture, Arts, and Design (Education) 1325 Perry St
+- Commonwealth Insurance Advisers (Professional Services) 1215 Stafford Dr
+- Commonwealth of Virginia (Community & Civic) 100 Arbor Dr
+- Computer Tyme (Professional Services) 1051 E Main St
+- Copper Croft (Food & Drink) 750 Hethwood Blvd # 100
+- CORA Physical Therapy Blacksburg (Health & Medical) 1995 S Main St Ste 801
+- Cornerstone Studio LTD Architects (Home & Trades) 314 E Main St
+- Corrinne's (Shopping) 100 Radford St
+- Cory L. Cummings, Md (Health & Medical) 901 Plantation Rd
+- Country Boy's Produce (Food & Drink) 800 W Main St
+- Country Mountain Primitives (Home & Trades) 1002 W Main St
+- Creating for You (Beauty & Personal Care) 7 N Franklin St
+- Creativity and Innovation District (Lodging) 185 Kent St
+- Crumb And Get It (Food & Drink) 202 S Main St
+- CustomAutoWorks (Auto) 492 Kiwanis Ln SE B
+- D & DC Truckin (Professional Services) 295 Kimball Ln
+- D.P. Dough (Food & Drink) 308 Tyler Ave
+- Daily Grind (Food & Drink) 460 Turner St NW
+- Dairy Queen (Food & Drink) 3760 S Main St
+- Dairy Queen (Food & Drink) 109 College Ave
+- Danaher Motion / Kollmorgen Corporation (Professional Services) 201-A West Rock Road
+- Daniel D Hamrick Pc (Professional Services) 104 S Franklin St
+- David A Wallace Dds Ms Ltd (Health & Medical) 3712 S Main St
+- Dej Design (Professional Services) 801 North Dr
+- Delta Sigma Phi (Community & Civic) 137 Jackson St NE
+- Denny's (Food & Drink) 2675 Roanoke St
+- Dentastic, Pllc (Health & Medical) 1151 E Main St Ste A
+- Dentist Office (Health & Medical) 1144 E Main St
+- Dentist! (Health & Medical) 1305 N Main St
+- Derek Reynolds-re/max 8 (Professional Services) 712 N Main St
+- Dickson Renovations (Home & Trades) 108 South Franklin Street
+- Dietrick General Store (Shopping) Dietrick Hall
+- Dig Big (Home & Trades) 1291 Mockingbird Dr
+- DISIS Virginia Tech (Arts & Entertainment) 201 Draper Rd SW
+- Don Barker - Realtor, United Country Real Estate Blue Ridge Land & Auction (Professional Services) 2175 Palmer St
+- Doolan Amy Do (Health & Medical) 3700 S Main St  # A
+- Doug Melrose - Financial Advisor, Ameriprise Financial Services (Professional Services) 202 3rd Ave
+- Dr. Alan Forrest (Health & Medical) 400 Roanoke St
+- Dr. Chad J. Johnston, Do (Health & Medical) 3706 S Main St  # B
+- Dr. Jerome Goldschmidt (Health & Medical) 2600 Research Center Dr  Ste A
+- Dr. Russell C. Hendershot, Do (Health & Medical) 3700 S Main St  # A
+- Draper Aden Associates, Inc. (Professional Services) 2206 S Main St
+- Dream Thai Cuisine (Food & Drink) 1405 S Main St
+- Duck Pond (Fitness & Recreation) Duck Pond Dr
+- Dunkin (Food & Drink) 204 Roanoke St, In Speedway
+- Dunkin' (Food & Drink) 150 Kent St
+- Dwelling Place Christian Fello (Professional Services) 3325 N Franklin St
+- Dx (Food & Drink) 285 Ag Quad Ln
+- E & N Soaps (Beauty & Personal Care) 6580 Valley Center Dr Ste 145
+- Earl Smith Contracting (Home & Trades) 2425 Backwoods Ln
+- Earles Plumbing Repair (Professional Services) 306 5th St
+- Easy Chair Coffee Shop (Food & Drink) 801 University City Blvd
+- Eden Woolwine, RD LMT (Beauty & Personal Care) 801 Triangle St
+- Edo Ya (Food & Drink) 904 Prices Fork Rd
+- Eee Consulting (Home & Trades) 201 Church St SE Ste C
+- El Guadalupes (Food & Drink) 1410 S Main St
+- El Mariachi Mexican Restaurant (Food & Drink) 801 University City Blvd
+- Elgin's Lawncare Services (Home & Trades) 313 Clement St
+- Elite Style Salon (Beauty & Personal Care) 110 Country Club Dr
+- Elizabeth B. Poor, Np (Health & Medical) 701 Randolph St  Ste 120
+- Ella's Studio Nails (Beauty & Personal Care) 104 Roanoke St W
+- Ellett Valley Beef Company (Other) 1090 Taylor Hollow Rd.
+- Elysium Tattoo (Beauty & Personal Care) 3225 N Franklin St
+- Empanadas Meraki (Food & Drink) 4237 Prices Fork Rd
+- Engel Hall (Education) 340 W Campus Dr
+- Excellent Table (Food & Drink) 119 S Main St
+- Express Oasis (Food & Drink) 560 Drillfield Dr
+- Extreme Pita (Food & Drink) 133 College Ave
+- Fabio Botter (Beauty & Personal Care) 260 Jennelle Rd
+- Faith Baptist Church (Community & Civic) 2180 Peppers Fry Rd NW
+- Family Fencing (Home & Trades) 120 Boxwood Drive Northwest
+- Famous Anthony's (Food & Drink) 6 Radford St
+- FarmHouse Fraternity - Virginia Tech (Community & Civic) New Hall West, 190 W Campus Dr
+- Fas Mart (Shopping) 1211 Toms Creek Rd
+- Fas Mart (Shopping) 1710 Prices Fork Rd
+- Fat Back Soul Shack Llc (Food & Drink) 2440 Roanoke St
+- Fazoli's (Food & Drink) 105 Laurel St
+- Feast and Company (Arts & Entertainment) 4237 Prices Fork Rd
+- Fenton Well Drilling Inc (Shopping) 218 Merrimac Rd
+- First Citizens Bank (Professional Services) 1322 S Main St
+- Five Guys (Food & Drink) 880 University City Blvd
+- Fonseca Concrete Inc (Home & Trades) 125 Oak Meadow Lane
+- Food And Science Technology Lab Virginia Polytechnic Institute And State University (Professional Services) 360 Duck Pond Dr
+- Foxridge Fitness Center & Aerobics Room (Fitness & Recreation) 8400 Hunters Mill Rd
+- Friendly Structures (Home & Trades) 1106 Kentwood Dr
+- Frosty Parrot (Food & Drink) 125 N Main St
+- Gamma Phi Beta at Virginia Tech (Community & Civic) 74 Oak Ln
+- Gardner Asphalt Sealing (Home & Trades) 17 Alleghany St SE
+- Gary Hash Ministries (Community & Civic) 202 W Main St
+- Gates Flowers & Gifts (Shopping) 2090A Roanoke St
+- Gates Flowers And Gifts (Shopping) 470 N Franklin St
+- George Zolovick, MD (Health & Medical) 826 Davis St
+- Geosciences at Virginia Tech (Education) Virginia Tech
+- Gerald Burrus-re/max 1st Realty (Professional Services) 430 Peppers Fry Rd NW
+- Gilbert Real Estate, Llc (Professional Services) 618 Calhoun St
+- Giovanni's Italian Cuisine (Food & Drink) 1405 S Main St
+- Global Foods (Food & Drink) 800 University City Blvd
+- Goff Roll-Off (Community & Civic) 1814 Hazelnut Road
+- Gopuff (Food & Drink) 1600 N Main St
+- Green Care Turf Management (Home & Trades) 444 Aurora Lane
+- Greenhill At Radford (Professional Services) 1 New River Dr
+- GreenSeekers Indoor Golf (Fitness & Recreation) 7474 Lee Hwy
+- Growth Property Management (Professional Services) 2001 S. Main Street, Suite 103
+- Gumby's Pizza (Food & Drink) 210 Prices Fork Rd Ste A
+- H. Gregory Campbell, Jr. Pc (Professional Services) 320 Clay St SW
+- Hall of Fame Car Wash (Auto) 1401 N Main St
+- Handshake Media (Professional Services) 509 Fairview Ave
+- Handy Tom LLC (Home & Trades) 3159 Bobcat Ln
+- Harry Dehaven Park (Fitness & Recreation)
+- Harvey House (Arts & Entertainment) 706 Harvey St
+- Haven Management Group (Professional Services) 3011 Shire Cir
+- Haynes Excavation and Septic Service (Shopping) 2886 Roanoke St
+- HazelBea Catering (Arts & Entertainment) 6226 University Park Dr Ste 1100
+- Heathen Cycles (Auto) 1411 Rock Rd
+- Heather Nipper-Bank of the James (Professional Services) 2001 S Main St
+- Hethwood Pond (Fitness & Recreation) 750 Heather Dr
+- High Angle Herbs (Food & Drink) 106 W Roanoke St
+- Higher Beauty Co. - Salon (Beauty & Personal Care) 138 Oaktree Blvd
+- Highlander Construction & Development (Home & Trades) 145 Spring Buck Ln
+- Hillcrest Hall (Lodging) 385 W Campus Dr
+- Hokie Wellness for Employees (Education) 300 Turner St NW
+- Hokkaido Buffet (Food & Drink) 1410 S Main St
+- Hotspot (Food & Drink) 3195 N Franklin St
+- HQH Storage (Home & Trades) 1002 W Main St
+- Huckleberry Trail (Fitness & Recreation)
+- Hunstman Swimming Pool (Fitness & Recreation)
+- Hutchison Motor Co. (Auto) 2440 Peppers Fry Rd NW
+- Hwy 55 Burgers Shakes & Fries (Food & Drink) 775 University City Blvd
+- Ichiban Buffet Hibachi Grill & Grill (Food & Drink) 306 E Main St
+- Idyllwood Farms (Professional Services) 2203 S Main St
+- Iglesia el Buen Pastor (Community & Civic) 1219 2nd St
+- Impact Family Dental (Health & Medical) 110 Professional Park Dr Ste 3
+- Installation Services (Home & Trades) 350 Peppers Fry Rd NE
+- Interlude Home (Home & Trades) 135 Warren St
+- Italiano's (Food & Drink) 3250 N Franklin St
+- J-Petal (Food & Drink) 460 turner st
+- James Cody-re/max 8 - Sold Team (Professional Services) 801 University City Blvd
+- James Sarver-re/max 1st Realty (Professional Services) 430 Peppers Fry Rd NW
+- Japanese Restaurant Kayo (Food & Drink) 50 Merrimac Rd
+- Jason V. Naldo, Dpm (Health & Medical) 215 Gilbert St
+- JEL Design Co. (Professional Services) 1021 E Main St
+- Jennifer L. Simpson, Np (Health & Medical) 205 Roanoke St
+- Jennifer Rathmann Johnsen, Dc (Health & Medical) 620 N Main St
+- Jerseys and More (Shopping) 175 Fisher St
+- Joe Miles Plumbing & Repair (Home & Trades) 1105 Spruce St
+- John C. Colby, Md (Health & Medical) 901 Plantation Rd  Ste 3
+- John D Dalton Cafeteria (Food & Drink) 50 Dalton Dr
+- John N Dalton Intermediate (Education) 151 George St
+- Johnson Hall (Lodging) 500 Washington St SE
+- Joining the Virginia Tech Corps of Cadets (Education) 280 Alumni Mall
+- Jonathan Clark-re/max 8 (Professional Services) 712 N Main St
+- Joy Nosenzo-re/max 1st Realty (Professional Services) 430 Peppers Fry Rd NW
+- Judy L. Chun, Md (Health & Medical) 120 Akers Farm Rd
+- Juniper Salon (Beauty & Personal Care) 120 Professional Park Dr SE
+- Junzi Kitchen | Virginia Tech, Blacksburg VA | Healthy Flavorful Chinese (Food & Drink) 220 Gilbert St Ste 115
+- K and M Cuts (Beauty & Personal Care) 55B Merrimac Rd
+- Kabob and More (Food & Drink) 141 College Ave
+- Karen St Clair-nippert-re/max 8 (Professional Services) 712 N Main St
+- Keith P Madsen, Md (Health & Medical) 1420 N Main St
+- Keith R. Stephenson, Md (Health & Medical) 901 Plantation Rd
+- Kendall O. Clay Attorney At Law P.c (Professional Services) 1210 Grove Ave
+- Kenley Electric Inc. (Shopping) 2531 Fire Tower Rd
+- Kenneth M. Mcintyre, Md (Health & Medical) 215 Gilbert St
+- Kerry Donnelly (Health & Medical) 601 Harvey St
+- Kevin P. Griffin, M.D. (Health & Medical) 120 Akers Farm Rd
+- KeyBuzz Digital (Other) 8400 River Course Dr
+- Keystone Paving LLC (Home & Trades) 534 Merrimac Road
+- Kimberly A. Caldwell, Pa (Health & Medical) 120 Akers Farm Rd
+- Kimberly D. Goad, D.N.P. (Health & Medical) 1201 Elm St
+- Kimberly Merrell-re/max 8 (Professional Services) 712 N Main St
+- KinderCare (Education) 1511 Tyler Ave
+- Kings Market (Shopping) 1303 N Main St
+- Krispy Kreme (Food & Drink) 2400 N Franklin St
+- KROGER #210 (Professional Services) 903 University City Blvd
+- KROGER #345 (Professional Services) 555 N Franklin St
+- Kroger Fuel Center (Auto) 1356 S Main St
+- Kroger Fuel Center (Auto) 830 University City Blvd
+- Kroger Pharmacy (Health & Medical) 903 University City Blvd
+- Kso Inc (Home & Trades) 210 Prices Fork Rd
+- La Guanakita Mexicana Store (Food & Drink) 3115 N Franklin St
+- La Quinta Inn by Wyndham Radford (Lodging) 1450 Tyler Ave
+- Ladyfinger (Beauty & Personal Care) 19 W Main St
+- Lambda Alpha Epsilon - Chi Nu Chapter (Community & Civic) 801 E Main St
+- Lane Stadium Hokie Shops (Shopping) Spring St.
+- Laura Kelley REALTOR - Berkshire Hathaway HomeServices Mountain Sky Properties Blacksburg Virginia (Professional Services) 800 S Main St
+- Laurel Coffey-re/max 8 (Professional Services) 712 N Main St
+- Lauren Woods, Np (Health & Medical) 901 Plantation Rd  Ste 3
+- Lawrence J Kyle DDS (Health & Medical) 611 Main St
+- Lease End Servicing (Professional Services) 405 N Franklin St  Ste A
+- Leonard L. Brown Agency, Inc. (Professional Services) 100 Hubbard St Ste A
+- Leven Investments Inc (Food & Drink) 1225 W Main St
+- Lifeline Ambulance (Health & Medical) 310 Bell Rd
+- Lili On Style (Shopping) 1515 Sleepy Hollow Rd
+- Link and Jones Team (Professional Services) 118 Country Club Dr SW
+- Long Shop Service Center Inc. (Professional Services) 5215 Long Shop Rd
+- Lot 13A Tailgate (Education) VA TECH
+- Luna Energy Llc (Professional Services) 309 N Knollwood Dr
+- Luna Innovations (Home & Trades) 3157 State St
+- LUX Beauty Lounge (Beauty & Personal Care) 2001 S Main St
+- Major Williams Hall (Education) 220 Stanger St
+- Mama Concetta (Food & Drink) 452 Peppers Fry Rd NW
+- Manufacturing Service Solutions Llc (Home & Trades) 6580 Valley Center Dr Ste 160
+- Maple Ridge Pool & Playground (Fitness & Recreation) at Red Maple Dr.
+- Marathon (Auto) 3631 Radford Rd
+- Marathon (Auto) 1401 Tyler Ave
+- Marching Virginians Center (Education) 821 Southgate Dr
+- Mark A. Tapp (Professional Services) 202 3rd Ave
+- Mark Tapp - Ameriprise Financial Services, LLC (Professional Services) 202 3rd Ave
+- Martin's Backhoe & Loader Service (Home & Trades) 5711 Prices Fork Rd
+- Mazen Hasan, MD (Health & Medical) 825 Davis St Ste A
+- MCEAP Home Store & More (Shopping) 760 Roanoke St
+- Mcneil Real Estate (Professional Services) 17 N Franklin St
+- Mediterranean Halal Italian food (Food & Drink) 1407 N Main St # B
+- Melody Hookah Lounge (Food & Drink) 109 N Main St
+- Meredith & Company (Beauty & Personal Care) 115 Akers Farm Rd
+- Metro Deli (Food & Drink) 1655 Roanoke St
+- Michael J. Ankrum Dds Pc (Health & Medical) 211 Clay St SW
+- Mike Jones - Auto Sales at Shelor Motor Mile (Auto) 240 Jarrett Dr
+- Mike Weber with Long & Foster Real Estate (Professional Services) 3601 Holiday Ln
+- Miller Alterations & Formal Wear (Home & Trades) 917 Hethwood Blvd
+- Miller-Southside Residential Historic District (Arts & Entertainment)
+- Mindful Touch (Beauty & Personal Care) 602 Radford St
+- Misty Cox Henderson (Community & Civic) 602 Radford St
+- Misty S. Queen, Np (Health & Medical) 901 Plantation Rd
+- Moeya | Japanese Café (Food & Drink) 202 S Main St Ste 10
+- Moge Tee Blacksburg (Food & Drink) 220 Gilbert St
+- Mohamed I. Kadiri, Md (Health & Medical) 205 Roanoke St
+- Monas Delivery & Carry-Out (Food & Drink) 2930 Radford Rd
+- Montgomery County Government Offices (Community & Civic) 755 Roanoke St
+- Montgomery County Magistrate (Community & Civic) 16 N Franklin St
+- Montgomery County Moose Lodge 1470, Christiansburg, Va. (Professional Services) 255 Ridinger St
+- Montgomery Restaurant Corp (Food & Drink) 200 Laurel St
+- Montgomery Surgical Associates Blacksburg Ent (Health & Medical) 830 Davis St
+- Moog (Professional Services) 1213 Main St
+- Mother Flipper Burgers & Wings (Food & Drink) 145 College Ave
+- Motto Clear Aligners (Health & Medical) 2710 Market Street NE
+- Mountain 2 Island (Fitness & Recreation) 7517 Lee Hwy
+- Mountain View Humane Society (Pets) 53 W Main St
+- Mr Eds Mobile RV Service (Lodging) 9 Radford St NW
+- Mr Eds Mobile Rv Service (Lodging) 108 Hillcrest Ave
+- N High Supply (Health & Medical) 7436 Peppers Ferry Blvd
+- N High Supply (Health & Medical) 401 S Main St
+- Nailology (Beauty & Personal Care) 265 Peppers Fry Rd NE
+- Nana T's Creations and more (Shopping) 30 Taylor St
+- Nancy Corvin-re/max 1st Realty (Professional Services) 430 Peppers Fry Rd NW
+- Nancy L Eden CPA (Professional Services) 270 Gold Leaf Dr
+- Napoli's Italian Restaurant (Food & Drink) 1405 S Main St
+- Navy Federal Credit Union (Professional Services) 1350 N Main St
+- Navy Federal Credit Union (Professional Services) 2000 N Franklin St
+- Needham C Anthony II Attorney At Law PC (Professional Services) 106 S Franklin St Ste A2
+- New Dimensions (Beauty & Personal Care) 7341 Lee Hwy
+- New Dimensions Salon (Beauty & Personal Care) 1400 W Main St
+- New Here Coffee (Food & Drink) 1201 Snyder Ln
+- New River Assisted Living (Health & Medical) 1140 W Main St
+- New River Blends (Food & Drink) 301 W Main St
+- New River Concrete Supply Co. (Shopping) 801 Industrial Park Rd SE
+- New River Financial Group Llc. (Professional Services) 1055 W Main St
+- New River Inn and Suites (Lodging) 1501 Tyler Ave Bldg 2
+- New River Medical Grade Spa (Beauty & Personal Care) 1901 S Main St Ste 5
+- New River Retaining Co. (Home & Trades) 700 Scattergood Drive NW
+- New River Valley Blinds & Shades (Home & Trades) 519 5th St.
+- New River Valley Orthotics & Prosthetics (Health & Medical) 3635 S Main St Ste A
+- Nick's Hokie mart convenience & more.ltd (Shopping) 119 N Main St
+- Nile Hookah and Cafe (Food & Drink) 212 Tyler Ave
+- Northern Star Contractor Services, Inc (Home & Trades) 2706 Yellow Sulphur Road
+- Northgate Village (Shopping) 1601 N Franklin St
+- NRCC Engineering Design Technology (Education) 400 New River Rd
+- NRV Mobile Device Service (Auto) 6048 Centennial Rd
+- NRV Title and Escrow (Professional Services) 207 W Roanoke St
+- Nrv Varmints Pet Sitting (Pets) 1531 N Main St Ste B
+- NuTrac Bioscience (Food & Drink) 3140 Commerce St
+- O Pass Tea & Crepe (Food & Drink) 801 University City Blvd Ste 9
+- Oasis Foodservice Inc (Food & Drink) 1405 S Main St
+- Odb Etc Catering (Food & Drink) 1329 S Main St
+- Odd Fellows Hall (Blacksburg, Virginia) (Arts & Entertainment) 204 Gilbert St
+- Old Dominion Ink (Beauty & Personal Care) 302 W Main St
+- old plum creek park (Pets) 1601 Texas Rd
+- Oriental Crown Buffet (Food & Drink) 306 E Main St
+- Owens Quad (Other) Virginia Tech
+- PainMD Pain & Wellness Clinics (Health & Medical) 125 Akers Farm Rd Ste B
+- Pamela Maddy-re/max 8 (Professional Services) 1200 Elm St
+- Pampered Healing Massage, Skin Care & Day Spa (Beauty & Personal Care) 100 Arbor Dr
+- Pandapas Pond (Arts & Entertainment) 110 Southpark Dr
+- Paper Assembly House (Shopping) 225 W Main St
+- Park Commercial Real Estate (Professional Services) 104 Southpark Dr #6807
+- Parmer and Sons (Home & Trades) 37 W Main St
+- Pasta Americana (Food & Drink) 2380 Roanoke St
+- Patty Mostaghimi-re/max 8 (Professional Services) 712 N Main St
+- Payton M. Hatcher, Pa (Health & Medical) 110 Akers Farm Rd
+- Pazar (Food & Drink) 1026 Clement St Ste A
+- Pebbles and Paint (Shopping) 90 Cherry Ln
+- Pee Wees Pit Barbeque (Food & Drink) 109 College Ave
+- Peer Health Educators Radford University (Education) 801 E Main St
+- Peggy Smith-re/max 1st Realty (Professional Services) 430 Peppers Fry Rd NW
+- Petal House Beauty Co. (Beauty & Personal Care) 103 College St NW
+- Peter J Mcdonald (Health & Medical) 114 N Franklin St
+- Piercing Pagoda (Beauty & Personal Care) 782 New River Rd
+- Pine View Buildings of Christiansburg (Home & Trades) 302 Radford St
+- Pizza Hut (Food & Drink) 310 E Main St
+- Pizza Station (Food & Drink) 3250 N Franklin St
+- Plum Creek Park (Fitness & Recreation) 1515 Hornsby Rd
+- Plum Creek Timberworx (Home & Trades) 2022 Walton Rd
+- Precision Machine (Auto) 4264 Amber Rd
+- Premier Title and Settlement (Professional Services) 2401 S Main St Ste E
+- Premier Trucks (Auto) 2435 Roanoke St
+- Prestige Pet Hotel and Spa (Pets) 1605 N Franklin St
+- Preston's at The River Course (Food & Drink) 8400 River Course Dr
+- Preston/Martin Hall (Education) 915 E Main St
+- Price's Fork Community Church (Community & Civic) 4236 Prices Fork Rd
+- Pride & Joy Auto Repair (Auto) 6110 McCoy Rd
+- Pro Careers (Health & Medical) 7 N Franklin St Ste 105
+- Pro Engines Machine Shop (Professional Services) 1100 Radford St
+- Proclamation Theatre (Professional Services) 400 College St
+- Public Works (Community & Civic) 100 E Main St
+- Pupuseria Mari (Food & Drink) 1202 S Main St
+- Quest Floor Care (Home & Trades) 825 Church Street Northeast
+- Quiznos (Food & Drink) 40 Spradlin Farm Dr
+- Quiznos (Food & Drink) 725 University City Blvd
+- R-N-F Farms (Food & Drink) 1819 Bishop Rd
+- Rachel Anker-johnson-re/max 8 (Professional Services) 712 N Main St
+- Radford Army Arsenal (Community & Civic) Constitution Rd.
+- Radford City/Floyd County Victim Witness Program (Community & Civic) 619 2nd St
+- Radford Commissioner-revenue (Community & Civic) 619 2nd St  Ste 161
+- Radford Family Practice (Health & Medical) 600 E Main St
+- Radford Pack 244 (Community & Civic) 803 Wadsworth St
+- Radford Police Department-Detectives (Community & Civic) 601 E Main St
+- Radford Treasurer's Office (Community & Civic) 619 2nd St  Ste 164
+- Radford University (Education)
+- Radford University Intramurals (Education) 200 Jefferson St
+- Radford University School of Social Work (Education)
+- Radford University Student Health Center (Health & Medical) Moffett Hall
+- Raines Property Management (Professional Services) 318 N Main St
+- Randolph Hall (Education) 460 Old Turner St
+- Ranny Humphreys-re/max 1st Realty (Professional Services) 430 Peppers Fry Rd NW
+- Ratio Christi at Radford University (Community & Civic) 801 E Main St
+- Raymond Roberts-re/max 1st Realty (Professional Services) 430 Peppers Fry Rd NW
+- Redifer Livestock (Professional Services) 2246 Lusters Gate Rd
+- Regal Cinemas (Arts & Entertainment) 110 New River Rd
+- Relaxation House (Beauty & Personal Care) 829 New River Rd
+- Renaissance Music Academy of Virginia (Education) 2020 Kraft Dr Ste 1000
+- Renee Y. Lima, Dnp (Health & Medical) 205 Roanoke St
+- Restaurante Mexicano El Mojado (Food & Drink) 1202 S Main St
+- Riley Hall, REALTOR, eXp Realty (Professional Services) 300 North Main St
+- RISE Medical Marijuana Dispensary Christiansburg (Shopping) 2790 Market Street Northeast
+- Roanoke (Professional Services) 185 Depot Street Ne
+- Roanoke (Professional Services) 407 Roanoke Street Suite 2
+- Roanoke (Professional Services) 700 N Main Street Suite Bb
+- Roanoke (Professional Services) 206 W Main Street
+- Roanoke (Professional Services) 128 Oaktree Blvd
+- Roanoke (Professional Services) 1215 Stafford Drive
+- Roanoke (Professional Services) 701a W Main Street
+- Robert M. Dums, Md (Health & Medical) 434 Peppers Fry Rd NW
+- Rodger Mattson, MD (Health & Medical) 3700 S Main St Ste A
+- Rooker Psychiatric Services, PC (Health & Medical) 102 Miller St SE
+- Rose Tailor (Home & Trades) 2755 Market St
+- Rww Management Llc (Lodging) 144 Oaktree Blvd
+- Ryan's (Food & Drink) 2580 N Franklin St
+- Sake House (Food & Drink) 1560 S Main St
+- Sams hot dog stand (Food & Drink) N Franklin St, Christiansburg, VA 24073
+- Samuel Linkenhoker-re/max 1st Realty (Professional Services) 430 Peppers Fry Rd NW
+- Sara Turner (Health & Medical) 3700 S Main St Ste A
+- Sarah Trenis (Health & Medical) 400 Roanoke St
+- Sassy Cakes By Stephie (Food & Drink) 1513 Blair St
+- Saunders Hall (Community & Civic) 490 W Campus Dr
+- Saunders Service & Repair (Shopping) 320 Majestic Dr
+- Schnabel Engineering (Home & Trades) 1901 S Main St Ste 11
+- Scott A. Kincaid, M.D. (Health & Medical) 701 Randolph St Ste 120
+- Scouts BSA Troop 158 (Community & Civic) 2308 Merrimac Rd
+- Second Chance Consignment (Shopping) 8 Roanoke St
+- SERVE Living Learning Community at VT (Education) 190 W Campus Dr W # 168
+- Shah Mart (Shopping) 125 N Main St
+- Sharkey's (Food & Drink) 220 N Main St
+- Sheep Dog Impact Assistance - Southwest Virginia Team (Community & Civic) 20 Robertson St
+- Shelor Service Department (Auto) 295 Jarrett Drive SE
+- Sherman's (Shopping) 106 N Franklin St
+- Sicily Italian & Mediterranean Grill (Food & Drink) 904 Prices Fork Rd
+- Signarama Christiansburg, VA (Professional Services) 424 Peppers Fry Rd NW
+- Sinking Creek Pottery (Home & Trades) Oilwell Rd
+- Siteworks Excavating & Utilities Inc (Home & Trades) 2234 Prospect Dr
+- Skyline Botanics (Food & Drink) 3140 Commerce St
+- Skyline Stables (Fitness & Recreation) 100 High Meadow Pkwy
+- SLAKE Sip and Savor (Food & Drink) 610 N Main St
+- Smooth Moves Moving (Home & Trades) 605 Mabry Ln
+- Snap Happy Photobooth (Professional Services) 3200 Gordon Dr
+- Snows Auto Service (Auto) 2081 Brooksfield Rd
+- So Blessed Cuts & styles (Beauty & Personal Care) 225 W Main St
+- South Rec Fields (Professional Services) Virginia Tech
+- Souvlaki (Food & Drink) 1154 E Main St
+- Speedway Center (Food & Drink) 2701 Prices Fork Rd
+- Spinnaker's Restaurant (Food & Drink) 1501 Tyler Ave
+- St. Luke and Odd Fellows Hall (Arts & Entertainment) 203 Gilbert St
+- Starbucks (Food & Drink) 555 N Franklin St
+- State Farm (Professional Services) 159 Walters Dr.
+- Steel Rose Ent DCC (Professional Services) 110 Draper Rd NW
+- Steppin' Out (Arts & Entertainment) Downtown Blacksburg
+- Steven Berliner, Md, Facs, Facog (Health & Medical) 826 Davis St
+- Steven Bodtke-re/max 1st Realty (Professional Services) 430 Peppers Fry Rd NW
+- Stop In Food Stores (Shopping) 600 N Main St
+- Streamline Blacksburg Office (Health & Medical) 614 S Main St
+- Stuart Gardner, Md (Health & Medical) 825 Davis St  Ste A
+- Stuart Hall (Lodging) Stuart Hall
+- Studebaker Tile & Home Renovation, LLC (Home & Trades) 305 Apperson Drive
+- Studio Blush (Beauty & Personal Care) 1997 S Main St
+- Sturbridge Square Apartments (Professional Services) 1001 University City Blvd
+- Stylings By Brittany (Beauty & Personal Care) 620 N Main St
+- Subshack (Food & Drink) 1700 W Main St
+- SUBWAY (Food & Drink) 782 New River Rd
+- Subway (Food & Drink) 1003 E Main St
+- SUBWAY (Food & Drink) 1901 S Main St
+- SUBWAY (Food & Drink) 2111 S Main St
+- Summit Ridge Realty (Professional Services) 123 N Franklin St
+- Super Amanecer 3 (Food & Drink) 510 Peppers Fry Rd NW
+- sweetFrog (Food & Drink) 40 Spradlin Farm Dr
+- Swift Sites (Professional Services) 2020 Kraft Drive, Suite 3002
+- Taco Inn (Food & Drink) 1802 E Main St
+- Tammy Kowalsky Nichols (Professional Services) 900 S Main St
+- Tangent Outfitters (Shopping) 1710 NEW RIVER Dr
+- Taqueria El Paso (Food & Drink) 3135 N Franklin St
+- Taylin Real Estate (Professional Services) 1344 North Main Street
+- TCBY (Food & Drink) 610 N Main St
+- Tea & Jam (Food & Drink) 1520 N Main St
+- Teaters C Houston OD (Health & Medical) 7373 Peppers Ferry Blvd
+- Tech Pizza (Food & Drink) 890 Kabrich St
+- Tech Pizza Llc (Food & Drink) 700 E Main St
+- Tedd R Puckett (Health & Medical) 106 S Franklin St Ste C
+- Terrace View Clubhouse (Fitness & Recreation) 501 Hunt Club Rd
+- The Beast Pizza (Food & Drink) 860 University City Blvd
+- The Blacksburg, VA Cozy Cottage (Lodging) 1336 Harding Rd
+- The Center of Dance (Arts & Entertainment) 460 Turner St NW
+- The Chocolate Spike (Food & Drink) 1282 N Main St Ste 2
+- The Director’s Cut, A Premiere Pet Salon LLC (Pets) 209 Roanoke St #1A
+- The Farm (Other) 900 Glade Rd
+- The Fralin Life Sciences Institute at Virginia Tech (Education) Steger Hall
+- The Gobbler Italian Restaurant (Food & Drink) 890 Kabrich St
+- The Great American Grill (Food & Drink) 900 Plantation Rd
+- The Greeks' Alpha Pizzeria (Food & Drink) 610 N Main St
+- The JF Beauty Suite (Beauty & Personal Care) 103 College St NW
+- The Local Jam (Arts & Entertainment) 206 Draper Rd NW
+- The Radford University Art Museum (Arts & Entertainment) 801 E Main St
+- The River Course Golf Course (Fitness & Recreation) 8400 River Course Dr
+- The Roberts Team at Alcova Mortgage (Professional Services) 103 Professional Park Dr
+- The Rooftop (Arts & Entertainment) 218 Uptown Trl
+- The Shires Country Inn and Café (Lodging) 3030 Peppers Ferry Rd
+- The Tax Service of the NRV, LLC (Professional Services) 7470 Lee Hwy
+- The WWII Museum of the NRV (Arts & Entertainment) 1531 N Main St
+- The Zany Zoo (Other) 4562 Hurry Street
+- ThermaSteel Inc (Home & Trades) 609 Rock Rd W
+- Thrift Well (Shopping) 1130 Cambria St NW
+- Tie Dyed Pig Diner & Bakery (Food & Drink) 103 3rd Ave
+- Tillerman Coffee Company (Food & Drink) 1901 Innovation Dr
+- Tilley Chiropractic (Health & Medical) 825 Davis St Ste B
+- TimberGuard Blacksburg Tree Service (Home & Trades) 110 Draper Rd SW
+- TimeParse (Professional Services) 1119 Brook Cir
+- Tire Discounters (Auto) 731 W Main St
+- Tomoda Dental Pllc (Health & Medical) 614 S Main St
+- Torgersen Bridge (Education) 620 Drillfield Dr
+- Total Car Care (Auto) Radford St
+- Towhee Hill Studio (Arts & Entertainment) 104 P T Travis Ave
+- Town Of Blacksburg (Community & Civic) 300 S Main St
+- Town of Blacksburg (Community & Civic) 615 Patrick Henry Dr
+- Transformed Youth Rally (Community & Civic) 2008 Preston St
+- Trenia B and Company (Home & Trades) 130 Greenbrier Dr
+- Tri Delta at Virginia Tech (Community & Civic) 67 Oak Ln
+- Tri-Community Revival Committee (Community & Civic) 555 W Rock Rd
+- Trico Contractors (Home & Trades) 830 S Jefferson Forest Ln
+- TRINITY Real Estate (Professional Services) 202 South Main Street
+- TRIPSTOP BUCKOS (Auto) 1700 W MAIN ST
+- Two Ears & A Tail Groom Salon (Pets) 118 N Franklin St
+- Two Guys Pizza (Food & Drink) Church St
+- Un4gettable Mobile Mechanic (Auto) 675 Roanoke St
+- Unit Load Design Associates (Home & Trades) 629 Shawnee Trl
+- United States Postal Service (Professional Services) 801 E Main St
+- University Gateway (Professional Services) 902 Prices Fork Rd
+- University Geriatrics (Health & Medical) 2265 Kraft Dr
+- Upward Bound and Talent Search (Education) Hillcrest hall(0146), Virginia tech, Blacksburg
+- Urban Pest Control Research Center (Home & Trades) 155 S Central Dr
+- Usda Forest Service Eastern Divide Ranger District (Community & Civic) 110 Southpark Dr
+- USW Local 8-495 (Community & Civic) 7322 Peppers Ferry Blvd
+- Va Polytechnic Inst & State (Education) 250 S Main St
+- Valentino's (Food & Drink) 2930 Radford Rd
+- Valero (Auto) 2753 Peppers Fry Rd NW
+- Valley Outsourcing (Home & Trades) 2100 Keisters Branch Rd
+- Valley Ridge Home Health LLC (Health & Medical) 53 W Main St
+- Venture Out Challenge Course (Fitness & Recreation) 811 Southgate Dr
+- Victoria Taylor, Licensed Acupuncturist (Other) 3143 Yellow Sulphur Rd
+- Viet Pho You (Food & Drink) 126 Jackson St NE
+- Vincents Ristorante (Food & Drink) 1200 S Main St
+- Virginia Chapter of The Lung Transplant Foundation (Community & Civic) 450 Tower Rd
+- Virginia Family Nutrition Program (Community & Civic) 295 W Campus Dr
+- Virginia Polytechnic Inst & St Univ (Education) 118 N Main St
+- Virginia Polytechnic Inst & St Univ (Shopping) 1880 Pratt Dr
+- Virginia Polytechnic Institute (Education) 210 Wall St
+- Virginia Polytechnic Institute and State University (Education) 800 Drillfield Dr
+- Virginia Tech & State University (Community & Civic) 307 Church St SE
+- Virginia Tech Alumni (Education) 901 Prices Fork Rd
+- Virginia Tech Autism Clinic & Center for Autism Research (Community & Civic) 3110 Prices Fork Rd
+- Virginia Tech Bed Bug and Urban Pest Information Center (Education) 701 Old Glade Rd
+- Virginia Tech Biological Systems Engineering (Education) 200 Seitz Hall (0303)
+- Virginia Tech Corporate Research Center Building X (Professional Services) 1750 Kraft Dr
+- Virginia Tech Department of Agricultural, Leadership, & Community Education (Education) Litton Reaves Hall, 175 W Campus Dr
+- Virginia Tech Department of Political Science (Education) Major Williams Hall, 531 Stanger St 0130 220
+- Virginia Tech Farms (Shopping) 5250 Whitethorne Rd
+- Virginia Tech Grado Department of Industrial & Systems Engineering (Education) 1145 Perry St
+- Virginia Tech Health Center (Health & Medical) 895 Washington St SW
+- Virginia Tech Office of Veterans Services (Education) 220 Gilbert St
+- Virginia Tech Recovery Community (Beauty & Personal Care) 600 Washington St SW
+- Virginia Tech Soccer Practice Fields (Fitness & Recreation) Tech Center Drive
+- Virginia Tech Switchboard (Education) 118 N Main St
+- Virginia Tech War Memorial (Fitness & Recreation) Virginia Tech, 208 Turner St NW
+- Virginia Tech War Memorial Chapel (Arts & Entertainment) 601 Drillfield Dr
+- Virginia Tech, Blacksburg Va (Education)
+- Virginia Tech, Blacksburg Va (Education)
+- Viva Market (Food & Drink) 920 W Campus Dr
+- VT Corporate Research Center (Professional Services) 2020 Kraft Dr
+- VT Meraki (Education) 600 Washington St SE
+- Wade's Supermarkets (Food & Drink) 1000 N Main St
+- Waffle House (Food & Drink) 2440 Roanoke St
+- Wagon Wheel Pub & Bar (Food & Drink) 2790 Roanoke St
+- WALGREENS #7606 (Professional Services) 2460 N Franklin St
+- Wall & Associates (Professional Services) 693 Quesenberry St
+- Walmart Bakery (Food & Drink) 2400 N Franklin St
+- Walmart Grocery Pickup & Delivery (Food & Drink) 7373 Peppers Ferry Blvd
+- Walmart House Cleaning Services (Professional Services) 2400 N Franklin St
+- Walmart Patio & Garden Services (Home & Trades) 2400 N Franklin St
+- Walmart Wireless Services (Shopping) 2400 N Franklin St
+- Wang's Food Truck (Food & Drink) 902 Patrick Henry Dr
+- Water By Design - NRV (Shopping) 446 Peppers Fry Rd NW
+- Wells Fargo (Professional Services) 200 N Main St
+- Wells Fargo Christiansburg Maiin Drive Thru (Professional Services) 4 E Main St
+- Wendy Brown, REALTOR (Professional Services) 1344 N Main St
+- Wendy Swanson (Professional Services) 3681 Yellow Sulphur Rd Suite 1A
+- Whitney Beckett (Professional Services) 438 Peppers Ferry Rd NW
+- Whitney Dunbar-re/max 8 - Sold Team (Professional Services) 801 University City Blvd
+- Whitt & Akers Garage (Auto) 1620 W Main St
+- Wicked Taco (Food & Drink) 460 Turner St NW
+- Wild Side Smoke Shop (Shopping) 149 College Ave
+- Wildflower Hair and Beauty by Stephanie (Beauty & Personal Care) 2273 Viewland Cir
+- Wilkes & Associates (Professional Services) 610 N Main St
+- William Thomas (Health & Medical) 6 Hickok St
+- William Thomas, Do (Health & Medical) 120 Professional Park Dr Se  Ste 7
+- Williams Hall (Education) 890 Drillfield Dr
+- Wimmer Tire of Blacksburg (Auto) 3025 N Franklin St
+- Woodbine (Professional Services) Woodbine Dr.
+- Yassimo Italian Grill and Pizzeria (Food & Drink) 1202 S Main St
+- You & Improved Health & Wellness (Health & Medical) 404 Roanoke Street
+- Young Life of Radford In Pulaski County (Community & Civic) 200 3rd Ave
+- Zoes Kitchen (Food & Drink) 1500 S Main St
 
 ## Dropped
-- none
+- 7-Eleven (Shopping) 2211 S Main St
+- Adventure Hobbies (Shopping) 1645 N Franklin St
+- Alan H Sklar Md Pc (Health & Medical) 3708 S Main St Ste E
+- Alpha Gamma Rho (Community & Civic) 1503 Honeysuckle Drive
+- Alumni Mall (Other) 1470 S Main St
+- American Red Cross Donor Center (Health & Medical) 250 S Main St
+- Apartment Heights (Professional Services) 309 Apartment Heights Dr
+- Applebee's (Food & Drink) 2790 Market St
+- Army Medical Recruiting Station - Blacksburg, VA (Community & Civic) 902 Prices Fork Rd
+- Aspen Motion Technologies (Professional Services) 1120 W Rock Rd
+- Barbara Johnson, MD (Health & Medical) 1997 S Main St
+- Beamer-Lawson Indoor Practice Facility (Fitness & Recreation) Beamer Way
+- Blacksburg Early Learning Center (Home & Trades) 844 University City Blvd
+- Blue Ridge Mountain Realty (Professional Services) 331 West Main Street
+- Boudreaux's (Food & Drink) 205 N Main St
+- Cato (Shopping) 782 New River Rd
+- Center for Spiritual Renewal (Community & Civic) 900 Life Dr
+- Christiansburg Bluff Apartments (Professional Services) 595 Republic Rd
+- Christiansburg Middle School Soccer Fields (Fitness & Recreation) Buffalo Wild Wings, 460 Turner St NW
+- Citgo (Auto) 920 N Main St
+- Common Cents Financial Service (Professional Services) 3125 N Franklin St
+- Dancer's Dreams Performing Arts Academy (Fitness & Recreation) 201 W Main St
+- Dave Johnson (Professional Services) 220 Professional Park Dr
+- Department of Fish and Wildlife Conservation (Education)
+- Depot Laundry (Home & Trades) 1200 Roanoke St
+- Diamante Grill & Bar Mexican Restaurant (Food & Drink) 1121 E Main St
+- Do It Right Cleaning (Home & Trades) 3225 N Franklin St #3
+- Dunkin' (Food & Drink) 150 Kent St Virginia Tech
+- Dunkin' Donuts (Food & Drink) 3980 S Main St Wilcohess
+- Dunkin' Donuts (Food & Drink) 1102 W Main St Wilcohess
+- Dunkin' Donuts (Food & Drink) 825 N Main St Wilcohess
+- Eastern Virginia Agricultural Research & Extension Center (Shopping) 250 Drillfield Dr
+- Edward Jones - Financial Advisor: Brian H Smith (Professional Services) 2001 S Main St Ste 105
+- Edward Jones - Financial Advisor: Hollie M Paiva (Professional Services) 122 Oaktree Blvd
+- Edward Jones - Financial Advisor: Joe Kersey, AAMS® (Professional Services) 122 Oaktree Blvd
+- Edward Jones - Financial Advisor: Jonathan D Rosche (Professional Services) 45 W Main St, Suite 1
+- Edward Jones - Financial Advisor: Meghan D Kuczmarski (Professional Services) 1901 S Main St Ste 4B
+- Edward Jones - Financial Advisor: Miles F Ross (Professional Services) 122 Oaktree Blvd
+- Edward Jones - Financial Advisor: Trevor S Gray, AAMS® (Professional Services) 1901 S Main St Ste 4B
+- Edward Jones - Financial Advisor: Valerie L Wheeler (Professional Services) 4900 Preston Forest Dr
+- Edward Jones - Financial Advisor: Vanessa G Brunner (Professional Services) 122 Oak Tree Blvd
+- Ellett Valley Recreational Area Trailhead (Fitness & Recreation) 1122 Jennelle Rd
+- EYES On Main (Health & Medical) 102 N Main St
+- FarmHouse Fraternity - Virginia Tech (Community & Civic) New Hall West, 190 W Campus Dr
+- Finest Hour Massage (Beauty & Personal Care) 1059 E Main St
+- Gaucho Llc (Food & Drink) 880 University City Blvd Ste 201
+- Globe Life Family Heritage Division: Zaccheo Agencies (Professional Services) NRVDC Bldg., 6580 Valley Ctr. Dr
+- Goosehead Insurance - Rachael Henley (Professional Services) 220 S Main St
+- Gourmet Pantry (Food & Drink) 401 E Main St
+- Happy Hollow Bees & Honey (Other) 1706 Harding Rd
+- Herb Oasis (Food & Drink) 2932 Radford Rd
+- Iglesia el Buen Pastor (Community & Civic) 1219 2nd St
+- Joe Furrow Realtor (Professional Services) 30 Depot St NW
+- John N Dalton Intermediate (Education) 151 George St
+- Katelyn R. Baltes, PA (Health & Medical) 120 Akers Farm Rd
+- KeyMe Locksmiths (Home & Trades) 100 Draper Rd
+- KeyMe Locksmiths (Home & Trades) 850 University City Blvd
+- KeyMe Locksmiths (Home & Trades) University Mall, 801 University City Boulevard 22
+- KeyMe Locksmiths (Home & Trades) 1350 N Main St
+- KeyMe Locksmiths (Home & Trades) 1201 Toms Creek Road
+- Kindred at Home (Health & Medical) 15 W Main St
+- Leadership New River Valley-Montgomery County Chamber of Commerce (Community & Civic) 210 Laurel Street, NE, Suite B
+- M&M Tire & Auto Service (Auto) 3966 Prices Fork Rd
+- Mandell Real Estate (Professional Services) 820 Kabrich St
+- Marine Corps Recruiting (Community & Civic) 782 New River Rd
+- Masjid Al Ihsan (Community & Civic) 1284 N Main St
+- Massies Mobile Home Park (Professional Services) 169 Tunnel Cir
+- Mattress Warehouse (Shopping) 290 Peppers Ferry Road Northeast
+- Mazen Hasan, MD (Health & Medical) 825 Davis St Ste A
+- Meadowbrook - Morning View Communities (Professional Services) 3110 Meadowbrook Dr
+- Moeya Japanese Café (Food & Drink) 202 S Main St Ste 10
+- MoneyGram (Professional Services) 2400 N Franklin St Ste 1
+- Montgomery County Moose Lodge 1470, Christiansburg, Va. (Professional Services) 255 Ridinger St
+- Montgomery County Sheriff's Office (Community & Civic) S Franklin St
+- National Bank (Professional Services) 46 N Franklin St
+- New River Castings Co. (Professional Services) 1701 W Main St
+- North End (Shopping) 300 Turner St NW
+- North Main Auto Repair (Auto) 1303 N Main St
+- Northstar Church Offices (Community & Civic) 3929 Prices Fork Rd
+- NRCC Engineering Design Technology (Education) 400 New River Rd
+- Pawn Plus (Shopping) 1695 N Franklin St
+- Peppers Ferry Tobacco and Vape (Food & Drink) 7383 Peppers Ferry Blvd
+- Pi Kappa Alpha (Community & Civic) SPH B, 2740 Oak Ln
+- Pine Valley Recreation Club (Fitness & Recreation) 104 Sheppard Ave
+- Pizza Hut (Food & Drink) 6103 Fulk Dr Apt D Unit D
+- Plastic Surgery Center Of Virginia, Inc. (Health & Medical) 817 Davis St Ste 2
+- Price's Fork Community Church (Community & Civic) 4236 Prices Fork Rd
+- Pride Center at Virginia Tech (Professional Services) Denture Center, 611 S Main St
+- Quality Lube (Auto) 330 W Main St
+- Radford University Department of Criminal Justice (Education) College of Humanities and Behavioral Sciences Building, Suite 5402, Radford University
+- Radford University MBA Student Association MBASA (Education) 801 E Main St
+- Real Life Ortho (Health & Medical) 2609 Sheffield Dr
+- Real Life Smiles (Health & Medical) 202 S Main St Ste 101
+- Regional Finance (Professional Services) 65 Conston Ave
+- Rivers Edge Radford (Arts & Entertainment) 1 New River Dr
+- Rutherford Town Homes (Professional Services) 800 Patrick Henry Dr
+- Salvation Army Thrift Store (Shopping) 760 Roanoke St
+- Sara Roberts (Professional Services) 1344 N Main St
+- Scarrette's Plaza Cinema (Arts & Entertainment) 7472 Lee Hwy
+- Scouts BSA Troop 158 (Community & Civic) 2308 Merrimac Rd
+- Self Storage (Home & Trades) 344 Jennelle Rd
+- Shelor Superstore (Auto) 2340 Roanoke St
+- Sigma Chi at Virginia Tech (Community & Civic) 3205 Oak Ln
+- Skyline Stables (Fitness & Recreation) 100 High Meadows Pkwy
+- SLAKE Sip and Savor (Food & Drink) 610 N Main St
+- St. Luke and Odd Fellows Hall (Arts & Entertainment) 203 Gilbert St
+- Stop In Food Stores (Food & Drink) 2655 Roanoke St #2
+- Sugar Shack of Radford (Food & Drink) 1025 E Main St
+- Sunnyside Church (Community & Civic)
+- The Designer Consigner (Shopping) 3155 N Franklin St
+- The Huckleberry Trail (Fitness & Recreation) 751 Merrimac Rd
+- The JF Beauty Suite (Beauty & Personal Care) 103 College St NW
+- The Local Jam (Arts & Entertainment) 206 Draper Rd NW
+- The Upper Room Barber Shop (Beauty & Personal Care) 712 N Main St Ste 101
+- Thrive Living Learning Community (Community & Civic) 630 Washington St SW
+- Torgersen Bridge (Education) 620 Drillfield Dr
+- Transformed Youth Rally (Community & Civic) 2008 Preston St
+- U.S. Cellular (Shopping) 103 Conston Ave
+- University Place (Arts & Entertainment) New River Ter
+- UPTOWN CHRISTIANSBURG (Beauty & Personal Care) 782 NEW RIVER ROAD
+- Valley Skin Specialists (Health & Medical) 3708 S Main St
+- Veterinary Teaching Hospital (Pets) 265 Duck Pond Dr
+- Victoria Taylor, Licensed Acupuncturist (Other) 3143 Yellow Sulphur Rd
+- Virginia Polytechnic Institute and State University Department of Physics (Education) 850 W Campus Dr
+- Virginia Tech & State University (Community & Civic) 307 Church St SE
+- Virginia Tech Center for Economic & Community Engagement (Education) 1900 Kraft Dr
+- Virginia Tech Center For International Research Education & Development (Education) 526 Prices Fork Rd
+- Virginia Tech Switchboard (Education) 118 N Main St
+- Virginia Tech Veterinary Teaching Hospital (Pets) 205 Duckpond Dr
+- Virginia Techniques (Fitness & Recreation) 221 County Dr NE
+- Walmart Grocery Pickup & Delivery (Food & Drink) 2400 N Franklin St
+- Walmart Grocery Pickup & Delivery (Food & Drink) 7373 Peppers Ferry Blvd
+- Walmart Supercenter (Shopping) 2400 N Franklin St
+- Walmart Vision & Glasses (Health & Medical) 2400 N Franklin St
+- Western Union (Professional Services) 302 Tyler Ave
+- YMCA at Virginia Tech (Shopping) 1000 N Main St
+- Young Life College at Radford University (Education) 117 3rd Ave
