@@ -77,7 +77,7 @@ def test_build_writes_required_routes():
     needed = {
         "events/index.html",
         "events/submit/index.html",
-        "events/example-saturday-market/index.html",
+        "events/winter-rock-painting/index.html",
         "best/index.html",
         "best/coffee-shops-blacksburg/index.html",
         "christiansburg/restaurants/index.html",
@@ -98,7 +98,7 @@ def test_build_writes_required_routes():
 def test_copy_rules_and_jsonld():
     html = (ROOT / "best" / "coffee-shops-blacksburg" / "index.html").read_text(encoding="utf-8")
     rest = (ROOT / "christiansburg" / "restaurants" / "index.html").read_text(encoding="utf-8")
-    ev = (ROOT / "events" / "example-lyric-evening" / "index.html").read_text(encoding="utf-8")
+    ev = (ROOT / "events" / "vt-womens-basketball-vs-college-of-charleston" / "index.html").read_text(encoding="utf-8")
     cal = (ROOT / "events" / "index.html").read_text(encoding="utf-8")
     sm = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
     robots = (ROOT / "robots.txt").read_text(encoding="utf-8")
@@ -133,12 +133,11 @@ def test_copy_rules_and_jsonld():
     assert "Restaurants in Christiansburg" in rest
     assert 'type="application/ld+json"' in rest
 
-    assert "Sample listing" in ev
     assert '"@type":"Event"' in ev.replace(" ", "") or '"@type": "Event"' in ev
-    assert "Example: An evening at the Lyric" in ev
+    assert "Virginia Tech Women's Basketball vs. College of Charleston" in ev
 
     assert "Submit an event" in cal
-    assert "example-saturday-market" in cal
+    assert "winter-rock-painting" in cal
 
     assert "best/coffee-shops-blacksburg" in sm
     assert "christiansburg/restaurants" in sm
@@ -148,12 +147,25 @@ def test_copy_rules_and_jsonld():
 
 def test_example_events_are_marked():
     data = json.loads((ROOT / "events.json").read_text(encoding="utf-8"))
-    assert data["events"], "seed events missing"
+    assert data["events"], "events missing"
+    cutoff = "2026-12-28"
     for ev in data["events"]:
-        assert ev.get("example") is True, ev
-        assert str(ev.get("title", "")).startswith("Example:"), ev
-        assert "not a real" in (ev.get("description") or "").lower()
         assert "joe" not in (ev.get("venue") or "").lower()
+        title = str(ev.get("title") or "")
+        desc = (ev.get("description") or "").lower()
+        if ev.get("example"):
+            assert title.startswith("Example:"), ev
+            assert "not a real" in desc
+            continue
+        assert not title.startswith("Example:"), ev
+        start = str(ev.get("start") or "")
+        assert start >= cutoff, ev
+        blob = " ".join([
+            title, ev.get("venue") or "", ev.get("description") or "",
+            ev.get("url") or "", ev.get("organizer") or "",
+        ]).lower()
+        assert "nextthreedays" not in blob
+        assert "grace in the burg" not in blob
 
 
 def test_kind_pages_use_real_counts():
