@@ -1130,6 +1130,7 @@ def build_listing_forms(cfg: dict, written: set[pathlib.Path]) -> None:
       </select>
     </label>
     <label>Contact email <input name="email" type="email" required maxlength="120"></label>
+    <label style="display: flex; align-items: flex-start; gap: 8px; font-weight: 400;"><input name="Interested in a featured spot" type="checkbox" value="yes" style="width: 18px; height: 18px; margin: 1px 0 0; padding: 0; flex: none;"><span>Interested in a featured spot? Check this and we'll send you details.</span></label>
     <p><button class="btn primary" type="submit">Get listed</button></p>
   </form>
   <p class="meta">A person reviews each submission. It is sent to <a href="mailto:{esc(contact_email(cfg))}">{esc(contact_email(cfg))}</a>.</p>
